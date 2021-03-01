@@ -1,6 +1,6 @@
-* [Home](wiki)
-* iSanXoT
-* Workflows
+* [Home]()
+* [iSanXoT](iSanXoT)
+* [Workflows](Workflow)
   * Basic
   * Label-Free
   * PTM's
