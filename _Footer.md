@@ -1,1 +1,1 @@
-![CNIC-MINISTERIO-ISCIII-PROCNIC](https://raw.githubusercontent.com/CNIC-Proteomics/iSanXoT/master/docs/wiki/images/CNIC-MINISTERIO-ISCIII-PROCNIC.jpg)
+![CNIC-MINISTERIO-ISCIII-PROCNIC]()
