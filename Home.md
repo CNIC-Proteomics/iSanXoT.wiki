@@ -852,9 +852,8 @@ the “Run anyway” option.</ins></span></p>
 
 <p class=MsoNormal align=center style='text-align:justify !msorm;text-align:
 center'><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
-datetime="2022-02-15T12:20"><span class=msoDel><del
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-15T12:20"><img border=0
-width=332 height=140 id="Picture 43" src="test_files/image003.png"></del></span></ins></span></p>
+datetime="2022-02-15T12:20"><img border=0 width=332 height=140 id="Picture 43"
+src="test_files/image003.png"></ins></span></p>
 
 <p class=MsoNormal>Then, you can choose the <span class=msoIns><ins
 cite="mailto:Emilio%20Camafeita" datetime="2022-02-14T18:54">iSanXoT
@@ -880,8 +879,8 @@ datetime="2022-02-14T18:57">Once the installation has been completed, </ins></sp
 class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-14T18:58">you
 are ready to run </ins></span><span class=msoDel><del
 cite="mailto:Emilio%20Camafeita" datetime="2022-02-14T18:58">Finally, you'll
-see a window telling you completed setup. You can run iSanXoT immediately if
-you want</del></span>.</p>
+see a window telling you completed setup. You can run iSanXoT immediately if you
+want</del></span>.</p>
 
 <p class=MsoNormal align=center style='text-align:center'><span
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
@@ -2062,9 +2061,9 @@ following</ins></span><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
 datetime="2022-02-16T17:03"> folders </ins></span><span class=msoIns><ins
 cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:04">are necessary to
 shape your project</ins></span><span class=msoDel><del
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:04">In addition, some
-folders, that are the structure of your project, are created. The folders are
-the following</del></span>:</p>
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:04">In addition, some folders,
+that are the structure of your project, are created. The folders are the
+following</del></span>:</p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'>-<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -2156,15 +2155,15 @@ datetime="2022-02-16T17:22"> has been executed</del></span>, <span
 class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:22">a
 </ins></span>new window <span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
 datetime="2022-02-16T17:23">shows up</ins></span><span class=msoDel><del
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:23">is opened. This
-window shows the</del></span><span class=msoIns><ins
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:23"> displaying </ins></span><span
-class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:30">information
-about </ins></span><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
-datetime="2022-02-16T17:23">the</ins></span> processes <span class=msoIns><ins
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:25">currently running</ins></span><span
-class=msoDel><del cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:30">executing
-through which is composed by two tables</del></span>:</p>
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:23">is opened. This window
+shows the</del></span><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
+datetime="2022-02-16T17:23"> displaying </ins></span><span class=msoIns><ins
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:30">information about </ins></span><span
+class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:23">the</ins></span>
+processes <span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
+datetime="2022-02-16T17:25">currently running</ins></span><span class=msoDel><del
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-16T17:30">executing through
+which is composed by two tables</del></span>:</p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -3135,8 +3134,8 @@ class=msoDel><del cite="mailto:Emilio%20Camafeita" datetime="2022-02-17T14:32">o
 <h3><a name="_INTEGRATE"></a><span style='font-family:"Calibri",sans-serif'>INTEGRATE</span></h3>
 
 <p class=MsoNormal>The INTEGRATE module performs <span class=msoIns><ins
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-17T14:36">statistical calculations
-based on the </ins></span>WSPP<span class=msoIns><ins
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-17T14:36">statistical
+calculations based on the </ins></span>WSPP<span class=msoIns><ins
 cite="mailto:Emilio%20Camafeita" datetime="2022-02-17T14:37"> model </ins></span><span
 class=msoDel><del cite="mailto:Emilio%20Camafeita" datetime="2022-02-17T14:37">-statistics
 </del></span>by <span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
@@ -3377,8 +3376,8 @@ datetime="2022-02-17T15:18">removing </del></span><span class=msoIns><ins
 cite="mailto:Emilio%20Camafeita" datetime="2022-02-17T15:18">ruling out </ins></span>the
 outliers tagged in the <span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
 datetime="2022-02-17T15:18">new </ins></span>relation<span class=msoDel><del
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-17T15:18">s</del></span>
-table<span class=MsoCommentReference><span style='font-size:8.0pt;color:windowtext;
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-17T15:18">s</del></span> table<span
+class=MsoCommentReference><span style='font-size:8.0pt;color:windowtext;
 font-style:normal'><a class=msocomanchor id="_anchor_34"
 onmouseover="msoCommentShow('_anchor_34','_com_34')"
 onmouseout="msoCommentHide('_com_34')" href="#_msocom_34" language=JavaScript
@@ -3928,17 +3927,17 @@ values </ins></span><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
 datetime="2022-02-21T10:55">(i.e. the </ins></span><span class=msoIns><ins
 cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:56">values obtained
 after subtracting the high level value) </ins></span><span class=msoIns><ins
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:57">in the second
-column</ins></span><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
-datetime="2022-02-21T10:59">,</ins></span><span class=msoIns><ins
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:57"> </ins></span><span
-class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:56">and
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:57">in the second column</ins></span><span
+class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:59">,</ins></span><span
+class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:57">
 </ins></span><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
-datetime="2022-02-21T10:58">either the </ins></span><span class=msoIns><ins
-cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T11:00">integration </ins></span><span
-class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:58">statistical
-weight </ins></span><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
-datetime="2022-02-21T10:59">(in the case of <span style='font-style:normal !msorm'><i>lowerNormV</i></span></ins></span><span
+datetime="2022-02-21T10:56">and </ins></span><span class=msoIns><ins
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:58">either the </ins></span><span
+class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T11:00">integration
+</ins></span><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
+datetime="2022-02-21T10:58">statistical weight </ins></span><span class=msoIns><ins
+cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T10:59">(in the case of <span
+style='font-style:normal !msorm'><i>lowerNormV</i></span></ins></span><span
 class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T11:00">)
 or the variance (for </ins></span><i><span class=msoIns><ins
 cite="mailto:Emilio%20Camafeita" datetime="2022-02-21T11:01">lowerNormW).</ins></span></i><span
@@ -4736,13 +4735,13 @@ datetime="2022-03-14T17:13">an alternative </ins></span><span class=msoIns><ins
 cite="mailto:Emilio%20Camafeita" datetime="2022-03-14T17:14">folder to store </ins></span><span
 class=msoDel><del cite="mailto:Emilio%20Camafeita" datetime="2022-03-14T17:05">:
 </del></span><span class=msoDel><del cite="mailto:Emilio%20Camafeita"
-datetime="2022-03-14T17:15">the name of the folder where </del></span>the resulting
-log<span style='vertical-align:baseline !msorm'><sub>2</sub></span>-ratio and
-statistical weight values<span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
-datetime="2022-03-14T17:16"> other than than </ins></span><span class=msoIns><ins
-cite="mailto:Emilio%20Camafeita" datetime="2022-03-14T17:17">“Sample folder(s)”</ins></span><span
-class=msoDel><del cite="mailto:Emilio%20Camafeita" datetime="2022-03-14T17:17">
-will be saved (“KO_vs_WT” in our example)</del></span>.</p>
+datetime="2022-03-14T17:15">the name of the folder where </del></span>the
+resulting log<span style='vertical-align:baseline !msorm'><sub>2</sub></span>-ratio
+and statistical weight values<span class=msoIns><ins
+cite="mailto:Emilio%20Camafeita" datetime="2022-03-14T17:16"> other than than </ins></span><span
+class=msoIns><ins cite="mailto:Emilio%20Camafeita" datetime="2022-03-14T17:17">“Sample
+folder(s)”</ins></span><span class=msoDel><del cite="mailto:Emilio%20Camafeita"
+datetime="2022-03-14T17:17"> will be saved (“KO_vs_WT” in our example)</del></span>.</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -6853,8 +6852,8 @@ folder where the data file of level will be saved</del></span>.</p>
 <p class=MsoNormal><span class=msoIns><ins cite="mailto:Emilio%20Camafeita"
 datetime="2022-03-18T11:59">The WPP-SBT module accepts the following advanced
 parameters (Fig. 29)</ins></span><span class=msoDel><del
-cite="mailto:Emilio%20Camafeita" datetime="2022-03-18T11:59">This module
-accepts advanced parameters</del></span>:</p>
+cite="mailto:Emilio%20Camafeita" datetime="2022-03-18T11:59">This module accepts
+advanced parameters</del></span>:</p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -7650,8 +7649,9 @@ experiments.</p>
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span>A column with identifiers that describe unequivocally a level.
-For example, if you want to use a WSPP-SBT “Complete module”, your identification
-file has to contain a column that describes the scans in a unique way.</p>
+For example, if you want to use a WSPP-SBT “Complete module”, your
+identification file has to contain a column that describes the scans in a
+unique way.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -8228,8 +8228,8 @@ containing results files.</p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Input files: indicates which of the text plain files stored in the
-input folder must be considered by iSanXoT. The file names are listed under
+</span></span>Input files: indicates which of the text plain files stored in
+the input folder must be considered by iSanXoT. The file names are listed under
 Identification file column, while their experiment is indicated in Experiment
 column.</p>
 
@@ -8657,8 +8657,8 @@ Algorithm for the Analysis of Coordinated Protein Responses Using Quantitative
 Proteomics. Mol Cell Proteomics, 2016. 15(5): p. 1740-60.</p>
 
 <p class=MsoNormal>[3] Navarro, P., et al., General statistical framework for
-quantitative proteomics by stable isotope labeling. J Proteome Res, 2014.
-13(3): p. 1234-47.</p>
+quantitative proteomics by stable isotope labeling. J Proteome Res, 2014. 13(3):
+p. 1234-47.</p>
 
 <p class=MsoNormal>[4] Kong, A. T., Leprevost, F. V., Avtonomov, D. M.,
 Mellacheruvu, D., &amp; Nesvizhskii, A. I. (2017). MSFragger: ultrafast and
