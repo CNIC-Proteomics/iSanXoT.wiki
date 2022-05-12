@@ -1,4 +1,4 @@
-+ [Home](https://github.com/CNIC-Proteomics/iSanXoT/wiki)
++ [Home](README.md)
 + [iSanXoT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/iSanXoT)
 + [Workflows](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflow)
   * Basic
