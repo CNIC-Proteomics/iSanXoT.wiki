@@ -4,7 +4,6 @@
     - [Worked-out example](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Worked-out-example)
 + [Workflows](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows)
   * [WSPP](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows#WSPP)
-    - [download](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Worked-out-example)
-  * Label-Free
-  * PTM's
-+ [Commands](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Commands)
+  * [WSPP_NOR](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows#WSPP)
+  * [WSPP-SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows#WSPP_SBT)
+  * [WSPP_PTM](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows#WSPP_PTM)
