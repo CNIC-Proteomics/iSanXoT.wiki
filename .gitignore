@@ -1,0 +1,7 @@
+
+# reject all files in the cases except the input files
+!studies/cases/*/*.tsv
+studies/*
+
+
+
