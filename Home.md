@@ -29,25 +29,9 @@ iSanXoT maintains the following operating systems and architectures and may add 
 + **MacOs High Sierra** (10.13.6)
 + **Ubuntu 20.04** (x64)
 
-For more details, read the [INSTALL](INSTALL.md) file.
+For more details, read the [INSTALL](User-Guide#Installation) file.
 
-### Windows distribution
-
-The iSanXoT application for Windows distribution is packaged in a NSIS Launcher (exe file).
-
-For more details, read the [Windows distribution](INSTALL.md#windows-distribution) section in the INSTALL file.
-
-### MacOS distribution
-
-The iSanXoT application for macOS distribution is packaged in a DMG container.
-
-For more details, read the [macOS distribution](INSTALL.md#macos-distribution) section in the INSTALL file.
-
-### Linux distribution
-
-The iSanXoT application for Linux distribution is packaged in an AppImage container.
-
-For more details, read the [linux distribution](INSTALL.md#linux-distribution) section in the INSTALL file.
+## User Guides
 
 <!-- # Get started -->
 
