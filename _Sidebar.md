@@ -1,5 +1,5 @@
 + [Home](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Home)
-+ [User Guide Realeases](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Home#User-Guides-Releases)
++ [User Guide Releases](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Home#User-Guide-Releases)
 + [Installation](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Installation)
 + [Getting Started](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Getting-Started)
 + [Modules](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Modules)
