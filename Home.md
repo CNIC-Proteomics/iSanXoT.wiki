@@ -9,7 +9,7 @@ This application executes several kind of workflows for **quantitative high-thro
 iSanXoT was developed by the Cardiovascular Proteomics Lab/Proteomic Unit at **The National Centre for Cardiovascular Research** (CNIC, [https://www.cnic.es](https://www.cnic.es/)).
 
 This application is licensed under a **Creative Commons Attribution-NonCommercial-NoDerivs 4.0 Unported License**
-https://creativecommons.org/licenses/by-nc-nd/4.0/ (for more detail, read the [LICENSE](LICENSE.md) file).
+https://creativecommons.org/licenses/by-nc-nd/4.0/ (for more detail, read the [LICENSE](User-Guide#License) file).
 
 
 ## Download 
@@ -31,10 +31,9 @@ iSanXoT maintains the following operating systems and architectures and may add 
 
 For more details, read the [INSTALL](User-Guide#Installation) file.
 
-## User Guides
+## User Guide Releases
 
-<!-- # Get started -->
+User Guides for iSanXoT in PDF:
 
----
++ [User_Guide_iSanXoT-1.0.1.pdf](docs/User_Guide_iSanXoT-1.0.1.pdf)
 
-<!-- ### [⇐ Previous](README.md) | [Next ⇒](1-environment.md) -->

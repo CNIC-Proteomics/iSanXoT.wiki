@@ -3,6 +3,801 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=utf-8">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Helvetica;
+	panose-1:2 11 6 4 2 2 2 2 2 4;}
+@font-face
+	{font-family:Courier;
+	panose-1:2 7 4 9 2 2 5 2 4 4;}
+@font-face
+	{font-family:"Tms Rmn";
+	panose-1:2 2 6 3 4 5 5 2 3 4;}
+@font-face
+	{font-family:Helv;
+	panose-1:2 11 6 4 2 2 2 3 2 4;}
+@font-face
+	{font-family:"New York";
+	panose-1:2 4 5 3 6 5 6 2 3 4;}
+@font-face
+	{font-family:System;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"MS Mincho";
+	panose-1:2 2 6 9 4 2 5 8 3 4;}
+@font-face
+	{font-family:Batang;
+	panose-1:2 3 6 0 0 1 1 1 1 1;}
+@font-face
+	{font-family:SimSun;
+	panose-1:2 1 6 0 3 1 1 1 1 1;}
+@font-face
+	{font-family:PMingLiU;
+	panose-1:2 1 6 1 0 1 1 1 1 1;}
+@font-face
+	{font-family:"MS Gothic";
+	panose-1:2 11 6 9 7 2 5 8 2 4;}
+@font-face
+	{font-family:Dotum;
+	panose-1:2 11 6 0 0 1 1 1 1 1;}
+@font-face
+	{font-family:SimHei;
+	panose-1:2 1 6 0 3 1 1 1 1 1;}
+@font-face
+	{font-family:MingLiU;
+	panose-1:2 1 6 9 0 1 1 1 1 1;}
+@font-face
+	{font-family:Mincho;
+	panose-1:2 2 6 9 4 3 5 8 3 5;}
+@font-face
+	{font-family:Gulim;
+	panose-1:2 11 6 0 0 1 1 1 1 1;}
+@font-face
+	{font-family:Century;
+	panose-1:2 4 6 4 5 5 5 2 3 4;}
+@font-face
+	{font-family:"Angsana New";
+	panose-1:2 2 6 3 5 4 5 2 3 4;}
+@font-face
+	{font-family:"Cordia New";
+	panose-1:2 11 3 4 2 2 2 2 2 4;}
+@font-face
+	{font-family:Mangal;
+	panose-1:0 0 4 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Latha;
+	panose-1:2 0 4 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Sylfaen;
+	panose-1:1 10 5 2 5 3 6 3 3 3;}
+@font-face
+	{font-family:Vrinda;
+	panose-1:0 0 4 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Raavi;
+	panose-1:2 0 5 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Shruti;
+	panose-1:2 0 5 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Sendnya;
+	panose-1:0 0 4 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Gautami;
+	panose-1:2 0 5 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:Tunga;
+	panose-1:0 0 4 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Estrangelo Edessa";
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:"Yu Gothic";
+	panose-1:2 11 4 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:DengXian;
+	panose-1:2 1 6 0 3 1 1 1 1 1;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Palatino Linotype";
+	panose-1:2 4 5 2 5 5 5 3 3 4;}
+@font-face
+	{font-family:Verdana;
+	panose-1:2 11 6 4 3 5 4 4 2 4;}
+@font-face
+	{font-family:"Arial Unicode MS";
+	panose-1:2 11 6 4 2 2 2 2 2 4;}
+@font-face
+	{font-family:"Segoe UI Emoji";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+@font-face
+	{font-family:Consolas;
+	panose-1:2 11 6 9 2 2 4 3 2 4;}
+@font-face
+	{font-family:Cambria;
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:minorEastAsia;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:minorBidi;
+	panose-1:0 0 0 0 0 0 0 0 0 0;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:12.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:107%;
+	page-break-after:avoid;
+	border:none;
+	padding:0cm;
+	font-size:26.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	page-break-after:avoid;
+	font-size:20.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+h3
+	{mso-style-link:"Heading 3 Char";
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	page-break-after:avoid;
+	font-size:16.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+h4
+	{mso-style-link:"Heading 4 Char";
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	page-break-after:avoid;
+	font-size:14.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:normal;
+	font-style:italic;}
+p.MsoFootnoteText, li.MsoFootnoteText, div.MsoFootnoteText
+	{mso-style-link:"Footnote Text Char";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:10.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoCommentText, li.MsoCommentText, div.MsoCommentText
+	{mso-style-link:"Comment Text Char";
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoCaption, li.MsoCaption, div.MsoCaption
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:10.0pt;
+	margin-left:0cm;
+	text-align:center;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	color:#BF8F00;
+	font-style:italic;}
+span.MsoFootnoteReference
+	{vertical-align:super;}
+p.MsoTitle, li.MsoTitle, div.MsoTitle
+	{mso-style-link:"Title Char";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:28.0pt;
+	font-family:"Calibri Light",sans-serif;
+	letter-spacing:-.5pt;}
+p.MsoTitleCxSpFirst, li.MsoTitleCxSpFirst, div.MsoTitleCxSpFirst
+	{mso-style-link:"Title Char";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:28.0pt;
+	font-family:"Calibri Light",sans-serif;
+	letter-spacing:-.5pt;}
+p.MsoTitleCxSpMiddle, li.MsoTitleCxSpMiddle, div.MsoTitleCxSpMiddle
+	{mso-style-link:"Title Char";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:28.0pt;
+	font-family:"Calibri Light",sans-serif;
+	letter-spacing:-.5pt;}
+p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
+	{mso-style-link:"Title Char";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:28.0pt;
+	font-family:"Calibri Light",sans-serif;
+	letter-spacing:-.5pt;}
+a:link, span.MsoHyperlink
+	{font-family:"Calibri",sans-serif;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:#954F72;
+	text-decoration:underline;}
+p
+	{margin-right:0cm;
+	margin-left:0cm;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.MsoCommentSubject, li.MsoCommentSubject, div.MsoCommentSubject
+	{mso-style-link:"Comment Subject Char";
+	margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	text-align:justify;
+	font-size:10.0pt;
+	font-family:"Calibri",sans-serif;
+	font-weight:bold;}
+p.MsoAcetate, li.MsoAcetate, div.MsoAcetate
+	{mso-style-link:"Balloon Text Char";
+	margin:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	font-size:9.0pt;
+	font-family:"Segoe UI",sans-serif;}
+p.MsoRMPane, li.MsoRMPane, div.MsoRMPane
+	{margin:0cm;
+	margin-bottom:.0001pt;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoQuote, li.MsoQuote, div.MsoQuote
+	{mso-style-link:"Quote Char";
+	margin-top:10.0pt;
+	margin-right:43.2pt;
+	margin-bottom:8.0pt;
+	margin-left:43.2pt;
+	text-align:center;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	color:#404040;
+	font-style:italic;}
+span.MsoIntenseReference
+	{font-variant:small-caps;
+	color:#4472C4;
+	letter-spacing:.25pt;
+	font-weight:bold;}
+span.MsoBookTitle
+	{letter-spacing:.25pt;
+	font-weight:bold;
+	font-style:italic;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+span.Heading3Char
+	{mso-style-name:"Heading 3 Char";
+	mso-style-link:"Heading 3";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+span.Heading4Char
+	{mso-style-name:"Heading 4 Char";
+	mso-style-link:"Heading 4";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-style:italic;}
+span.TitleChar
+	{mso-style-name:"Title Char";
+	mso-style-link:Title;
+	font-family:"Calibri Light",sans-serif;
+	letter-spacing:-.5pt;}
+span.FootnoteTextChar
+	{mso-style-name:"Footnote Text Char";
+	mso-style-link:"Footnote Text";}
+p.lead, li.lead, div.lead
+	{mso-style-name:lead;
+	margin-right:0cm;
+	margin-left:0cm;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+p.p, li.p, div.p
+	{mso-style-name:p;
+	margin-right:0cm;
+	margin-left:0cm;
+	font-size:12.0pt;
+	font-family:"Times New Roman",serif;}
+span.QuoteChar
+	{mso-style-name:"Quote Char";
+	mso-style-link:Quote;
+	color:#404040;
+	font-style:italic;}
+span.CommentTextChar
+	{mso-style-name:"Comment Text Char";
+	mso-style-link:"Comment Text";}
+span.CommentSubjectChar
+	{mso-style-name:"Comment Subject Char";
+	mso-style-link:"Comment Subject";
+	font-weight:bold;}
+span.BalloonTextChar
+	{mso-style-name:"Balloon Text Char";
+	mso-style-link:"Balloon Text";
+	font-family:"Segoe UI",sans-serif;}
+span.msoIns
+	{mso-style-name:"";
+	text-decoration:underline;
+	color:teal;}
+span.msoDel
+	{mso-style-name:"";
+	text-decoration:line-through;
+	color:red;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+ /* Page Definitions */
+ @page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:70.85pt 3.0cm 70.85pt 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
+
+</head>
+
+<body lang=EN-GB link="#000000" vlink="#954F72">
+
+<div class=WordSection1>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoTitle align=center style='text-align:center'><b><i><span
+lang=EN-US style='font-size:36.0pt;letter-spacing:.25pt'><img width=310
+height=355 id="Picture 16" src="User%20Guide_files/image001.png" alt=Molecule></span></i></b></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoTitleCxSpFirst align=center style='text-align:center'><span
+class=MsoBookTitle><span lang=EN-US style='font-size:36.0pt'>User Guide:</span></span></p>
+
+<p class=MsoTitleCxSpMiddle align=center style='text-align:center'><span
+class=MsoBookTitle><span lang=EN-US style='font-size:36.0pt'>Help and
+documentation</span></span></p>
+
+<p class=MsoTitleCxSpLast align=center style='text-align:center'><span
+class=MsoBookTitle><span lang=EN-US>(1.0.X)</span></span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US>&nbsp;</span></p>
+
+<span lang=EN-US style='font-size:11.0pt;line-height:107%;font-family:"Calibri",sans-serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US>&nbsp;</span></p>
+
+<div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0cm 0cm 0cm'>
+
+<h1><span lang=EN-US>Table of contents</span></h1>
+
+</div>
+
+<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
+lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-US><a href="#_Introduction">Introduction</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+class=MsoHyperlink><span lang=EN-US style='font-family:Symbol;text-decoration:
+none'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><span lang=EN-US><a href="#_Installation">Installation</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;letter-spacing:
+0pt;font-weight:normal;font-style:normal'><a href="#_Download">Download</a></span></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;letter-spacing:
+0pt;font-weight:normal;font-style:normal'><a
+href="#_Available_operating_systems">Available operating systems</a></span></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoHyperlink><span lang=EN-US style='font-family:"Courier New";
+text-decoration:none'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;letter-spacing:
+0pt;font-weight:normal;font-style:normal'><a href="#_Windows_distribution">Windows
+distribution</a></span></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+lang=EN-US><a href="#_MacOS_distribution">MacOS distribution</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Linux_distribution">Linux distribution</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:Symbol;
+letter-spacing:0pt;font-weight:normal;font-style:normal'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><span lang=EN-US><a href="#_Get_Started">Getting Started</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:Symbol;
+letter-spacing:0pt;font-weight:normal;font-style:normal'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><span lang=EN-US><a href="#_Modules">Modules</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Basic_modules">Basic Modules</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_RELS_CREATOR">RELS CREATOR</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_LEVEL_CREATOR">LEVEL CREATOR</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_LEVEL_CALIBRATOR">LEVEL CALIBRATOR</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_INTEGRATE">INTEGRATE</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_NORCOMBINE">NORCOMBINE</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_RATIOS">RATIOS</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_SBT">SBT</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Report_modules">Report Modules</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_REPORT">REPORT</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_SANSON">SANSON</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Compound_modules">Compound Modules</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_WSPP-SBT">WSPP-SBT</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_WSPPG-SBT">WSPPG-SBT</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_WPP-SBT">WPP-SBT</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoHyperlink><span lang=EN-US style='font-family:Wingdings;
+text-decoration:none'>§<span style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_WPPG-SBT">WPPG-SBT</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Special_parameters">Special Parameters</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Keywords_for_the">Keywords for the Task-Tables</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Multiple_samples">Multiple samples</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Asterisk_is_our">Asterisk is our jack of all trades</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_More_params">More params</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:108.0pt;text-indent:
+-18.0pt'><span class=MsoBookTitle><span lang=EN-US style='line-height:107%;
+font-family:Wingdings;letter-spacing:0pt;font-weight:normal;font-style:normal'>§<span
+style='font:7.0pt "Times New Roman"'>&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Filter_param_(in">Filter (in REPORT module)</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:Symbol;
+letter-spacing:0pt;font-weight:normal;font-style:normal'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><span lang=EN-US><a href="#_Adaptors">Input Adaptor</a></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+class=MsoHyperlink><span lang=EN-US>Input provided by user</span></span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:72.0pt;text-indent:-18.0pt'><span
+class=MsoBookTitle><span lang=EN-US style='line-height:107%;font-family:"Courier New";
+letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
+lang=EN-US><a href="#_Inputs_from_PD">Inputs adapted from Proteomic Pipelines
+results</a> </span></p>
+
+<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
+class=MsoHyperlink><span lang=EN-US style='font-family:Symbol;text-decoration:
+none'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span></span><span lang=EN-US><a href="#_References">References</a></span></p>
+
+<span class=MsoBookTitle><span lang=EN-US style='font-size:11.0pt;line-height:
+107%;font-family:"Calibri",sans-serif;letter-spacing:0pt;font-weight:normal;
+font-style:normal'><br clear=all style='page-break-before:always'>
+</span></span>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US>&nbsp;</span></p>
+
+<span lang=EN-US style='font-size:11.0pt;line-height:107%;font-family:"Calibri",sans-serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US>&nbsp;</span></p>
+
+<div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0cm 0cm 0cm'>
+
+<h1><a name="_Introduction"></a><span lang=EN-US>Introduction</span></h1>
+
+</div>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal><b>iSanXoT</b> is a standalone application for statistical
+analysis of mass spectrometry-based quantitative proteomics data.  iSanXoT
+builds upon SanXoT[1], our previous publicly available implementation of the
+weighted spectrum, peptide, and protein (WSPP) statistical model[3] using the
+Generic Integration Algorithm (GIA)[2].</p>
+
+<p class=MsoNormal>iSanXoT executes several kind of workflows for quantitative
+high-throughput proteomics, <b>systems biology </b>and the <b>statistical
+analysis</b>, <b>integration and comparison of experiments</b>.</p>
+
+<p class=MsoNormal>iSanXoT was developed by the <b><i>Cardiovascular Proteomics
+Lab</i></b>/<b><i>Proteomic Unit</i></b> at <b>The National Centre for Cardiovascular
+Research</b> (CNIC, <span style='color:#4472C4'><a href="https://www.cnic.es">https://www.cnic.es</a></span>).</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<h2>License</h2>
+
+<p class=MsoNormal>This application is licensed under a <b>Creative Commons
+Attribution-NonCommercial-NoDerivs 4.0 Unported License</b>.</p>
+
+<p class=MsoNormal><span style='color:#4472C4'><a
+href="https://creativecommons.org/licenses/by-nc-nd/4.0/">https://creativecommons.org/licenses/by-nc-nd/4.0/</a></span></p>
+
+<h4><span lang=EN-US>You are free to:</span></h4>
+
+<p class=MsoNormal><span lang=EN-US>Share - copy and redistribute the material
+in any medium or format.</span></p>
+
+<p class=MsoNormal><span lang=EN-US>The licensor cannot revoke these freedoms
+as long as you follow the license terms.</span></p>
+
+<h3><span lang=EN-US>Under the following terms</span></h3>
+
+<h4><span lang=EN-US>Attribution:</span></h4>
+
+<p class=MsoNormal><span lang=EN-US>You must give appropriate credit, provide a
+link to the license, and indicate if changes were made. You may do so in any
+reasonable manner, but not in any way that suggests the licensor endorses you
+or your use.</span></p>
+
+<h4><span lang=EN-US>NonCommercial:</span></h4>
+
+<p class=MsoNormal><span lang=EN-US>You may not use the material for commercial
+purposes.</span></p>
+
+<h4><span lang=EN-US>NoDerivatives:</span></h4>
+
+<p class=MsoNormal><span lang=EN-US>If you remix, transform, or build upon the
+material, you may not distribute the modified material.</span></p>
+
+<h4><span lang=EN-US>No additional restrictions:</span></h4>
+
+<p class=MsoNormal><span lang=EN-US>You may not apply legal terms or
+technological measures that legally restrict others from doing anything the
+license permits.</span></p>
+
+<h4><span lang=EN-US>Notices</span></h4>
+
+<p class=MsoNormal><span lang=EN-US>You do not have to comply with the license
+for elements of the material in the public domain or where your use is
+permitted by an applicable exception or limitation. No warranties are given.
+The license may not give you all of the permissions necessary for your intended
+use. For example, other rights such as publicity, privacy, or moral rights may
+limit how you use the material.</span></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<span lang=EN-US style='font-size:11.0pt;line-height:107%;font-family:"Calibri",sans-serif'><br
+clear=all style='page-break-before:always'>
+</span>
+
+<p class=MsoNormal align=left style='text-align:left'><span lang=EN-US>&nbsp;</span></p>
+
 <div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0cm 0cm 0cm'>
 
 <h1><a name="_Installation"></a><span lang=EN-US>Installation</span></h1>
@@ -16,9 +811,8 @@
 <p class=MsoNormal>The multiple releases are available in the
 &quot;release&quot; section, located in the following link:</p>
 
-<p class=MsoNormal style='text-indent:35.4pt'><span lang=EN-US><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/releases"><span lang=EN-GB
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/releases</span></a></span></p>
+<p class=MsoNormal style='text-indent:35.4pt'><span style='color:#4472C4'><a
+href="https://github.com/CNIC-Proteomics/iSanXoT/releases">https://github.com/CNIC-Proteomics/iSanXoT/releases</a></span></p>
 
 <p class=MsoNormal align=left style='text-align:left'>&nbsp;</p>
 
@@ -79,8 +873,8 @@ style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
 width=406 height=316 id="Picture 22" src="User%20Guide_files/image005.png"
 alt="Installing window"></span></p>
 
-<p class=MsoNormal><span lang=EN-US>Once the installation has been completed,
-you are ready to run .</span></p>
+<p class=MsoNormal><span lang=EN-US>Once the installation has been completed, you
+are ready to run .</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
@@ -225,8 +1019,8 @@ font-style:normal'>&nbsp;</span></em></p>
 
 <p class=MsoNormal><span lang=EN-US>The first time iSanXoT is run a window will
 show up displaying a progress bar to inform you about the percentage of
-packages that have been installed. These packages contain the libraries
-required by iSanXoT’s backend, and are installed the first time you open the
+packages that have been installed. These packages contain the libraries required
+by iSanXoT’s backend, and are installed the first time you open the
 application.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
@@ -245,7 +1039,7 @@ window.</a></span></b></p>
 
 <p class=MsoNormal><span lang=EN-US>WARNING: If valid changes were made to your
 project, make sure to save it before quitting iSanXoT, as any changes will be
-lost otherwise (you won’t be prompted for saving upon closing).  </span></p>
+lost otherwise (you won’t be prompted for saving upon closing).  </span></p>
 
 <p class=MsoNormal style='margin-left:18.0pt'><span lang=EN-US>To close the
 iSanXoT application:</span></p>
@@ -333,9 +1127,9 @@ help.</span></p>
 
 <p class=MsoListParagraph style='text-indent:-18.0pt'><span lang=EN-US>1.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span
-lang=EN-US>Five tabs are displayed in iSanXoT’s project page. The Input tab
-displays the Project folder, where iSanXoT output files are stored, as well as
-the Identification file used in the project (see <a href="#_Adaptors">Input Adaptor</a>
+lang=EN-US>Five tabs are displayed in iSanXoT’s project page. The Input tab displays
+the Project folder, where iSanXoT output files are stored, as well as the
+Identification file used in the project (see <a href="#_Adaptors">Input Adaptor</a>
 Section). The remaining four tabs give access to iSanXoT modules: <a
 href="#_Relation_tables_module">Relation Tables</a>, <a href="#_Basic_modules_1">Basic
 Modules</a>, <a href="#_Compound_modules">Compound Modules</a>, and <a
@@ -386,8 +1180,8 @@ workflow is saved.</span></p>
 
 <h4><span lang=EN-US>Export Workflow</span></h4>
 
-<p class=MsoNormal><span lang=EN-US>The export workflow saves the task-tables
-of a workflow in the folder indicated by the user.</span></p>
+<p class=MsoNormal><span lang=EN-US>The export workflow saves the task-tables of
+a workflow in the folder indicated by the user.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -422,7 +1216,7 @@ following folders are necessary to shape your project:</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US>-<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Exps,   to store the files created by the Input
+</span></span><span lang=EN-US>Exps,   to store the files created by the Input
 Data adapters.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
@@ -467,8 +1261,8 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 </span></span><span lang=EN-US>Workflow logs table displays status for the jobs
 set up in the workflow modules. If you click on a row you will see the trace
 log of the involved</span><span class=MsoCommentReference><span lang=EN-US
-style='font-size:8.0pt;line-height:107%'> j</span></span><span lang=EN-US>obs (unless 
-the job status is “cached”).</span></p>
+style='font-size:8.0pt;line-height:107%'> j</span></span><span lang=EN-US>obs (unless
+ the job status is “cached”).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=378 height=262 id="Picture 98"
@@ -518,8 +1312,8 @@ relation tables used by the iSanXoT modules.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>The Basic modules call the individual scripts
-included in the SanXoT software package [1].</span></p>
+</span></span><span lang=EN-US>The Basic modules call the individual scripts included
+in the SanXoT software package [1].</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -548,7 +1342,7 @@ CREATOR</span></h3>
 <p class=MsoNormal><span lang=EN-US>This module generates relation tables from tab-separated
 values (TSV) files. Relation tables, which are TSV files relating lower-level
 identifiers (e.g. peptides) to the corresponding higher-level elements (e.g.
-proteins),  are required for module execution. For this reason, the naming convention
+proteins),  are required for module execution. For this reason, the naming convention
 for the file indicated under “Relation Table to be created” in the RELS CREATOR
 task table is <i>lower level + “2” + higher level</i>; e.g. whether an
 integration is from the “peptide” level to the “protein” level, a relation
@@ -616,10 +1410,10 @@ lang=EN-US>Basic modules</span></h2>
 <h3><a name="_LEVEL_CREATOR"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>LEVEL
 CREATOR</span></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module creates levels, which are TSV
-files containing identifiers, log<sub>2</sub>-ratio values and statistical
-weight values. The data are extracted from the Identification/Quantification
-file (see <a href="#_Adaptors">Input Adaptor</a> section).</span></p>
+<p class=MsoNormal><span lang=EN-US>This module creates levels, which are TSV files
+containing identifiers, log<sub>2</sub>-ratio values and statistical weight values.
+The data are extracted from the Identification/Quantification file (see <a
+href="#_Adaptors">Input Adaptor</a> section).</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The following fields are displayed in the
 LEVEL CREATOR task table (</span><span lang=EN-US><b>Figure 7</b></span><span
@@ -633,8 +1427,8 @@ This checkbox field indicates whether to force the execution or not.</span></p>
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Experiment</span></i><span lang=EN-US> is the
-column header that designates which elements from the Identification file will
-be used to create the level indicated. </span></p>
+column header that designates which elements from the Identification file will be
+used to create the level indicated. </span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -679,16 +1473,16 @@ CREATOR module.</span></b></p>
 <h3><a name="_LEVEL_CALIBRATOR"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>LEVEL
 CALIBRATOR</span></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module calibrates the above-described
-levels using the “Klibrate” program included in the SanXoT software package
-[1].To perform the calibration, two parameters (weight constant and variance) are
-iteratively calculated using the Levenberg-Marquardt algorithm (for more details
-see the information about “Klibrate” in the SanXoT software package [1]).</span></p>
+<p class=MsoNormal><span lang=EN-US>This module calibrates the above-described levels
+using the “Klibrate” program included in the SanXoT software package [1].To
+perform the calibration, two parameters (weight constant and variance) are iteratively
+calculated using the Levenberg-Marquardt algorithm (for more details see the information
+about “Klibrate” in the SanXoT software package [1]).</span></p>
 
-<p class=MsoNormal><span lang=EN-US>The output calibrated level contains new
-statistic weight values for the identifier and log<sub>2</sub>-ratio elements displayed
-in the uncalibrated level data file. This is necessary for the levels to be
-used as inputs to the INTEGRATE module.</span></p>
+<p class=MsoNormal><span lang=EN-US>The output calibrated level contains new statistic
+weight values for the identifier and log<sub>2</sub>-ratio elements displayed in
+the uncalibrated level data file. This is necessary for the levels to be used
+as inputs to the INTEGRATE module.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -781,8 +1575,9 @@ CALIBRATOR module.</span></b></p>
 <h3><a name="_INTEGRATE"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>INTEGRATE</span></h3>
 
 <p class=MsoNormal><span lang=EN-US>The INTEGRATE module performs statistical
-calculations based on the WSPP model by iteratively applying the generic
-integration algorithm (GIA) [2] on calibrated data files (</span><span lang=EN-US><b>Figure 10</b></span><span lang=EN-US>). </span></p>
+calculations based on the WSPP model by iteratively applying the generic integration
+algorithm (GIA) [2] on calibrated data files (</span><span
+lang=EN-US><b>Figure 10</b></span><span lang=EN-US>). </span></p>
 
 <p class=MsoNormal><span lang=EN-US>Integrations are carried out from lower level
 data to higher level data (e.g. from the peptide level to the protein level and
@@ -813,8 +1608,8 @@ quantitative value).</span></p>
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US>2.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span
 lang=EN-US>A relation table, which links the lower level identifiers to those
-in the higher level. This file contains two columns: higher level identifiers
-on the left and lower level identifiers on the right.</span></p>
+in the higher level. This file contains two columns: higher level identifiers on
+the left and lower level identifiers on the right.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=582 height=524 id="Picture 41"
@@ -829,8 +1624,8 @@ cal</span></p>
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>For every integration, the SanXoT program calculates
-the general variance using a robust iterative method. Then SanXoTSieve is used
-to tag outlier elements [3] by assessing the probability that a lower level element
+the general variance using a robust iterative method. Then SanXoTSieve is used to
+tag outlier elements [3] by assessing the probability that a lower level element
 be a significant outlier of the standardized (i.e. N(0,1)) log<sub>2</sub>-ratio
 distribution. The most extreme outliers are thus removed sequentially and the
 integration repeated until all outliers below a user-defined false discovery
@@ -892,8 +1687,7 @@ parameters (</span><span lang=EN-US><b>Figure 13</b></span><span lang=EN-US>):</
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US> is the name of the folder where the level data and statistics are 
-saved.</span></p>
+lang=EN-US> is the name of the folder where the level data and statistics are  saved.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -903,9 +1697,9 @@ variance.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>FDR</span></i><span lang=EN-US> is an FDR
-threshold other than the default value (0.01, i.e. 1%) for outlier removal. If “0”
-is specified as the FDR value, then no outliers will be discarded.</span></p>
+</span></span><i><span lang=EN-US>FDR</span></i><span lang=EN-US> is an FDR threshold
+other than the default value (0.01, i.e. 1%) for outlier removal. If “0” is
+specified as the FDR value, then no outliers will be discarded.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -948,24 +1742,24 @@ NORCOMBINE module used to combine technical or biological replicates.</span></b>
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>Experiment merging relies on the “Cardenio”
-program from the SanXoT software package [1], which is used to generate merged
-data files and relation tables that are later integrated to the grouped level
-using “SanXoT” and “SanXoTSieve” (</span><span
-lang=EN-US><b>Figure 14</b></span><span lang=EN-US>).</span></p>
+program from the SanXoT software package [1], which is used to generate merged data
+files and relation tables that are later integrated to the grouped level using “SanXoT”
+and “SanXoTSieve” (</span><span lang=EN-US><b>Figure 14</b></span><span
+lang=EN-US>).</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
-<p class=MsoNormal><span lang=EN-US>NORCOMBINE requires the user to specify
-which <i>lowerNorm</i> files contain the necessary data for the samples to be
+<p class=MsoNormal><span lang=EN-US>NORCOMBINE requires the user to specify which
+<i>lowerNorm</i> files contain the necessary data for the samples to be
 combined. These <i>lowerNorm</i> files, previously generated by the INTEGRATE
-module, display the lower level identifiers on the left, followed by the
-corresponding centred log<sub>2</sub>-ratio values (i.e. the values obtained
-after subtracting the high level value) in the second column, and either the integration
+module, display the lower level identifiers on the left, followed by the corresponding
+centred log<sub>2</sub>-ratio values (i.e. the values obtained after
+subtracting the high level value) in the second column, and either the integration
 statistical weight (in the case of <i>lowerNormV</i>) or the variance (for <i>lowerNormW).</i>
 The SanXoT program “Cardenio” [1] is then used to generate merged data files
 and relation tables that are later integrated to the grouped level using
 “SanXoT” and “SanXoTSieve” (</span><span lang=EN-US><b>Figure 15</b></span><span
-lang=EN-US>).  </span></p>
+lang=EN-US>).  </span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=452 height=522 id="Picture 115"
@@ -977,8 +1771,8 @@ src="User%20Guide_files/image024.png"></span></p>
 
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
-<p class=MsoNormal><span lang=EN-US>The default NORCOMBINE module task table
-shows the following fields (</span><span lang=EN-US><b>Figure 16</b></span><span
+<p class=MsoNormal><span lang=EN-US>The default NORCOMBINE module task table shows
+the following fields (</span><span lang=EN-US><b>Figure 16</b></span><span
 lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
@@ -1067,11 +1861,11 @@ parameters in the NORCOMBINE module.</span></b></p>
 
 <p class=MsoNormal><span lang=EN-US>This module prepares the data file and
 relation table required as a first step in the calculation of a ratio defined
-by the user (e.g KO vs WT). For that, the new log<sub>2</sub>-ratio is
-calculated as the difference between numerator and denominator values, whereas
-the corresponding statistical weight is assessed according to the method indicated
-by the user in the V Method filed of the RATIOS task table (</span><span lang=EN-US><b>Figure 18</b></span><span lang=EN-US> and </span><span
-lang=EN-US><b>Figure 19</b></span><span lang=EN-US>): </span></p>
+by the user (e.g KO vs WT). For that, the new log<sub>2</sub>-ratio is calculated
+as the difference between numerator and denominator values, whereas the corresponding
+statistical weight is assessed according to the method indicated by the user in
+the V Method filed of the RATIOS task table (</span><span
+lang=EN-US><b>Figure 18</b></span><span lang=EN-US> and </span><span lang=EN-US><b>Figure 19</b></span><span lang=EN-US>): </span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1215,16 +2009,16 @@ and statistical weight values other than than “Sample folder(s)”.</span></p>
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Lower-Higher level</span></i><span
-lang=EN-US> and <i>Int(ermediate)-Higher level </i>specify an alternative
-higher level other than the grand mean of the lower level elaments.</span></p>
+lang=EN-US> and <i>Int(ermediate)-Higher level </i>specify an alternative higher
+level other than the grand mean of the lower level elaments.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Low(er) &gt; Int(ermediate)</span></i><span
 lang=EN-US> Tag and <i>Int(ermediate) &gt; Hig(her) Tag</i> label lower and
 intermediate level elements to be included or discarded in the calculation of
-variance when carrying out the lower level &gt; intermediate level and the
-intermediate level &gt; higher level integration, respectively.</span></p>
+variance when carrying out the lower level &gt; intermediate level and the intermediate
+level &gt; higher level integration, respectively.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1240,8 +2034,8 @@ lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman
 </span></span><i><span lang=EN-US>Low(er) &gt; Int(ermediate) Var(x)</span></i><span
 lang=EN-US> and <i>Int(ermediate) &gt; Hig(her) Var(x)</i> indicate the
 variance to be used in the lower level &gt; intermediate level and intermediate
-level &gt; higher level integration, respectively, as an alternative to the
-variance calculated in the lower level &gt; intermediate level integration.</span></p>
+level &gt; higher level integration, respectively, as an alternative to the variance
+calculated in the lower level &gt; intermediate level integration.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1749,17 +2543,17 @@ module.</span></b></p>
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>For instance, the first row of the task table
-shown in </span><span lang=EN-US><b>Figure 28</b></span><span lang=EN-US>
-prompts the REPORT module to read the variable “n” from the <i>scan2peptide_outStats.tsv</i>
+shown in </span><span lang=EN-US><b>Figure 28</b></span><span lang=EN-US> prompts
+the REPORT module to read the variable “n” from the <i>scan2peptide_outStats.tsv</i>
 file that contains the statistical outcome from the scan &gt; peptide integration
-  (the asterisk wildcard character in <i>Sample folder(s)</i> causes REPORT to
-retrieve the “n” variable from every sample). These “n” values are written to a
-report file named “Nscan_pep” that is stored in the project “reports” folder.</span></p>
+  (the asterisk wildcard character in <i>Sample folder(s)</i> causes REPORT to retrieve
+the “n” variable from every sample). These “n” values are written to a report
+file named “Nscan_pep” that is stored in the project “reports” folder.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The second row instructs the module to read
 the variables “Xinf”, “Z” and “FDR” from the statistical outcome of the peptide
-&gt; protein integration (once again for every sample). These values are
-written to a report file named “Nscan_Normpep_prot_XZ”.</span></p>
+&gt; protein integration (once again for every sample). These values are written
+to a report file named “Nscan_Normpep_prot_XZ”.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -1808,8 +2602,8 @@ parameters in the REPORT module.</span></b></p>
 report</i> and <i>Merge with report</i> are merged according to the column
 header that they share. Thus, the REPORT task table shown in </span><span lang=EN-US><b>Figure 30</b></span><span lang=EN-US> will cause the module to incorporate
 the number of scans per peptide, displayed in the report “Nscan_pep”, to the
-report “Nscan_Normpep_prot_XZ”, as these two reports share the lower level
-elements showing under the “peptide” header.</span></p>
+report “Nscan_Normpep_prot_XZ”, as these two reports share the lower level elements
+showing under the “peptide” header.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=588 height=144 id="Picture 26"
@@ -1826,16 +2620,16 @@ report, as these two reports share the lower level elements showing under the
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
-<p class=MsoNormal><span lang=EN-US>In addition, it is possible to incorporate
-additional data from one or more relation tables into the reports  (</span><span lang=EN-US><b>Figure 31</b></span><span lang=EN-US>). When a given relation
+<p class=MsoNormal><span lang=EN-US>In addition, it is possible to incorporate additional
+data from one or more relation tables into the reports  (</span><span lang=EN-US><b>Figure 31</b></span><span lang=EN-US>). When a given relation
 table is indicated under <i>Add columns from relation table</i>, the REPORT
-module will first attempt to incorporate to the <i>Output report</i>
-(“Npep_Quanprot_cat” in the example) the elements related to the <i>Lower level</i>
-(“protein” in this case) elements in the relation table. If the <i>Lower level</i>
-elements are missing in the relation table, then REPORT will try to incorporate
-the elements related to the Higher level (“category” in this case) instead. If
-neither the <i>Lower level</i> nor the <i>Higher level</i> can be found in the
-relation table, then no action is performed. </span></p>
+module will first attempt to incorporate to the <i>Output report</i> (“Npep_Quanprot_cat”
+in the example) the elements related to the <i>Lower level</i> (“protein” in
+this case) elements in the relation table. If the <i>Lower level</i> elements are
+missing in the relation table, then REPORT will try to incorporate the elements
+related to the Higher level (“category” in this case) instead. If neither the <i>Lower
+level</i> nor the <i>Higher level</i> can be found in the relation table, then
+no action is performed. </span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=597 height=94 id="Picture 27"
@@ -1847,8 +2641,8 @@ contains a column with protein identifiers under the “protein” header and
 another column with the corresponding gene name under the “gene” header,
 whereas the relation table “protein2description” contains, apart from the
 “protein” elements, a column with the corresponding protein description. The
-first task table row will prompt REPORT to incorporate the gene names and
-protein descriptions contained in the  relation tables to the report file “Npep_Quanprot_cat”
+first task table row will prompt REPORT to incorporate the gene names and protein
+descriptions contained in the  relation tables to the report file “Npep_Quanprot_cat”
 report file, as “protein” is the </span><span lang=EN-US style='font-style:
 normal'>Lower level</span><span lang=EN-US> they all three share.</span></p>
 
@@ -1869,8 +2663,8 @@ integration when the (n)umber of proteins per category is greater than 100.</spa
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><span lang=EN-US>n_protein2category &gt;= 5 &amp;
 n_protein2category &lt;= 100 retrieves the variables Z and FDR for the category
-&gt; categoryall integration when the (n)umber of proteins per category is  in
-the [5, 100] range.</span></p>
+&gt; categoryall integration when the (n)umber of proteins per category is  in the
+[5, 100] range.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1919,7 +2713,8 @@ This checkbox field indicates whether to force the execution or not.</span></p>
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Sample folder(s)</span></i><span lang=EN-US>
-indicates the names of the folder(s) where the lower level data file is located.</span></p>
+indicates the names of the folder(s) where the lower level data file is
+located.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -2045,10 +2840,10 @@ border=0 width=263 height=262 id="Picture 60"
 src="User%20Guide_files/image048.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>We can reduce this expression even more
-using just an asterisk: the first row of the following task table performs the
-integrations peptide &gt; protein, protein &gt; category, peptide &gt;
-peptideall, protein &gt; proteinall, and category &gt; categoryall in every
-sample folder defined with LEVEL CREATOR.</span></p>
+using just an asterisk: the first row of the following task table performs the integrations
+peptide &gt; protein, protein &gt; category, peptide &gt; peptideall, protein
+&gt; proteinall, and category &gt; categoryall in every sample folder defined
+with LEVEL CREATOR.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=272 height=147 id="Picture 63"
@@ -2063,8 +2858,9 @@ the Task-Table called “More params”. This column allows you to provide advan
 parameters for the SanXoT programs [1]. The program descriptions are in the
 following wiki link:</span></p>
 
-<p class=MsoNormal><span lang=EN-US><a
-href="https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package">https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package</a></span></p>
+<p class=MsoNormal><span lang=EN-US style='color:red'><a
+href="https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package"><span
+style='color:windowtext'>https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package</span></a></span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -2082,8 +2878,7 @@ lang=EN-US>&quot;sanxot1&quot;: &quot; -m 300 -g &quot;, &quot;sanxot2&quot;:
 
 <p class=MsoNormal><span lang=EN-US>In above example the first “sanxot” program
 that compose the INTEGRATE module, receives the “-m 300 -g” as parameter, and
-the second “sanxot” receives also the parameter &quot;-s
---sweepdecimals=2.5&quot;.</span></p>
+the second “sanxot” receives also the parameter &quot;-s --sweepdecimals=2.5&quot;.</span></p>
 
 <p class=MsoNormal style='margin-left:35.4pt'><span lang=EN-US>WSPP-SBT:</span></p>
 
@@ -2113,19 +2908,18 @@ sanxot1, sanxotsieve, sanxot2 </span></p>
 l2i_sanxot2, i2h_sanxot1, i2h_sanxotsieve, i2h_sanxot2, l2h_sanxot1,
 l2h_sanxotsieve, l2h_sanxot2</span></p>
 
-<p class=MsoNormal><span lang=EN-US>WSPP_SBT: level_creator, klibrate,
-s2p_sanxot1, s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve,
-p2q_sanxot2, q2c_sanxot1, q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1,
-p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve, q2a_sanxot2,
-c2a_sanxot1, c2a_sanxotsieve, c2a_sanxot2</span></p>
+<p class=MsoNormal><span lang=EN-US>WSPP_SBT: level_creator, klibrate, s2p_sanxot1,
+s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve, p2q_sanxot2, q2c_sanxot1,
+q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1, p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1,
+q2a_sanxotsieve, q2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve, c2a_sanxot2</span></p>
 
-<p class=MsoNormal><span lang=EN-US>WSPPG_SBT: level_creator, klibrate,
-s2p_sanxot1, s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve,
-p2q_sanxot2, p2g_sanxot1, p2g_sanxotsieve, p2g_sanxot2, q2g_sanxot1,
-q2g_sanxotsieve, q2g_sanxot2, g2c_sanxot1, g2c_sanxotsieve, g2c_sanxot2,
-p2a_sanxot1, p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve,
-q2a_sanxot2, g2a_sanxot1, g2a_sanxotsieve, g2a_sanxot2, c2a_sanxot1,
-c2a_sanxotsieve, c2a_sanxot2</span></p>
+<p class=MsoNormal><span lang=EN-US>WSPPG_SBT: level_creator, klibrate, s2p_sanxot1,
+s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve, p2q_sanxot2,
+p2g_sanxot1, p2g_sanxotsieve, p2g_sanxot2, q2g_sanxot1, q2g_sanxotsieve,
+q2g_sanxot2, g2c_sanxot1, g2c_sanxotsieve, g2c_sanxot2, p2a_sanxot1,
+p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve, q2a_sanxot2,
+g2a_sanxot1, g2a_sanxotsieve, g2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve,
+c2a_sanxot2</span></p>
 
 <p class=MsoNormal><span lang=EN-US>WPP_SBT: level_creator, klibrate, p2q_sanxot1,
 p2q_sanxotsieve, p2q_sanxot2, q2c_sanxot1, q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1,
@@ -2161,8 +2955,8 @@ variables are FDR and the related number (n_rel). For example:</span></p>
 <p class=MsoNormal style='text-indent:35.4pt'><span lang=EN-US>([FDR] &lt;
 0.05) &amp; ([n_rel] &gt;= 10) &amp; ([n_rel] &lt;= 100)</span></p>
 
-<p class=MsoNormal><span lang=EN-US>Different variables can be combined using
-the comparisons: &gt;=, &lt;=, !=, &lt;&gt;, ==, &gt;, &lt;; and using logical
+<p class=MsoNormal><span lang=EN-US>Different variables can be combined using the
+comparisons: &gt;=, &lt;=, !=, &lt;&gt;, ==, &gt;, &lt;; and using logical
 operators “and” (&amp;), “or” (||), and “not” (!). </span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
@@ -2200,7 +2994,7 @@ file</i>, which contains the identification and quantification data, or have the
 <i>Input Adaptor</i> prepare this file from the results obtained using any of
 the mainstream proteomics pipelines. Please indicate in the <i>Project folder</i>
 field the path to the folder where <i>iSanXoT</i> output files will be stored,
-then choose one of two options (Fig. 35):   </span></p>
+then choose one of two options (Fig. 35):   </span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=485 height=418 id="Group 9"
@@ -2213,8 +3007,8 @@ lang=EN-US style='font-style:normal'>Input Adaptor</span><span lang=EN-US> menu.
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <h3><a name="_Main_Inputs"></a><a name="_Main_Input"></a><span lang=EN-US
-style='font-family:"Calibri",sans-serif'>User-provided
-Identification/Quantification file </span></h3>
+style='font-family:"Calibri",sans-serif'>User-provided Identification/Quantification
+file </span></h3>
 
 <p class=MsoNormal><span lang=EN-US>Choose this option if you already have an
 Identification/Quantification file that meets the following conditions (Fig.
@@ -2237,8 +3031,8 @@ intensity values to be integrated.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Every data row is unambiguously identified by
-means an alphanumeric identifier.</span></p>
+</span></span><span lang=EN-US>Every data row is unambiguously identified by means
+an alphanumeric identifier.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -2280,9 +3074,9 @@ Identification/Quantification file from proteomics pipelines.</span></b></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>The top panel lists the files included in the
-folder indicated by the user. Here you can select one or more result files to
-be considered by the <i>Input Adaptor</i> for preparing the  Identification/Quantification
+</span></span><span lang=EN-US>The top panel lists the files included in the folder
+indicated by the user. Here you can select one or more result files to be
+considered by the <i>Input Adaptor</i> for preparing the  Identification/Quantification
 file. Please bear in mind that the result files selected must have the same
 column headers.</span></p>
 
@@ -2328,11 +3122,10 @@ lang=EN-US>) has been selected (quantitative data were provided by the </span><s
 lang=EN-US style='font-style:normal'>TMT-Integrator</span><span lang=EN-US>
 module included in </span><span lang=EN-US style='font-style:normal'>FragPipe</span><span
 lang=EN-US>). The bottom panel is used to create identifiers by concatenating
-result file headers. In this case, unambiguous scan identification is achieved
-by concatenating </span><span lang=EN-US style='font-style:normal'>Spectrum
-File</span><span lang=EN-US> and </span><span lang=EN-US style='font-style:
-normal'>Charge</span><span lang=EN-US> items, whereas the </span><span
-lang=EN-US style='font-style:normal'>Identification/Quantification</span><span
+result file headers. In this case, unambiguous scan identification is achieved by
+concatenating </span><span lang=EN-US style='font-style:normal'>Spectrum File</span><span
+lang=EN-US> and </span><span lang=EN-US style='font-style:normal'>Charge</span><span
+lang=EN-US> items, whereas the </span><span lang=EN-US style='font-style:normal'>Identification/Quantification</span><span
 lang=EN-US> file will incorporate an additional </span><span lang=EN-US
 style='font-style:normal'>PepID</span><span lang=EN-US> column displaying the
 data items included in the </span><span lang=EN-US style='font-style:normal'>Modified
