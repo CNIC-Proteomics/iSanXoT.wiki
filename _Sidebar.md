@@ -3,7 +3,7 @@
 + [Installation](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Installation)
 + [Getting Started](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Getting-Started)
 + [Modules](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Modules)
-  * [Relation Table Module](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Relation-Table-Module)
+  * [Relation Tables Module](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Relation-Tables-Module)
   * [Basic Modules](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Basic-Modules)
   * [Compound Modules](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Compound-Modules)
   * [Report Modules](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Report-Modules)
