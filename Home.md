@@ -35,5 +35,5 @@ For more details, read the [INSTALL](User-Guide#Installation) file.
 
 User Guides for iSanXoT in PDF:
 
-+ [User_Guide_iSanXoT-1.0.1.pdf](docs/User_Guide_iSanXoT-1.0.1.pdf)
++ [User_Guide_iSanXoT-1.0.1.pdf](docs/user_guides/User_Guide_iSanXoT-1.0.1.pdf)
 
