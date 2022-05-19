@@ -16,8 +16,9 @@
 <p class=MsoNormal>The multiple releases are available in the
 &quot;release&quot; section, located in the following link:</p>
 
-<p class=MsoNormal style='text-indent:35.4pt'><span style='color:#4472C4'><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/releases">https://github.com/CNIC-Proteomics/iSanXoT/releases</a></span></p>
+<p class=MsoNormal style='text-indent:35.4pt'><span lang=EN-US><a
+href="https://github.com/CNIC-Proteomics/iSanXoT/releases"><span lang=EN-GB
+style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/releases</span></a></span></p>
 
 <p class=MsoNormal align=left style='text-align:left'>&nbsp;</p>
 
@@ -78,8 +79,8 @@ style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
 width=406 height=316 id="Picture 22" src="User%20Guide_files/image005.png"
 alt="Installing window"></span></p>
 
-<p class=MsoNormal><span lang=EN-US>Once the installation has been completed, you
-are ready to run .</span></p>
+<p class=MsoNormal><span lang=EN-US>Once the installation has been completed,
+you are ready to run .</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
@@ -224,8 +225,8 @@ font-style:normal'>&nbsp;</span></em></p>
 
 <p class=MsoNormal><span lang=EN-US>The first time iSanXoT is run a window will
 show up displaying a progress bar to inform you about the percentage of
-packages that have been installed. These packages contain the libraries required
-by iSanXoT’s backend, and are installed the first time you open the
+packages that have been installed. These packages contain the libraries
+required by iSanXoT’s backend, and are installed the first time you open the
 application.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
@@ -244,10 +245,10 @@ window.</a></span></b></p>
 
 <p class=MsoNormal><span lang=EN-US>WARNING: If valid changes were made to your
 project, make sure to save it before quitting iSanXoT, as any changes will be
-lost otherwise (you won’t be prompted for saving upon closing).  </span></p>
+lost otherwise (you won’t be prompted for saving upon closing).  </span></p>
 
-<p class=MsoNormal style='margin-left:18.0pt'><span lang=EN-US>To close the iSanXoT
-application:</span></p>
+<p class=MsoNormal style='margin-left:18.0pt'><span lang=EN-US>To close the
+iSanXoT application:</span></p>
 
 <p class=MsoNormal style='margin-left:18.0pt'><span lang=EN-US>In Windows and
 Linux: choose <i>Project &gt; Exit</i>, or click the X in the upper right
@@ -298,7 +299,7 @@ lang=EN-US>3</span></b><b><span lang=EN-US>. Window that creates a new project.<
 <h4><span lang=EN-US>Opening a project</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>By selecting <i>Project &gt; Open Project</i>
-a s a folder selection dialog box shows up that allows the user to indicate the
+as a folder selection dialog box shows up that allows the user to indicate the
 location of an already existing project folder to be opened by iSanXoT.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
@@ -306,9 +307,7 @@ location of an already existing project folder to be opened by iSanXoT.</span></
 <h3><span lang=EN-US>iSanXoT Main Window</span></h3>
 
 <p class=MsoNormal><span lang=EN-US>The iSanXoT main window consists of an
-overhead menu, adaptor and module tabs, and content and execution panels (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-4</ins></span></b></span><span lang=EN-US>).</span></p>
+overhead menu, adaptor and module tabs, and content and execution panels (</span><span lang=EN-US><b>Figure 4</b></span><span lang=EN-US>).</span></p>
 
 <h4><span lang=EN-US>Menu</span></h4>
 
@@ -334,9 +333,9 @@ help.</span></p>
 
 <p class=MsoListParagraph style='text-indent:-18.0pt'><span lang=EN-US>1.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span
-lang=EN-US>Five tabs are displayed in iSanXoT’s project page. The Input tab displays
-the Project folder, where iSanXoT output files are stored, as well as the
-Identification file used in the project (see <a href="#_Adaptors">Input Adaptor</a>
+lang=EN-US>Five tabs are displayed in iSanXoT’s project page. The Input tab
+displays the Project folder, where iSanXoT output files are stored, as well as
+the Identification file used in the project (see <a href="#_Adaptors">Input Adaptor</a>
 Section). The remaining four tabs give access to iSanXoT modules: <a
 href="#_Relation_tables_module">Relation Tables</a>, <a href="#_Basic_modules_1">Basic
 Modules</a>, <a href="#_Compound_modules">Compound Modules</a>, and <a
@@ -366,8 +365,8 @@ the specific Input element or Module selected.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The execution panel, located on the bottom
 of the main window, allows the user to indicate the number of processors to be
-used by iSanXoT. The Start button launches the execution of the workflow shaped
-by the Input elements and Modules.</span></p>
+used by iSanXoT, 4 by default. The Start button launches the execution of the
+workflow shaped by the Input elements and Modules.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -377,9 +376,7 @@ by the Input elements and Modules.</span></p>
 instructs iSanXoT how to process the data provided by the input file(s) . While
 the whole project, including workflow and data, can be saved as indicated below
 (see the <a href="#_Saving_a_project">Saving a project</a> section), there is a
-way to import and export just the workflow structure using iSanXoT menu (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-2</ins></span></b></span><span lang=EN-US>).</span></p>
+way to import and export just the workflow structure using iSanXoT menu (</span><span lang=EN-US><b>Figure 2</b></span><span lang=EN-US>).</span></p>
 
 <h4><span lang=EN-US>Import Workflow</span></h4>
 
@@ -389,8 +386,8 @@ workflow is saved.</span></p>
 
 <h4><span lang=EN-US>Export Workflow</span></h4>
 
-<p class=MsoNormal><span lang=EN-US>The export workflow saves the task-tables of
-a workflow in the folder indicated by the user.</span></p>
+<p class=MsoNormal><span lang=EN-US>The export workflow saves the task-tables
+of a workflow in the folder indicated by the user.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -425,7 +422,7 @@ following folders are necessary to shape your project:</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US>-<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Exps,   to store the files created by the Input
+</span></span><span lang=EN-US>Exps,   to store the files created by the Input
 Data adapters.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
@@ -470,8 +467,8 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 </span></span><span lang=EN-US>Workflow logs table displays status for the jobs
 set up in the workflow modules. If you click on a row you will see the trace
 log of the involved</span><span class=MsoCommentReference><span lang=EN-US
-style='font-size:8.0pt;line-height:107%'> j</span></span><span lang=EN-US>obs (unless
- the job status is “cached”).</span></p>
+style='font-size:8.0pt;line-height:107%'> j</span></span><span lang=EN-US>obs (unless 
+the job status is “cached”).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=378 height=262 id="Picture 98"
@@ -521,8 +518,8 @@ relation tables used by the iSanXoT modules.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>The Basic modules call the individual scripts included
-in the SanXoT software package [1].</span></p>
+</span></span><span lang=EN-US>The Basic modules call the individual scripts
+included in the SanXoT software package [1].</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -548,19 +545,17 @@ name="_Relation_tables_module"></a><span lang=EN-US>Relation tables module</span
 <h3><a name="_RELS_CREATOR"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>RELS
 CREATOR</span></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module generates relation tables from tab-separated
-values (TSV) files. Relation tables, which are TSV files relating lower-level
-identifiers (e.g. peptides) to the corresponding higher-level elements (e.g.
-proteins),  are required for module execution. For this reason, the naming convention
-for the file indicated under “Relation Table to be created” in the RELS CREATOR
-task table is <i>lower level + “2” + higher level</i>; e.g. whether an
-integration is from the “peptide” level to the “protein” level, a relation
-table called “peptide2protein” will be necessary.</span></p>
+<p class=MsoNormal><span lang=EN-US>This module generates relation tables (RT) from
+tab-separated values (TSV) files. Relation tables, which are TSV files relating
+lower-level identifiers (e.g. peptides) to the corresponding higher-level
+elements (e.g. proteins),  are required for module execution. For this reason,
+the naming convention for the file indicated under “Relation Table to be
+created” in the RELS CREATOR task table is <i>lower level + “2” + higher level</i>;
+e.g. whether an integration is from the “peptide” level to the “protein” level,
+a relation table called “peptide2protein” will be necessary.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The fields showing in the RELS CREATOR task
-table are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-6</ins></span></b></span><span lang=EN-US>):</span></p>
+table are (</span><span lang=EN-US><b>Figure 6</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -570,10 +565,10 @@ This checkbox field indicates whether to force the execution or not.</span></p>
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Relation Table to be created</span></i><span
-lang=EN-US> specifies relation table filenames. As commented above, the naming
-convention for these files is <i>lower level + “2” + higher level</i>; e.g.
-whether an integration is from the “peptide” level to the “protein” level, a
-relation table called “peptide2protein” will be necessary.</span></p>
+lang=EN-US> specifies relation table filenames. As commented above, the naming convention
+for these files is <i>lower level + “2” + higher level</i>; e.g. whether an
+integration is from the “peptide” level to the “protein” level, a relation
+table called “peptide2protein” will be necessary.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -621,15 +616,14 @@ lang=EN-US>Basic modules</span></h2>
 <h3><a name="_LEVEL_CREATOR"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>LEVEL
 CREATOR</span></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module creates levels, which are TSV files
-containing identifiers, log<sub>2</sub>-ratio values and statistical weight values.
-The data are extracted from the Identification/Quantification file (see <a
-href="#_Adaptors">Input Adaptor</a> section).</span></p>
+<p class=MsoNormal><span lang=EN-US>This module creates levels, which are TSV
+files containing identifiers, log<sub>2</sub>-ratio values and statistical
+weight values. The data are extracted from the Identification/Quantification
+file (see <a href="#_Adaptors">Input Adaptor</a> section).</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The following fields are displayed in the
-LEVEL CREATOR task table (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-7</ins></span></b></span><span lang=EN-US>):</span></p>
+LEVEL CREATOR task table (</span><span lang=EN-US><b>Figure 7</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -639,8 +633,8 @@ This checkbox field indicates whether to force the execution or not.</span></p>
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Experiment</span></i><span lang=EN-US> is the
-column header that designates which elements from the Identification file will be
-used to create the level indicated. </span></p>
+column header that designates which elements from the Identification file will
+be used to create the level indicated. </span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -685,25 +679,23 @@ CREATOR module.</span></b></p>
 <h3><a name="_LEVEL_CALIBRATOR"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>LEVEL
 CALIBRATOR</span></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module calibrates the above-described levels
-using the “Klibrate” program included in the SanXoT software package [1].To
-perform the calibration, two parameters (weight constant and variance) are iteratively
-calculated using the Levenberg-Marquardt algorithm (for more details see the information
-about “Klibrate” in the SanXoT software package [1]).</span></p>
+<p class=MsoNormal><span lang=EN-US>This module calibrates the above-described
+levels using the “Klibrate” program included in the SanXoT software package
+[1].To perform the calibration, two parameters (weight constant and variance) are
+iteratively calculated using the Levenberg-Marquardt algorithm (for more details
+see the information about “Klibrate” in the SanXoT software package [1]).</span></p>
 
-<p class=MsoNormal><span lang=EN-US>The output calibrated level contains new statistic
-weight values for the identifier and log<sub>2</sub>-ratio elements displayed in
-the uncalibrated level data file. This is necessary for the levels to be used
-as inputs to the INTEGRATE module.</span></p>
+<p class=MsoNormal><span lang=EN-US>The output calibrated level contains new
+statistic weight values for the identifier and log<sub>2</sub>-ratio elements displayed
+in the uncalibrated level data file. This is necessary for the levels to be
+used as inputs to the INTEGRATE module.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The fields to be completed in this module
-are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-8</ins></span></b></span><span lang=EN-US>):</span></p>
+are (</span><span lang=EN-US><b>Figure 8</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -737,8 +729,10 @@ statistical weight values.</span></p>
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US>  specifies the name of the folder where the output data file
-containing the new, calibrated statistical weight values will be saved.</span></p>
+lang=EN-US> specifies the name of the folder where the output data file
+containing the new, calibrated statistical weight values will be saved. If the
+cell is empty, the output sample folder is the given “Sample folder” (second
+column).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=579 height=193 id="Picture 5"
@@ -752,29 +746,29 @@ CALIBRATOR module.</span></b></p>
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The LEVEL_CALIBRATOR module accepts the
-following additional parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-9</ins></span></b></span><span lang=EN-US>):</span></p>
+following additional parameters (</span><span lang=EN-US><b>Figure 9</b></span><span
+lang=EN-US>): </span></p>
+
+<p class=MsoNormal><span lang=EN-US>To perform the calibration two parameters,
+have to be calculated: the k (weight constant), and the variance.</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>K-constant </span></i><span lang=EN-US>sets a
-forced value for the k-constant. To perform the calibration two parameters,
-have to be calculated: the k (weight constant), and the variance. Using this
-parameter, the introduced value is forced as K-constant.</span></p>
+forced value for the k-constant. Using this parameter, the introduced value is
+forced as K-constant.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Var(x)</span></i><span lang=EN-US> sets a forced
-value for the variance. To perform the calibration two parameters, have to be
-calculated: the k (weight constant), and the variance. Using this parameter,
-the introduced value is forced as the variance.</span></p>
+value for the variance. Using this parameter, the introduced value is forced as
+the variance.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US>
-allows to add more parameters to the programs inside the program. For more
-details see <a href="#_More_params">More params</a> in the “Special Parameters”
+</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
+adding more parameters to the internal programs of the module. For more details
+see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal style='page-break-after:avoid'><span lang=EN-US><img
@@ -790,11 +784,8 @@ CALIBRATOR module.</span></b></p>
 <h3><a name="_INTEGRATE"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>INTEGRATE</span></h3>
 
 <p class=MsoNormal><span lang=EN-US>The INTEGRATE module performs statistical
-calculations based on the WSPP model by iteratively applying the generic integration
-algorithm (GIA) [2] on calibrated data files (</span><span
-lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-10</ins></span></b></span><span lang=EN-US>). </span></p>
+calculations based on the WSPP model by iteratively applying the generic
+integration algorithm (GIA) [2] on calibrated data files (</span><span lang=EN-US><b>Figure 10</b></span><span lang=EN-US>). </span></p>
 
 <p class=MsoNormal><span lang=EN-US>Integrations are carried out from lower level
 data to higher level data (e.g. from the peptide level to the protein level and
@@ -806,8 +797,8 @@ src="User%20Guide_files/image019.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103096863"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>10</span></b><b><span lang=EN-US>. Schematic representation of the
 INTEGRATE module.</span></b><span lang=EN-US> The integration is carried out
-from any lower level to any higher level using the programs “SanXoT” and
-“SanXoTSieve” and the generic integration algorithm (GIA).</span></p>
+from any lower level to any higher level using the programs “SanXoT” and “SanXoTSieve”
+and the generic integration algorithm (GIA).</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -825,8 +816,8 @@ quantitative value).</span></p>
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US>2.<span
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span
 lang=EN-US>A relation table, which links the lower level identifiers to those
-in the higher level. This file contains two columns: higher level identifiers on
-the left and lower level identifiers on the right.</span></p>
+in the higher level. This file contains two columns: higher level identifiers
+on the left and lower level identifiers on the right.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=582 height=524 id="Picture 41"
@@ -836,21 +827,19 @@ src="User%20Guide_files/image020.png"></span></p>
 lang=EN-US> A first integration is done with “SanXoT” that calculates the
 variance; then “SanXoTSieve” removes outliers tagging them in a new relation
 table; finally, a second integration is done with “SanXoT” using the variance
-cal</span></p>
+calculated.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>For every integration, the SanXoT program calculates
-the general variance using a robust iterative method. Then SanXoTSieve is used to
-tag outlier elements [3] by assessing the probability that a lower level element
+the general variance using a robust iterative method. Then SanXoTSieve is used
+to tag outlier elements [3] by assessing the probability that a lower level element
 be a significant outlier of the standardized (i.e. N(0,1)) log<sub>2</sub>-ratio
 distribution. The most extreme outliers are thus removed sequentially and the
 integration repeated until all outliers below a user-defined false discovery
 rate (FDR) threshold have been removed. Finally, a second integration is carried
 out by SanXoT using the variance calculated in the first integration and
-discarding the outliers tagged in the new relation table (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-11</ins></span></b></span><span lang=EN-US>).</span></p>
+discarding the outliers tagged in the new relation table (</span><span lang=EN-US><b>Figure 11</b></span><span lang=EN-US>).</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The output data files generated by
 INTEGRATE contain the quantitative data for the higher level and can be used as
@@ -863,9 +852,8 @@ details see SanXoT documentation [1].</span></p>
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The parameters to be provided in the
-INTEGRATE module task table are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-12</ins></span></b></span><span lang=EN-US>):</span></p>
+INTEGRATE module task table are (</span><span lang=EN-US><b>Figure 12</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -899,29 +887,91 @@ INTEGRATE module.</span></b></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><a name="_Advanced_parameters"></a><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The INTEGRATE module accepts the following additional
-parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-13</ins></span></b></span><span lang=EN-US>):</span></p>
+parameters (</span><span lang=EN-US><b>Figure 13</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US> is the name of the folder where the level data and statistics are  saved.</span></p>
+lang=EN-US> is the name of the folder where the level data and statistics are 
+saved.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Tag</span></i><span lang=EN-US> is a text label
-that points out lower level elements to be discarded in the calculation of
-variance.</span></p>
+</span></span><i><span lang=EN-US>Tag</span></i><span lang=EN-US> is a text
+label that indicates which elements from the lower level are integrated into
+the higher level. The tags must be specified in the third column of the
+corresponding Relation Table. This allows the user to discard elements for
+integration without needing to eliminate them from the Relation Table. Thus, if
+the label ”marked” is used as a Tag, only the lower level elements containing
+the label marked  in the third column of the lower_level2higher_level Relation Table
+will be integrated. Logical operators can also be used in the Tag field to make
+complex decisions.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><i><span lang=EN-US>Tag</span></i><span
+lang=EN-US> is a parameter to distinguish groups to perform the integration. For
+instance, if the user specifies “marked” the elements containing the label
+“marked” in the third column of the “lower_level2higher_level” Relation Table
+will be included in (or discarded from) the integration.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>The tag can be used by
+inclusion, such as &quot;mod&quot; or by exclusion, putting first the
+&quot;!&quot; symbol, such as &quot;!mod&quot;.  Tags should be included in a
+third column of the relations file.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>Different tags can be
+combined using logical operators &quot;and&quot; (&amp;), &quot;or&quot; (|),
+and &quot;not&quot; (!), and parentheses. Some examples:</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
+lang=EN-US>!out&amp;mod</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
+lang=EN-US>!out&amp;(dig0|dig1)</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
+lang=EN-US>(!dig0&amp;!dig1)|mod1</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
+lang=EN-US>mod1|mod2|mod3</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
+lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><b><i><span lang=EN-US>Warning</span></i></b><span
+lang=EN-US>: Unless specified otherwise by the user, by default iSanXoT
+eliminates outliers from the lower level according to an FDR&lt;1% threshold.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>iSanXoT automatically adds
+the tag “out” in the third column of the relation table to label outliers, so
+that they are not integrated. It is not thus recommended to use this tag for
+other purposes.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><b><i><span lang=EN-US>Note</span></i></b><span
+lang=EN-US> that although the discarded elements will not be included in
+calculations, the parameter Z will be calculated and tabulated in the
+corresponding output (outStats) file.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details see
+SanXoT wiki [6].</span></p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>FDR</span></i><span lang=EN-US> is an FDR threshold
-other than the default value (0.01, i.e. 1%) for outlier removal. If “0” is
-specified as the FDR value, then no outliers will be discarded.</span></p>
+</span></span><i><span lang=EN-US>FDR</span></i><span lang=EN-US> is an FDR
+threshold other than the default value (0.01, i.e. 1%) for outlier removal. If “0”
+is specified as the FDR value, then no outliers will be discarded.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -932,9 +982,9 @@ the first <i>Lower level </i>&gt;<i> Higher level</i> integration.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US>
-allows to add more parameters to the programs inside the program. For more
-details see <a href="#_More_params">More params</a> in the “Special Parameters”
+</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
+adding more parameters to the internal programs of the module. For more details
+see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
@@ -949,12 +999,10 @@ advanced parameters for the INTEGRATE module.</span></b></p>
 <h3><a name="_NORCOMBINE"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>NORCOMBINE</span></h3>
 
 <p class=MsoNormal><span lang=EN-US>The NORCOMBINE module combines technical or
-biological replicates (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-14</ins></span></b></span><span lang=EN-US>). For example, NORCOMBINE can be
-used to merge the protein-level data from 4 patients with respect to a 4-individual
-control group into a single patient-level protein dataset and a single control-level
-dataset.</span></p>
+biological replicates (</span><span lang=EN-US><b>Figure 14</b></span><span
+lang=EN-US>). For example, NORCOMBINE can be used to merge the protein-level
+data from 4 individual patients and 4 individual controls into a patient- and a
+control-level protein dataset, respectively.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=451 height=388 id="Picture 114"
@@ -966,26 +1014,24 @@ NORCOMBINE module used to combine technical or biological replicates.</span></b>
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>Experiment merging relies on the “Cardenio”
-program from the SanXoT software package [1], which is used to generate merged data
-files and relation tables that are later integrated to the grouped level using
-“SanXoT” and “SanXoTSieve” (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-14</ins></span></b></span><span lang=EN-US>).</span></p>
+program from the SanXoT software package [1], which is used to generate merged
+data files and relation tables that are later integrated to the grouped level
+using “SanXoT” and “SanXoTSieve” (</span><span
+lang=EN-US><b>Figure 14</b></span><span lang=EN-US>).</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
-<p class=MsoNormal><span lang=EN-US>NORCOMBINE requires the user to specify which
-<i>lowerNorm</i> files contain the necessary data for the samples to be
+<p class=MsoNormal><span lang=EN-US>NORCOMBINE requires the user to specify
+which <i>lowerNorm</i> files contain the necessary data for the samples to be
 combined. These <i>lowerNorm</i> files, previously generated by the INTEGRATE
-module, display the lower level identifiers on the left, followed by the corresponding
-centred log<sub>2</sub>-ratio values (i.e. the values obtained after
-subtracting the high level value) in the second column, and either the integration
+module, display the lower level identifiers on the left, followed by the
+corresponding centred log<sub>2</sub>-ratio values (i.e. the values obtained
+after subtracting the high level value) in the second column, and either the integration
 statistical weight (in the case of <i>lowerNormV</i>) or the variance (for <i>lowerNormW).</i>
 The SanXoT program “Cardenio” [1] is then used to generate merged data files
-and relation tables that are later integrated to the grouped level using “SanXoT”
-and “SanXoTSieve” (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-15</ins></span></b></span><span lang=EN-US>).  </span></p>
+and relation tables that are later integrated to the grouped level using
+“SanXoT” and “SanXoTSieve” (</span><span lang=EN-US><b>Figure 15</b></span><span
+lang=EN-US>).  </span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=452 height=522 id="Picture 115"
@@ -997,10 +1043,9 @@ src="User%20Guide_files/image024.png"></span></p>
 
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
-<p class=MsoNormal><span lang=EN-US>The default NORCOMBINE module task table shows
-the following fields (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-16</ins></span></b></span><span lang=EN-US>):</span></p>
+<p class=MsoNormal><span lang=EN-US>The default NORCOMBINE module task table
+shows the following fields (</span><span lang=EN-US><b>Figure 16</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1026,7 +1071,7 @@ the normalization scheme to be used in the integrations.</span></p>
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>lowerNorm</span></i><span lang=EN-US> specifies
-the type of <i>lowerNorm</i> file (see above)to be used.</span></p>
+the type of <i>lowerNorm</i> file (see above) to be used.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1047,15 +1092,27 @@ wildcard has been used to select multiple sample folders.</span></p>
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The NORCOMBINE module accepts the following
-additional parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-17</ins></span></b></span><span lang=EN-US>):</span></p>
+additional parameters (</span><span lang=EN-US><b>Figure 17</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Tag</span></i><span lang=EN-US> is a label used
-to specify which elements should be included in the calculation of variance. By
-default, outlier elements are ruled out.</span></p>
+</span></span><i><span lang=EN-US>Tag</span></i><span lang=EN-US> is a text
+label that indicates which elements from the lower level are integrated into
+the higher level. The tags must be specified in the third column of the
+corresponding Relation Table. This allows the user to discard elements for
+integration without needing to eliminate them from the Relation Table. Thus, if
+the label ”marked” is used as a Tag, only the lower level elements containing
+the label marked  in the third column of the lower_level2higher_level Relation table
+will be integrated. Logical operators can also be used in the Tag field to make
+complex decisions.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
+from the lower level according to an FDR&lt;1% threshold.</p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
+the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module. </span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1071,9 +1128,9 @@ based on the Levenberg-Marquardt algorithm.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US>
-allows to add more parameters to the programs inside the program. For more
-details see <a href="#_More_params">More params</a> in the “Special Parameters”
+</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
+adding more parameters to the internal programs of the module. For more details
+see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
@@ -1089,16 +1146,11 @@ parameters in the NORCOMBINE module.</span></b></p>
 
 <p class=MsoNormal><span lang=EN-US>This module prepares the data file and
 relation table required as a first step in the calculation of a ratio defined
-by the user (e.g KO vs WT). For that, the new log<sub>2</sub>-ratio is calculated
-as the difference between numerator and denominator values, whereas the corresponding
-statistical weight is assessed according to the method indicated by the user in
-the V Method filed of the RATIOS task table (</span><span
-lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-18</ins></span></b></span><span lang=EN-US> and </span><span
-lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-19</ins></span></b></span><span lang=EN-US>): </span></p>
+by the user (e.g KO vs WT). For that, the new log<sub>2</sub>-ratio is
+calculated as the difference between numerator and denominator values, whereas
+the corresponding statistical weight is assessed according to the method indicated
+by the user in the V Method filed of the RATIOS task table (</span><span lang=EN-US><b>Figure 18</b></span><span lang=EN-US> and </span><span
+lang=EN-US><b>Figure 19</b></span><span lang=EN-US>): </span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1125,9 +1177,8 @@ src="User%20Guide_files/image027.png"></span></p>
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The RATIOS module task table displays the
-following parameter fields (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-19</ins></span></b></span><span lang=EN-US>):</span></p>
+following parameter fields (</span><span lang=EN-US><b>Figure 19</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1145,7 +1196,7 @@ lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman
 </span></span><i><span lang=EN-US>Ratio denominator column(s)</span></i><span
 lang=EN-US> specifies the name of the folder(s) containing the quantitative
 values to be used as a denominator for the new log<sub>2</sub>-ratio
-calculation.</span></p>
+calculation. The sample folders have to be separated by comma.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1170,13 +1221,12 @@ module.</span></b></p>
 
 <h3><a name="_SBT"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>SBT</span></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module is based on the SBT algorithm [2],
-which performs an integration between the lower and the higher levels using the
-variance previously obtained in an integration between the lower and an
-intermediate level (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-20</ins></span></b></span><span lang=EN-US>). Usually the SBT module is applied
-to carry out the protein &gt; grand mean integration using the variance
+<p class=MsoNormal><span lang=EN-US>This module is based on the Systems Biology
+Triangle (SBT) algorithm [2], which performs an integration between the lower
+and the higher levels using the variance previously obtained in an integration
+between the lower and an intermediate level (</span><span
+lang=EN-US><b>Figure 20</b></span><span lang=EN-US>). Usually the SBT module is
+applied to carry out the protein &gt; grand mean integration using the variance
 associated with the protein &gt; category integration.   </span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
@@ -1195,9 +1245,8 @@ module.</a></span></b></p>
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The standard parameters to be entered in
-the SBT module task table are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-21</ins></span></b></span><span lang=EN-US>):</span></p>
+the SBT module task table are (</span><span lang=EN-US><b>Figure 21</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1234,29 +1283,40 @@ module.</span></b></p>
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>This module accepts the following additional
-parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-22</ins></span></b></span><span lang=EN-US>):</span></p>
+parameters (</span><span lang=EN-US><b>Figure 22</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Output Sample folder</span></i><span
 lang=EN-US> indicates an alternative folder to store the resulting log<sub>2</sub>-ratio
-and statistical weight values other than than “Sample folder(s)”.</span></p>
+and statistical weight values other than “Sample folder(s)”.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Lower-Higher level</span></i><span
-lang=EN-US> and <i>Int(ermediate)-Higher level </i>specify an alternative higher
-level other than the grand mean of the lower level elaments.</span></p>
+lang=EN-US> and <i>Int(ermediate)-Higher level </i>specify an alternative
+higher level other than the grand mean of the lower level elements.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Low(er) &gt; Int(ermediate)</span></i><span
-lang=EN-US> Tag and <i>Int(ermediate) &gt; Hig(her) Tag</i> label lower and
-intermediate level elements to be included or discarded in the calculation of
-variance when carrying out the lower level &gt; intermediate level and the intermediate
-level &gt; higher level integration, respectively.</span></p>
+lang=EN-US> Tag and <i>Int(ermediate) &gt; Hig(her)</i> are the text label that
+indicates which elements from the lower level are integrated into the intermediate
+level, and the intermediate level are integrated into higher level. The tags
+must be specified in the third column of the corresponding Relation Table. This
+allows the user to discard elements for integration without needing to
+eliminate them from the Relation Table. Thus, if the label ”marked” is used as
+a Tag, only the lower level elements containing the label marked  in the third
+column of the lower_level2intermediate_level and
+intermediate_level2higher_level Relation Tables will be integrated. Logical
+operators can also be used in the Tag field to make complex decisions.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
+from the lower level according to an FDR&lt;1% threshold.</p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
+the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module. </span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1272,14 +1332,14 @@ lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman
 </span></span><i><span lang=EN-US>Low(er) &gt; Int(ermediate) Var(x)</span></i><span
 lang=EN-US> and <i>Int(ermediate) &gt; Hig(her) Var(x)</i> indicate the
 variance to be used in the lower level &gt; intermediate level and intermediate
-level &gt; higher level integration, respectively, as an alternative to the variance
-calculated in the lower level &gt; intermediate level integration.</span></p>
+level &gt; higher level integration, respectively, as an alternative to the
+variance calculated in the lower level &gt; intermediate level integration.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US>
-allows to add more parameters to the programs inside the program. For more
-details see <a href="#_More_params">More params</a> in the “Special Parameters”
+</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
+adding more parameters to the internal programs of the module. For more details
+see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
@@ -1300,7 +1360,10 @@ lang=EN-US>Compound modules</span></h2>
 
 <p class=MsoNormal><span lang=EN-US>The Compound modules perform a sequence of
 consecutive integrations based on the WSPP statistical model [3] and the SBT
-algorithm [2].</span></p>
+algorithm [2]. In addition, each module creates the initial level and calibrate
+this initial level. The WSPP-SBT and WSPPG-SBT modules create and calibrate the
+“scan” level; and the WPP-SBT and WPPG-SBT create and calibrate the “peptide”
+level.</span></p>
 
 <h3><span lang=EN-US style='font-family:"Calibri",sans-serif'>WSPP-SBT</span></h3>
 
@@ -1316,9 +1379,8 @@ protein &gt; proteinall integration.</span></p>
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The standard parameters required by the
-WSPP-SBT module are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-23</ins></span></b></span><span lang=EN-US>):</span></p>
+WSPP-SBT module are (</span><span lang=EN-US><b>Figure 23</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1365,19 +1427,29 @@ WSPP-SBT, WSPPG-SBT, WPP-SBT, and WPPG-SBT modules.</span></b></p>
 
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
-<p class=MsoNormal><span lang=EN-US>The WSPP-SBT module accepts the following advanced
-parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-24</ins></span></b></span><span lang=EN-US>):</span></p>
+<p class=MsoNormal><span lang=EN-US>The WSPP-SBT module accepts the following
+advanced parameters (</span><span lang=EN-US><b>Figure 24</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>p&gt;q Tag</span></i><span lang=EN-US>, <i>p&gt;a
-Tag</i>, <i>c&gt;a Tag</i> are text labels used to filter out lower level
-elements in the calculation of variance for the integrations
-peptide&gt;protein, peptide&gt;peptideall, and category&gt;categoryall,
-respectively. By default, outlier elements are discarded in the calculation of
-variance.</span></p>
+Tag</i>, <i>c&gt;a Tag</i> are the text label that indicates which elements
+from the lower level (“p” and “c”) are integrated into the higher level (“q”
+and “a”). The tags must be specified in the third column of the corresponding Relation
+Table. This allows the user to discard elements for integration without needing
+to eliminate them from the Relation Table. Thus, if the label ”marked” is used
+as a Tag, only the lower level elements containing the label marked  in the
+third column of the lower_level2higher_level Relation table will be integrated.
+Logical operators can also be used in the Tag field to make complex decisions.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
+from the lower level according to an FDR&lt;1% threshold.</p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
+the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.</span><span class=MsoCommentReference><span lang=EN-US
+style='font-size:8.0pt;line-height:107%'> </span></span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1394,15 +1466,13 @@ Var(x)</i>, <i>q&gt;c Var(x)</i> set a fixed value for the variance in the
 integrations scan&gt;peptide, peptide&gt;protein, and protein&gt;category,
 respectively. By default, the variance will be iteratively calculated based on
 the Levenberg-Marquardt algorithm in the first lower level &gt; higher level
-integration (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-10</ins></span></b></span><span lang=EN-US>).</span></p>
+integration (</span><span lang=EN-US><b>Figure 10</b></span><span lang=EN-US>).</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US>
-allows to add more parameters to the programs inside the program. For more
-details see <a href="#_More_params">More params</a> in the “Special Parameters”
+</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
+adding more parameters to the internal programs of the module. For more details
+see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
@@ -1428,9 +1498,8 @@ category integration, which is applied to the gen &gt; geneall integration.</spa
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The standard parameters required by the
-WSPPG-SBT module are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-23</ins></span></b></span><span lang=EN-US>):</span></p>
+WSPPG-SBT module are (</span><span lang=EN-US><b>Figure 23</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1471,18 +1540,28 @@ folder where the resulting data files will be saved.</span></p>
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The WSPPG-SBT module accepts the following
-advanced parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-25</ins></span></b></span><span lang=EN-US>):</span></p>
+advanced parameters (</span><span lang=EN-US><b>Figure 25</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>p&gt;q Tag</span></i><span lang=EN-US>, <i>q&gt;g
-Tag</i>, <i>p&gt;a Tag</i>, <i>c&gt;a Tag</i> are text labels used to filter
-out lower level elements in the calculation of variance for the integrations:
-peptide&gt;2protein, protein&gt;gene, peptide&gt;peptideall, and
-category&gt;categoryall, respectively. By default, outlier elements are
-discarded in the calculation of variance.</span></p>
+Tag</i>, <i>p&gt;a Tag</i>, <i>c&gt;a Tag</i> are the text label that indicates
+which elements from the lower level (“p”, “q” and “c”) are integrated into the higher
+level (“q”, “g” and “a”). The tags must be specified in the third column of the
+corresponding Relation Table. This allows the user to discard elements for
+integration without needing to eliminate them from the Relation Table. Thus, if
+the label ”marked” is used as a Tag, only the lower level elements containing
+the label marked  in the third column of the lower_level2higher_level Relation table
+will be integrated. Logical operators can also be used in the Tag field to make
+complex decisions.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
+from the lower level according to an FDR&lt;1% threshold.</p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
+the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1500,15 +1579,13 @@ the variance in the integrations: scan&gt;peptide, peptide&gt;protein,
 protein&gt;gene, and gene&gt;category, respectively. By default, the variance
 will be iteratively calculated based on the Levenberg-Marquardt algorithm in
 the first lower level &gt; higher level integration (</span><span
-lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-10</ins></span></b></span><span lang=EN-US>).</span></p>
+lang=EN-US><b>Figure 10</b></span><span lang=EN-US>).</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US>
-allows to add more parameters to the programs inside the program. For more
-details see <a href="#_More_params">More params</a> in the “Special Parameters”
+</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
+adding more parameters to the internal programs of the module. For more details
+see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
@@ -1533,9 +1610,8 @@ which is applied to the protein &gt; proteinall integration.</span></p>
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The standard parameters required by the
-WPP-SBT module are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-23</ins></span></b></span><span lang=EN-US>):</span></p>
+WPP-SBT module are (</span><span lang=EN-US><b>Figure 23</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1576,18 +1652,27 @@ folder where the resulting data files will be saved.</span></p>
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The WPP-SBT module accepts the following
-advanced parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-26</ins></span></b></span><span lang=EN-US>):</span></p>
+advanced parameters (</span><span lang=EN-US><b>Figure 26</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>p&gt;q Tag</span></i><span lang=EN-US>, <i>p&gt;a
-Tag</i>, <i>c&gt;a Tag</i> are text labels used to filter out lower level
-elements in the calculation of variance for the integrations:
-peptide&gt;2protein, peptide&gt;peptideall, and category&gt;categoryall,
-respectively. By default, outlier elements are discarded in the calculation of
-variance.</span></p>
+Tag</i>, <i>c&gt;a Tag</i> are the text label that indicates which elements
+from the lower level (“p” and “c”) are integrated into the higher level (“q”
+and “a”). The tags must be specified in the third column of the corresponding Relation
+Table. This allows the user to discard elements for integration without needing
+to eliminate them from the Relation Table. Thus, if the label ”marked” is used
+as a Tag, only the lower level elements containing the label marked  in the
+third column of the lower_level2higher_level Relation Table will be integrated.
+Logical operators can also be used in the Tag field to make complex decisions.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
+from the lower level according to an FDR&lt;1% threshold.</p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
+the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1603,15 +1688,13 @@ Var(x)</i> set a fixed value for the variance in the peptide&gt;protein and
 protein&gt;category integrations, respectively. By default, the variance will
 be iteratively calculated based on the Levenberg-Marquardt algorithm in the
 first lower level &gt; higher level integration (</span><span
-lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-10</ins></span></b></span><span lang=EN-US>).</span></p>
+lang=EN-US><b>Figure 10</b></span><span lang=EN-US>).</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US>
-allows to add more parameters to the programs inside the program. For more
-details see <a href="#_More_params">More params</a> in the “Special Parameters”
+</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
+adding more parameters to the internal programs of the module. For more details
+see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
@@ -1637,9 +1720,8 @@ is applied to the gene &gt; geneall integration.</span></p>
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The standard parameters required by the
-WPPG-SBT module are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-23</ins></span></b></span><span lang=EN-US>):</span></p>
+WPPG-SBT module are (</span><span lang=EN-US><b>Figure 23</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1680,18 +1762,28 @@ folder where the resulting data files will be saved.</span></p>
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The WPPG-SBT module accepts the following
-advanced parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-27</ins></span></b></span><span lang=EN-US>):</span></p>
+advanced parameters (</span><span lang=EN-US><b>Figure 27</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>p&gt;q Tag</span></i><span lang=EN-US>, <i>q&gt;g
-Tag, p&gt;a Tag, q&gt;a Tag,</i> <i>c&gt;a Tag</i> are text labels used to
-filter out lower level elements in the calculation of variance for the
-integrations peptide&gt;protein, protein&gt;gene, peptide&gt;peptideall,
-protein&gt;proteinall, and category&gt;categoryall, respectively. By default,
-outlier elements are discarded in the calculation of variance.</span></p>
+Tag, p&gt;a Tag, q&gt;a Tag,</i> <i>c&gt;a Tag</i> are the text label that
+indicates which elements from the lower level (“p”, “q” and “c”) are integrated
+into the higher level (“q”, “g” and “a”). The tags must be specified in the
+third column of the corresponding Relation Table. This allows the user to
+discard elements for integration without needing to eliminate them from the Relation
+Table. Thus, if the label ”marked” is used as a Tag, only the lower level
+elements containing the label marked  in the third column of the lower_level2higher_level
+Relation table will be integrated. Logical operators can also be used in the
+Tag field to make complex decisions.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
+from the lower level according to an FDR&lt;1% threshold.</p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
+the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1708,15 +1800,13 @@ Var(x), g&gt;c Var(x)</i> set a fixed value for the variance in the
 integrations peptide&gt;protein, protein&gt;gene, and gene&gt;category,
 respectively. By default, the variance will be iteratively calculated based on
 the Levenberg-Marquardt algorithm in the first lower level &gt; higher level
-integration (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-10</ins></span></b></span><span lang=EN-US>).</span></p>
+integration (</span><span lang=EN-US><b>Figure 10</b></span><span lang=EN-US>).</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US>
-allows to add more parameters to the programs inside the program. For more
-details see <a href="#_More_params">More params</a> in the “Special Parameters”
+</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
+adding more parameters to the internal programs of the module. For more details
+see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
@@ -1746,9 +1836,8 @@ different integrations performed into result tables. </span></p>
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The standard parameters showing in the
-REPORT task table are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-28</ins></span></b></span><span lang=EN-US>):</span></p>
+REPORT task table are (</span><span lang=EN-US><b>Figure 28</b></span><span
+lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1798,28 +1887,24 @@ module.</span></b></p>
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>For instance, the first row of the task table
-shown in </span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-28</ins></span></b></span><span lang=EN-US> prompts the REPORT module to read the
-variable “n” from the <i>scan2peptide_outStats.tsv</i> file that contains the statistical
-outcome from the scan &gt; peptide integration   (the asterisk wildcard
-character in <i>Sample folder(s)</i> causes REPORT to retrieve the “n” variable
-from every sample). These “n” values are written to a report file named “Nscan_pep”
-that is stored in the project “reports” folder.</span></p>
+shown in </span><span lang=EN-US><b>Figure 28</b></span><span lang=EN-US>
+prompts the REPORT module to read the variable “n” from the <i>scan2peptide_outStats.tsv</i>
+file that contains the statistical outcome from the scan &gt; peptide integration
+  (the asterisk wildcard character in <i>Sample folder(s)</i> causes REPORT to
+retrieve the “n” variable from every sample). These “n” values are written to a
+report file named “Nscan_pep” that is stored in the project “reports” folder.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The second row instructs the module to read
 the variables “Xinf”, “Z” and “FDR” from the statistical outcome of the peptide
-&gt; protein integration (once again for every sample). These values are written
-to a report file named “Nscan_Normpep_prot_XZ”.</span></p>
+&gt; protein integration (once again for every sample). These values are
+written to a report file named “Nscan_Normpep_prot_XZ”.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The REPORT module accepts the following advanced
-parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-29</ins></span></b></span><span lang=EN-US>):</span></p>
+parameters (</span><span lang=EN-US><b>Figure 29</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1859,12 +1944,10 @@ parameters in the REPORT module.</span></b></p>
 
 <p class=MsoNormal><span lang=EN-US>The reports indicated under <i>Output
 report</i> and <i>Merge with report</i> are merged according to the column
-header that they share. Thus, the REPORT task table shown in </span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-30</ins></span></b></span><span lang=EN-US> will cause the module to incorporate
+header that they share. Thus, the REPORT task table shown in </span><span lang=EN-US><b>Figure 30</b></span><span lang=EN-US> will cause the module to incorporate
 the number of scans per peptide, displayed in the report “Nscan_pep”, to the
-report “Nscan_Normpep_prot_XZ”, as these two reports share the lower level elements
-showing under the “peptide” header.</span></p>
+report “Nscan_Normpep_prot_XZ”, as these two reports share the lower level
+elements showing under the “peptide” header.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=588 height=144 id="Picture 26"
@@ -1881,18 +1964,16 @@ report, as these two reports share the lower level elements showing under the
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
-<p class=MsoNormal><span lang=EN-US>In addition, it is possible to incorporate additional
-data from one or more relation tables into the reports  (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-31</ins></span></b></span><span lang=EN-US>). When a given relation table is
-indicated under <i>Add columns from relation table</i>, the REPORT module will
-first attempt to incorporate to the <i>Output report</i> (“Npep_Quanprot_cat”
-in the example) the elements related to the <i>Lower level</i> (“protein” in
-this case) elements in the relation table. If the <i>Lower level</i> elements are
-missing in the relation table, then REPORT will try to incorporate the elements
-related to the Higher level (“category” in this case) instead. If neither the <i>Lower
-level</i> nor the <i>Higher level</i> can be found in the relation table, then
-no action is performed. </span></p>
+<p class=MsoNormal><span lang=EN-US>In addition, it is possible to incorporate
+additional data from one or more relation tables into the reports  (</span><span lang=EN-US><b>Figure 31</b></span><span lang=EN-US>). When a given relation
+table is indicated under <i>Add columns from relation table</i>, the REPORT
+module will first attempt to incorporate to the <i>Output report</i>
+(“Npep_Quanprot_cat” in the example) the elements related to the <i>Lower level</i>
+(“protein” in this case) elements in the relation table. If the <i>Lower level</i>
+elements are missing in the relation table, then REPORT will try to incorporate
+the elements related to the Higher level (“category” in this case) instead. If
+neither the <i>Lower level</i> nor the <i>Higher level</i> can be found in the
+relation table, then no action is performed. </span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=597 height=94 id="Picture 27"
@@ -1904,19 +1985,17 @@ contains a column with protein identifiers under the “protein” header and
 another column with the corresponding gene name under the “gene” header,
 whereas the relation table “protein2description” contains, apart from the
 “protein” elements, a column with the corresponding protein description. The
-first task table row will prompt REPORT to incorporate the gene names and protein
-descriptions contained in the  relation tables to the report file “Npep_Quanprot_cat”
+first task table row will prompt REPORT to incorporate the gene names and
+protein descriptions contained in the  relation tables to the report file “Npep_Quanprot_cat”
 report file, as “protein” is the </span><span lang=EN-US style='font-style:
 normal'>Lower level</span><span lang=EN-US> they all three share.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>Finally, the report data can be filtered performing
-logical operations the with the <i>Reported vars</i> in the <i>Filter</i> field.
-For instance, in the report task table displayed in </span><span
-lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-32</ins></span></b></span><span lang=EN-US>:</span></p>
+logical operations with the <i>Reported vars</i> in the <i>Filter</i> field. For
+instance, in the report task table displayed in </span><span
+lang=EN-US><b>Figure 32</b></span><span lang=EN-US>:</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1928,8 +2007,8 @@ integration when the (n)umber of proteins per category is greater than 100.</spa
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><span lang=EN-US>n_protein2category &gt;= 5 &amp;
 n_protein2category &lt;= 100 retrieves the variables Z and FDR for the category
-&gt; categoryall integration when the (n)umber of proteins per category is  in the
-[5, 100] range.</span></p>
+&gt; categoryall integration when the (n)umber of proteins per category is  in
+the [5, 100] range.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1946,14 +2025,12 @@ src="User%20Guide_files/image041.png"></span></p>
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The compound variables shown in the <i>Filter</i>
-field on </span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-32</ins></span></b></span><span lang=EN-US> follow the structure <i>Reported
-var</i>_<i>integration</i>, like “n_protein2category”. Such filter applies to
-all samples. </span></p>
+field on </span><span lang=EN-US><b>Figure 32</b></span><span lang=EN-US> follow
+the structure <i>Reported var</i>_<i>integration</i>, like “n_protein2category”.
+Such filter applies to all samples. </span></p>
 
 <p class=MsoNormal><span lang=EN-US>However, the filter “KO_vs_WT@FDR_category2categoryall”
-is applied based on the variable “FDR”from the category &gt; categoryall
+is applied based on the variable “FDR” from the category &gt; categoryall
 integration, but only to the “KO_vs_WT” sample. Moreover, the filter “WT1,WT2@FDR_category2categoryall”
 is applied to the “WT1” and “WT2” samples.</span></p>
 
@@ -1970,9 +2047,7 @@ protein components. </span></p>
 <h4><span lang=EN-US>Standard parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The standard parameters to be provided for this
-module are (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-33</ins></span></b></span><span lang=EN-US>):</span></p>
+module are (</span><span lang=EN-US><b>Figure 33</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -1987,8 +2062,9 @@ located.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US> indicates the name of the lower level elements
-(“protein” in this case) to be used.</span></p>
+</span></span><i><span lang=EN-US>Lower level</span></i><span lang=EN-US>
+indicates the name of the lower level elements (“protein” in this case) to be
+used.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -2014,9 +2090,7 @@ module.</span></b></p>
 <h4><span lang=EN-US>Advanced parameters</span></h4>
 
 <p class=MsoNormal><span lang=EN-US>The SANSON module accepts the following additional
-parameters (</span><span lang=EN-US><b><span class=msoIns><ins
-cite="mailto:José%20Manuel%20Rodríguez%20Carrasco" datetime="2022-05-15T00:05">Figure
-34</ins></span></b></span><span lang=EN-US>):</span></p>
+parameters (</span><span lang=EN-US><b>Figure 34</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -2033,8 +2107,21 @@ The default value is included the normalization of higher level to all.</span></
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 </span></span><i><span lang=EN-US>Tag</span></i><span lang=EN-US> is a text
-label used to filter out <i>Lower level</i> elements. By default, the elements
-tagged as outliers with the label “out” are discarded.</span></p>
+label that indicates which elements from the lower level are integrated into
+the higher level. The tags must be specified in the third column of the
+corresponding Relation Table. This allows the user to discard elements for
+integration without needing to eliminate them from the Relation Table. Thus, if
+the label ”marked” is used as a Tag, only the lower level elements containing
+the label marked  in the third column of the lower_level2higher_level Relation table
+will be integrated. Logical operators can also be used in the Tag field to make
+complex decisions.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
+from the lower level according to an FDR&lt;1% threshold.</p>
+
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
+the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.<i> </i></span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -2094,9 +2181,9 @@ src="User%20Guide_files/image046.png"></span></p>
 <p class=MsoNormal><span lang=EN-US>Each row calculates a ratio that is saved to
 the corresponding <i>Output Sample folder</i>. Thus, the ratio of 113 to the
 mean of 113, 114, 115, and 116 is saved to the “Jurkat_WT/WT_1” folder; the 114
-ratio is saved to “Jurkat_WT/WT_2”, and so on. One way to create the task table
-of the INTEGRATE module could be the following, where each row represents an
-integration for a given sample:</span></p>
+to the mean of 113, 114, 115 ratio is saved to “Jurkat_WT/WT_2”, and so on. One
+way to create the task table of the INTEGRATE module could be the following,
+where each row represents an integration for a given sample:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=213 height=296 id="Picture 62"
@@ -2111,10 +2198,10 @@ border=0 width=263 height=262 id="Picture 60"
 src="User%20Guide_files/image048.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>We can reduce this expression even more
-using just an asterisk: the first row of the following task table performs the integrations
-peptide &gt; protein, protein &gt; category, peptide &gt; peptideall, protein
-&gt; proteinall, and category &gt; categoryall in every sample folder defined
-with LEVEL CREATOR.</span></p>
+using just an asterisk: the first row of the following task table performs the
+integrations peptide &gt; protein, protein &gt; category, peptide &gt;
+peptideall, protein &gt; proteinall, and category &gt; categoryall in every
+sample folder defined with LEVEL CREATOR.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=272 height=147 id="Picture 63"
@@ -2129,9 +2216,8 @@ the Task-Table called “More params”. This column allows you to provide advan
 parameters for the SanXoT programs [1]. The program descriptions are in the
 following wiki link:</span></p>
 
-<p class=MsoNormal><span lang=EN-US style='color:red'><a
-href="https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package"><span
-style='color:windowtext'>https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package</span></a></span></p>
+<p class=MsoNormal><span lang=EN-US><a
+href="https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package">https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package</a></span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -2149,7 +2235,8 @@ lang=EN-US>&quot;sanxot1&quot;: &quot; -m 300 -g &quot;, &quot;sanxot2&quot;:
 
 <p class=MsoNormal><span lang=EN-US>In above example the first “sanxot” program
 that compose the INTEGRATE module, receives the “-m 300 -g” as parameter, and
-the second “sanxot” receives also the parameter &quot;-s --sweepdecimals=2.5&quot;.</span></p>
+the second “sanxot” receives also the parameter &quot;-s
+--sweepdecimals=2.5&quot;.</span></p>
 
 <p class=MsoNormal style='margin-left:35.4pt'><span lang=EN-US>WSPP-SBT:</span></p>
 
@@ -2179,18 +2266,19 @@ sanxot1, sanxotsieve, sanxot2 </span></p>
 l2i_sanxot2, i2h_sanxot1, i2h_sanxotsieve, i2h_sanxot2, l2h_sanxot1,
 l2h_sanxotsieve, l2h_sanxot2</span></p>
 
-<p class=MsoNormal><span lang=EN-US>WSPP_SBT: level_creator, klibrate, s2p_sanxot1,
-s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve, p2q_sanxot2, q2c_sanxot1,
-q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1, p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1,
-q2a_sanxotsieve, q2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve, c2a_sanxot2</span></p>
-
-<p class=MsoNormal><span lang=EN-US>WSPPG_SBT: level_creator, klibrate, s2p_sanxot1,
-s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve, p2q_sanxot2,
-p2g_sanxot1, p2g_sanxotsieve, p2g_sanxot2, q2g_sanxot1, q2g_sanxotsieve,
-q2g_sanxot2, g2c_sanxot1, g2c_sanxotsieve, g2c_sanxot2, p2a_sanxot1,
+<p class=MsoNormal><span lang=EN-US>WSPP_SBT: level_creator, klibrate,
+s2p_sanxot1, s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve,
+p2q_sanxot2, q2c_sanxot1, q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1,
 p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve, q2a_sanxot2,
-g2a_sanxot1, g2a_sanxotsieve, g2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve,
-c2a_sanxot2</span></p>
+c2a_sanxot1, c2a_sanxotsieve, c2a_sanxot2</span></p>
+
+<p class=MsoNormal><span lang=EN-US>WSPPG_SBT: level_creator, klibrate,
+s2p_sanxot1, s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve,
+p2q_sanxot2, p2g_sanxot1, p2g_sanxotsieve, p2g_sanxot2, q2g_sanxot1,
+q2g_sanxotsieve, q2g_sanxot2, g2c_sanxot1, g2c_sanxotsieve, g2c_sanxot2,
+p2a_sanxot1, p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve,
+q2a_sanxot2, g2a_sanxot1, g2a_sanxotsieve, g2a_sanxot2, c2a_sanxot1,
+c2a_sanxotsieve, c2a_sanxot2</span></p>
 
 <p class=MsoNormal><span lang=EN-US>WPP_SBT: level_creator, klibrate, p2q_sanxot1,
 p2q_sanxotsieve, p2q_sanxot2, q2c_sanxot1, q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1,
@@ -2265,14 +2353,14 @@ file</i>, which contains the identification and quantification data, or have the
 <i>Input Adaptor</i> prepare this file from the results obtained using any of
 the mainstream proteomics pipelines. Please indicate in the <i>Project folder</i>
 field the path to the folder where <i>iSanXoT</i> output files will be stored,
-then choose one of two options (Fig. 35):   </span></p>
+then choose one of two options (</span><span lang=EN-US><b>Figure 35</b></span><span
+lang=EN-US>):   </span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=485 height=418 id="Group 9"
 src="User%20Guide_files/image050.png"></span></p>
 
-<p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
-lang=EN-US>35</span></b><b><span lang=EN-US>. Main view of the </span></b><b><span
+<p class=MsoCaption><a name="_Ref103468260"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>35</span></b><b><span lang=EN-US>. Main view of the </span></b><b><span
 lang=EN-US style='font-style:normal'>Input Adaptor</span><span lang=EN-US> menu.</span></b></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
@@ -2282,8 +2370,7 @@ style='font-family:"Calibri",sans-serif'>User-provided
 Identification/Quantification file </span></h3>
 
 <p class=MsoNormal><span lang=EN-US>Choose this option if you already have an
-Identification/Quantification file that meets the following conditions (Fig.
-36):</span></p>
+Identification/Quantification file that meets the following conditions (</span><span lang=EN-US><b>Figure 36</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -2302,8 +2389,8 @@ intensity values to be integrated.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Every data row is unambiguously identified by means
-an alphanumeric identifier.</span></p>
+</span></span><span lang=EN-US>Every data row is unambiguously identified by
+means an alphanumeric identifier.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -2311,8 +2398,7 @@ an alphanumeric identifier.</span></p>
 lang=EN-US><img border=0 width=549 height=90 id="Picture 74"
 src="User%20Guide_files/image051.png"></span></p>
 
-<p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
-lang=EN-US>36</span></b><b><span lang=EN-US>. The </span></b><b><span
+<p class=MsoCaption><a name="_Ref103468273"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>36</span></b><b><span lang=EN-US>. The </span></b><b><span
 lang=EN-US style='font-style:normal'>User-provided
 Identification/Quantification file</span><span lang=EN-US> option.</span></b></p>
 
@@ -2325,29 +2411,27 @@ pipelines </span></h3>
 file required by <i>iSanXoT</i> based on the output from any proteomics
 pipeline (so far it has been tested with <i>Trans-Proteomic Pipeline</i>, <i>FragPipe</i>,
 <i>MaxQuant</i>, and <i>Proteome Discoverer</i>) provided that quantitative
-values (e.g. intensities) are given for the items to be integrated .</span></p>
+values (e.g. intensities) are given for the items to be integrated.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>First, click the <i>Choose folder + Add
-annots</i> button to indicate the folder that contains the results (Fig. 37).</span></p>
+annots</i> button to indicate the folder that contains the results (</span><span lang=EN-US><b>Figure 37</b></span><span lang=EN-US>).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=581 height=175 id="Picture 1"
 src="User%20Guide_files/image052.png"></span></p>
 
-<p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
-lang=EN-US>37</span></b><b><span lang=EN-US>. Preparing the
+<p class=MsoCaption><a name="_Ref103468288"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>37</span></b><b><span lang=EN-US>. Preparing the
 Identification/Quantification file from proteomics pipelines.</span></b></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
-<p class=MsoNormal><span lang=EN-US>Then a three-panel window will pop-up (Fig.
-38):</span></p>
+<p class=MsoNormal><span lang=EN-US>Then a three-panel window will pop-up (</span><span lang=EN-US><b>Figure 38</b></span><span lang=EN-US>):</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>The top panel lists the files included in the folder
-indicated by the user. Here you can select one or more result files to be
-considered by the <i>Input Adaptor</i> for preparing the  Identification/Quantification
+</span></span><span lang=EN-US>The top panel lists the files included in the
+folder indicated by the user. Here you can select one or more result files to
+be considered by the <i>Input Adaptor</i> for preparing the  Identification/Quantification
 file. Please bear in mind that the result files selected must have the same
 column headers.</span></p>
 
@@ -2382,8 +2466,7 @@ file.</span></p>
 lang=EN-US><img border=0 width=579 height=523 id="Picture 11"
 src="User%20Guide_files/image053.png"></span></p>
 
-<p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
-lang=EN-US>38</span></b><b><span lang=EN-US>. Adapting proteomics pipeline
+<p class=MsoCaption><a name="_Ref103468299"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>38</span></b><b><span lang=EN-US>. Adapting proteomics pipeline
 results.</span></b><span lang=EN-US> The top panel shows output files from </span><span
 lang=EN-US style='font-style:normal'>FragPipe</span><span lang=EN-US>. On the
 middle panel, the </span><span lang=EN-US style='font-style:normal'>psm.tsv</span><span
@@ -2393,10 +2476,11 @@ lang=EN-US>) has been selected (quantitative data were provided by the </span><s
 lang=EN-US style='font-style:normal'>TMT-Integrator</span><span lang=EN-US>
 module included in </span><span lang=EN-US style='font-style:normal'>FragPipe</span><span
 lang=EN-US>). The bottom panel is used to create identifiers by concatenating
-result file headers. In this case, unambiguous scan identification is achieved by
-concatenating </span><span lang=EN-US style='font-style:normal'>Spectrum File</span><span
-lang=EN-US> and </span><span lang=EN-US style='font-style:normal'>Charge</span><span
-lang=EN-US> items, whereas the </span><span lang=EN-US style='font-style:normal'>Identification/Quantification</span><span
+result file headers. In this case, unambiguous scan identification is achieved
+by concatenating </span><span lang=EN-US style='font-style:normal'>Spectrum
+File</span><span lang=EN-US> and </span><span lang=EN-US style='font-style:
+normal'>Charge</span><span lang=EN-US> items, whereas the </span><span
+lang=EN-US style='font-style:normal'>Identification/Quantification</span><span
 lang=EN-US> file will incorporate an additional </span><span lang=EN-US
 style='font-style:normal'>PepID</span><span lang=EN-US> column displaying the
 data items included in the </span><span lang=EN-US style='font-style:normal'>Modified
@@ -2457,6 +2541,11 @@ proteomics. Nature Methods, 14(5), 513-520.</span></p>
 <p class=MsoNormal><span lang=EN-US>[5] Eng, J.K., et al., A Deeper Look into
 Comet - Implementation and Features. J Am Soc Mass Spectrom. 2015 Jun 27. doi:
 10.1007/s13361-015-1179-x</span></p>
+
+<p class=MsoNormal><span lang=EN-US>[6] SanXoT wiki: <a
+href="https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package">https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package</a></span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 </div>
 
