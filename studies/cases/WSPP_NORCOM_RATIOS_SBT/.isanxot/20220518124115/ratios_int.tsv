@@ -1,0 +1,4 @@
+"force"	"ratio_numerator"	"ratio_denominator"	"level"	"v_method"	"output"
+	WT-AngII	WT-C	protein	max	WT-AngIIvsWT-C
+	ISG15-AngII	ISG15-C	protein	max	ISG15-AngIIvsISG15-C
+					

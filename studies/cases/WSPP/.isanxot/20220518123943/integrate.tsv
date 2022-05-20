@@ -1,0 +1,20 @@
+"force"	"input"	"low_level"	"hig_level"	"output"	"tag"	"fdr"	"var(x)"	"more_params"
+	WT-C-1	scan	peptide					
+	WT-AngII-1	scan	peptide					
+	ISG15-C-1	scan	peptide					
+	ISG15-AngII-1	scan	peptide					
+	WT-C-2	scan	peptide					
+	WT-AngII-2	scan	peptide					
+	ISG15-C-2	scan	peptide					
+	ISG15-AngII-2	scan	peptide					
+	WT-C-3	scan	peptide					
+	WT-AngII-3	scan	peptide					
+	ISG15-C-3	scan	peptide					
+	ISG15-AngII-3	scan	peptide					
+	WT-C-4	scan	peptide					
+	WT-AngII-4	scan	peptide					
+	ISG15-C-4	scan	peptide					
+	ISG15-AngII-4	scan	peptide					
+	WT-C-1 , WT-C-2 , WT-C-3 , WT-C-4 , WT-AngII-1 , WT-AngII-2 , WT-AngII-3 , WT-AngII-4 , ISG15-C-1 , ISG15-C-2 , ISG15-C-3 , ISG15-C-4 , ISG15-AngII-1 , ISG15-AngII-2 , ISG15-AngII-3 , ISG15-AngII-4	peptide	protein					
+	*	protein	proteinall					
+								

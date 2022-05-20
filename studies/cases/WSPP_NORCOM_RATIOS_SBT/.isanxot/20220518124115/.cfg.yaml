@@ -1,0 +1,68 @@
+name: isanxot
+version: 1.0.1
+date: '20220518124115'
+ncpu: '14'
+verbose: '-vv'
+prj_workspace:
+  expdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/exps
+  jobdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/jobs
+  reldir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/rels
+  rstdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/reports
+  logdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/logs
+  stadir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/stats
+inpcmds:
+  - name: CREATE_IDQ
+    params:
+      - key: __IDQ_FILE__
+        val: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT\ID-q.tsv
+      - key: __OUTDIR__
+        val: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT
+    unique_exec: true
+  - name: RELS_CREATOR
+    ttables:
+      - id: rels_creator
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/.isanxot/20220518124115/rels_creator.tsv
+  - name: LEVEL_CREATOR
+    ttables:
+      - id: level_creator
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/.isanxot/20220518124115/level_creator.tsv
+  - name: LEVEL_CALIBRATOR
+    ttables:
+      - id: level_calibrator
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/.isanxot/20220518124115/level_calibrator.tsv
+  - name: INTEGRATE
+    ttables:
+      - id: integrate
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/.isanxot/20220518124115/integrate.tsv
+  - name: NORCOMBINE
+    ttables:
+      - id: norcombine
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/.isanxot/20220518124115/norcombine.tsv
+  - name: RATIOS_INT
+    ttables:
+      - id: ratios_int
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/.isanxot/20220518124115/ratios_int.tsv
+  - name: SBT
+    ttables:
+      - id: sbt
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/.isanxot/20220518124115/sbt.tsv
+  - name: REPORT
+    ttables:
+      - id: report
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_NORCOM_RATIOS_SBT/.isanxot/20220518124115/report.tsv

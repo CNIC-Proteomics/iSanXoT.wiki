@@ -1,8 +1,23 @@
 
 # reject all files in the cases except the input files
-!studies/cases/*/*.tsv
-studies/*
+studies/cases/WSPP/*
+!studies/cases/WSPP/*.tsv
+!studies/cases/WSPP/*.txt
+!studies/cases/WSPP/.isanxot
+studies/cases/WSPP_NORCOM_RATIOS_SBT/*
+!studies/cases/WSPP_NORCOM_RATIOS_SBT/*.tsv
+!studies/cases/WSPP_NORCOM_RATIOS_SBT/*.txt
+!studies/cases/WSPP_NORCOM_RATIOS_SBT/.isanxot
+studies/cases/WSPP_PTM/*
+!studies/cases/WSPP_PTM/*.tsv
+!studies/cases/WSPP_PTM/*.txt
+!studies/cases/WSPP_PTM/.isanxot
+studies/cases/WSPP-SBT/*
+!studies/cases/WSPP-SBT/*.tsv
+!studies/cases/WSPP-SBT/*.txt
+!studies/cases/WSPP-SBT/.isanxot
 
+studies/cases/experiments
 
 
 

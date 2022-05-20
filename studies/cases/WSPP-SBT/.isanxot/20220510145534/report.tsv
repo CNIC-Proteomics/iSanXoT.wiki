@@ -1,0 +1,9 @@
+"force"	"input_group"	"low_level"	"hig_level"	"reported_vars"	"output"	"show_level"	"rep_file"	"rel_file"	"filter"
+	*	peptide	protein	n	Npep2prot	protein			
+	*	protein	proteinall	Z,FDR	Npep2prot_Quanprot		Npep2prot	protein2description	
+	*	protein	category	n	Nprot2cat	category			
+	*	category	categoryall	Z,FDR	Nprot2cat_Quancat		Nprot2cat		
+	*	protein	category	Z	Zprot2cat				
+	*	protein	proteinall	Z	Zprot2cat_Quanprot		Zprot2cat	protein2description	
+	*	category	categoryall	Z	Zprot2cat_Quanprot_Quancat		Zprot2cat_Quanprot		
+									

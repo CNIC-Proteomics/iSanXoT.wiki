@@ -1,0 +1,8 @@
+"force"	"experiment"	"feat_col"	"ratio_numerator"	"ratio_denominator"	"output"	"p>q_tag"	"p>a_tag"	"c>a_tag"	"s>p_fdr"	"p>q_fdr"	"q>c_fdr"	"s>p_var(x)"	"p>q_var(x)"	"q>c_var(x)"	"more_params"
+	VSMC	Scan_Id	114	113	2h-AngII										
+	VSMC	Scan_Id	115	113	4h-AngII										
+	VSMC	Scan_Id	116	113	6h-AngII										
+	VSMC	Scan_Id	117	113	6h-Control										
+	VSMC	Scan_Id	118	113	8h-AngII										
+	VSMC	Scan_Id	119	113	10h-AngII										
+															
