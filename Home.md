@@ -9,7 +9,7 @@ This application executes several kind of workflows for **quantitative high-thro
 iSanXoT was developed by the Cardiovascular Proteomics Lab/Proteomic Unit at **The National Centre for Cardiovascular Research** (CNIC, [https://www.cnic.es](https://www.cnic.es/)).
 
 This application is licensed under a **Creative Commons Attribution-NonCommercial-NoDerivs 4.0 Unported License**
-https://creativecommons.org/licenses/by-nc-nd/4.0/ (for more detail, read the [LICENSE](User-Guide#License) file).
+For further details, read the <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/" target="_blank">https://creativecommons.org/licenses/by-nc-nd/4.0/</a>.
 
 
 ## Download 
@@ -29,11 +29,13 @@ iSanXoT maintains the following operating systems and architectures and may add 
 + **MacOs High Sierra** (10.13.6)
 + **Ubuntu 20.04** (x64)
 
-For more details, read the [INSTALL](User-Guide#Installation) file.
+For more details, read the <a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Installation" target="_blank">INSTALL</a> file.
 
-## User Guide Releases
+## Help and Documentations
 
-User Guides for iSanXoT in PDF:
+You can read the help and the user guide in the <a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki" target="_blank">iSanXoT Wiki</a>.
 
-+ [User_Guide_iSanXoT-1.0.1.pdf](docs/user_guides/User_Guide_iSanXoT-1.0.1.pdf)
+In addition, you can download the iSanXoT User Guides for each release in PDF format:
+
++ [User_Guide_iSanXoT-1.0.1.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.0.1.pdf)
 
