@@ -16,7 +16,7 @@ For further details, read the <a href="https://creativecommons.org/licenses/by-n
 
 The multiple releases are available in the "release" section, located in the following link:
 
-https://github.com/CNIC-Proteomics/iSanXoT/releases
+[https://github.com/CNIC-Proteomics/iSanXoT/releases](https://github.com/CNIC-Proteomics/iSanXoT/releases)
 
 
 ## Installation
@@ -43,4 +43,10 @@ In addition, you can download the iSanXoT User Guides for each release in PDF fo
 
 You can download some presentations:
 
-+ [Input_Adaptor_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/Input_Adaptor_iSanXoT_1.0.X.pdf)
++ Workflows:
+
+    - [WSPP demo](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf)
+
++ Input Adaptor:
+
+    - [Input_Adaptor_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/Input_Adaptor_iSanXoT_1.0.X.pdf)
