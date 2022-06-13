@@ -42,34 +42,37 @@ In addition, you can download the iSanXoT User Guides for each release in PDF fo
 
 We have created some case studies to ilustrade the type of workflows:
 
-+ WSPP: Work by González-Amor M. *et al.*, Cardiovasc Res, 2021.
-    Weight Scan, Peptide and Protein (WSPP) workflow, where the report retrieves the Z-score for proteins and the number of peptides per protein.
+#### WSPP:
+Work by González-Amor M. *et al.*, Cardiovasc Res, 2021.
+Weight Scan, Peptide and Protein (WSPP) workflow, where the report retrieves the Z-score for proteins and the number of peptides per protein.
 
-    You can download the workflow template from the [WSPP.zip](https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP.zip) file.
+You can download the workflow template from the [WSPP.zip](https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP.zip) file.
 
-    For more information, see the [WSPP_Demo_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf) presentation.
+For more information, see the [WSPP_Demo_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf) presentation.
 
-+ WSPP-SBT: Work by García-Marqués F. *et al.*, Mol Cell Proteomics, 2016.
-    WSPP workflow with the System Biology Triangle (SBT) allowing the detection of changes in functional categories produced by the coordinated behavior of their proteins.
-    
-    You can download the workflow template from the [WSPP-SBT.zip](https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip) file.
+#### WSPP-SBT:
+Work by García-Marqués F. *et al.*, Mol Cell Proteomics, 2016.
+WSPP workflow with the System Biology Triangle (SBT) allowing the detection of changes in functional categories produced by the coordinated behavior of their proteins.
 
-    For more information, see the [WSPP_Demo_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf) presentation.
+You can download the workflow template from the [WSPP-SBT.zip](https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip) file.
 
-+ WSPP_NORCOM_RATIOS_SBT: Work by González-Amor M. *et al.*, Cardiovasc Res, 2021.
-    This workflow contains the WSPP, the NORCOMBINE module that combines technical or biological replicates, and the SBT 
+For more information, see the [WSPP_Demo_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf) presentation.
 
-    You can download the workflow template from the [WSPP_NORCOM_RATIOS_SBT.zip](https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_NORCOM_RATIOS_SBT.zip) file.
+#### WSPP_NORCOM_RATIOS_SBT:
+Work by González-Amor M. *et al.*, Cardiovasc Res, 2021.
+This workflow contains the WSPP, the NORCOMBINE module that combines technical or biological replicates, and the SBT 
 
-    For more information, see the [WSPP_Demo_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf) presentation.
+You can download the workflow template from the [WSPP_NORCOM_RATIOS_SBT.zip](https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_NORCOM_RATIOS_SBT.zip) file.
 
-+ WSPP_PTM: Work by Bonzon-Kulichenko E. *et al.*, J Proteomics, 2020.
-    Weight Scan, Peptide and Protein (WSPP) workflow, where the report retrieves the Z-score and FDR for proteins, Z-score and FDR for peptide to protein level, and the number of scan per peptides and the number of peptides per protein.
+For more information, see the [WSPP_Demo_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf) presentation.
 
-    You can download the workflow template from the [WSPP_PTM.zip](https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_PTM.zip) file.
+#### WSPP_PTM:
+Work by Bonzon-Kulichenko E. *et al.*, J Proteomics, 2020.
+Weight Scan, Peptide and Protein (WSPP) workflow, where the report retrieves the Z-score and FDR for proteins, Z-score and FDR for peptide to protein level, and the number of scan per peptides and the number of peptides per protein.
 
-    For more information, see the [WSPP_Demo_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf) presentation.
+You can download the workflow template from the [WSPP_PTM.zip](https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_PTM.zip) file.
 
+For more information, see the [WSPP_Demo_iSanXoT_1.0.X.pdf](https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf) presentation.
 
 ## Input Adaptor
 
