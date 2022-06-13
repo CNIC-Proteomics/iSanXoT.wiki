@@ -40,6 +40,14 @@
     - [SANSON](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#SANSON)
       + [Standard parameters](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#standard-parameters-9)
       + [Advanced parameters](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#advanced-parameters-9)
++ [Workflow cases](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#Workflow-cases)
+  * [WSPP](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#WSPP)
+  * [WSPP-SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#WSPP-SBT)
+  * [WSPP_NORCOM_RATIOS_SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#WSPP_NORCOM_RATIOS_SBT)
+  * [WSPP_PTM](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#WSPP_PTM)
+
+
+
 + [Input Adaptor](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#InputAdaptor)
 + [Special parameters](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#special-parameters)
   * [Multiple samples](https://github.com/CNIC-Proteomics/iSanXoT/wiki/User-Guide#multiple-samples)
