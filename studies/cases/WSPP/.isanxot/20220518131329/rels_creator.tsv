@@ -1,6 +1,0 @@
-"force"	"output"	"inf_headers"	"sup_headers"	"thr_headers"	"rels_infiles"
-	u_scan2peptide	Scan_Id	Peptide		
-	scan2peptide	Scan_Id	Peptide		
-	peptide2protein	Peptide	Protein		
-	protein2proteinall	Protein	[1]		
-					

@@ -1,4 +1,0 @@
-"force"	"input_group"	"low_level"	"hig_level"	"reported_vars"	"output"	"show_level"	"rep_file"	"rel_file"	"filter"
-	WT-C-1 , WT-C-2 , WT-C-3 , WT-C-4 , WT-AngII-1 , WT-AngII-2 , WT-AngII-3 , WT-AngII-4 , ISG15-C-1 , ISG15-C-2 , ISG15-C-3 , ISG15-C-4 , ISG15-AngII-1 , ISG15-AngII-2 , ISG15-AngII-3 , ISG15-AngII-4	peptide	protein	n	Npep2prot				
-	WT-C-1 , WT-C-2 , WT-C-3 , WT-C-4 , WT-AngII-1 , WT-AngII-2 , WT-AngII-3 , WT-AngII-4 , ISG15-C-1 , ISG15-C-2 , ISG15-C-3 , ISG15-C-4 , ISG15-AngII-1 , ISG15-AngII-2 , ISG15-AngII-3 , ISG15-AngII-4	protein	proteinall	Z	Npep2prot_Quanprot		Npep2prot		
-									

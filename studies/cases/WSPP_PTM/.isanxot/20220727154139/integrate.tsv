@@ -1,0 +1,4 @@
+"force"	"input"	"low_level"	"hig_level"	"output"	"tag"	"fdr"	"var(x)"	"more_params"
+	*	scan	peptide					
+	*	peptide	protein		!C_Modification			
+								

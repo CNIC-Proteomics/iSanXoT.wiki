@@ -16,6 +16,11 @@ studies/cases/WSPP-SBT/*
 !studies/cases/WSPP-SBT/*.tsv
 !studies/cases/WSPP-SBT/*.txt
 !studies/cases/WSPP-SBT/.isanxot
+studies/cases/WSPP_LabelFree/*
+!studies/cases/WSPP_LabelFree/*.tsv
+!studies/cases/WSPP_LabelFree/*.txt
+!studies/cases/WSPP_LabelFree/.isanxot
+
 
 studies/cases/experiments
 
