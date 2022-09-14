@@ -1,0 +1,913 @@
+name: isanxot
+version: 1.0.2-cnic.4
+date: '20220907104046'
+ncpu: '14'
+verbose: -vv
+prj_workspace:
+  expdir: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/exps
+  jobdir: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/jobs
+  reldir: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/rels
+  rstdir: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/reports
+  logdir: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/logs
+  stadir: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/stats
+inpcmds:
+- name: CREATE_IDQ
+  params:
+  - key: __IDQ_FILE__
+    val: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree\ID-q.tsv
+  - key: __OUTDIR__
+    val: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree
+  unique_exec: true
+- name: RELS_CREATOR
+  ttables:
+  - id: rels_creator
+    file: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/rels_creator.tsv
+  unique_exec: true
+- name: LEVEL_CREATOR
+  ttables:
+  - id: level_creator
+    file: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/level_creator.tsv
+  unique_exec: true
+- name: LEVEL_CALIBRATOR
+  ttables:
+  - id: level_calibrator
+    file: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/level_calibrator.tsv
+- name: INTEGRATE
+  ttables:
+  - id: integrate
+    file: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/integrate.tsv
+- name: NORCOMBINE
+  ttables:
+  - id: norcombine
+    file: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/norcombine.tsv
+- name: REPORT
+  ttables:
+  - id: report
+    file: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/report.tsv
+commands:
+- - name: CREATE_IDQ_1
+    description: Create ID-q file for the project. It could be to add the quantification, even the fdr, and the most probable protein.
+    force: 1
+    rules:
+    - name: create_idq_1
+      infiles:
+        -ii: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree\ID-q.tsv
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/exps/ID-q.tsv
+      parameters:
+        mzdir: {}
+        tt_add_quant: {}
+        tt_add_fdr: {}
+        tt_add_mpp: {}
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/cmds/createIDq.py" -w 14 -vv  -ii "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree\ID-q.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/exps/ID-q.tsv" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/CREATE_IDQ_1#rule1#create_idq.log
+- - name: RELS_CREATOR_1
+    description: Creates relation tables
+    force: 0
+    rule_outfiles: multiple
+    rules:
+    - name: createrels_2
+      infiles:
+        -i: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/exps/ID-q.tsv
+        -t: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/rels_creator.tsv
+      outfiles:
+        -x: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+      parameters:
+        outdir:
+          -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/cmds/createRels.py" -w 14 -vv  -i "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/exps/ID-q.tsv" -t "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/rels_creator.tsv" -x "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/RELS_CREATOR_1#rule2#createrels.log
+- - name: LEVEL_CREATOR_1
+    description: Calculate the log2-ratios and get the level
+    force: 0
+    rule_outfiles: multiple
+    rules:
+    - name: level_creator_3
+      infiles:
+        -i: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/exps/ID-q.tsv
+        -t: S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/level_creator.tsv
+      outfiles:
+        -x: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/u_peptide.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/u_peptide.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/u_peptide.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/u_peptide.tsv
+      parameters:
+        outdir:
+          -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/cmds/createLevels.py" -w 14 -vv  -i "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/exps/ID-q.tsv" -t "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP_LabelFree/.isanxot/20220907104046/level_creator.tsv" -x "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/u_peptide.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/u_peptide.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/u_peptide.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/u_peptide.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/LEVEL_CREATOR_1#rule3#level_creator.log
+- - name: LEVEL_CALIBRATOR_1
+    description: Calibrate level
+    force: 0
+    rules:
+    - name: klibrate_4
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/u_peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/u_peptide_infoK.txt
+      parameters:
+        anal:
+          -a: u_peptide
+        k_const:
+          -k: ''
+        var(x):
+          -v: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/klibrate.py" -g  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/u_peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/u_peptide_infoK.txt" -a "u_peptide" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/LEVEL_CALIBRATOR_1#rule4#klibrate.log
+    - name: klibrate_5
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/u_peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/u_peptide_infoK.txt
+      parameters:
+        anal:
+          -a: u_peptide
+        k_const:
+          -k: ''
+        var(x):
+          -v: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/klibrate.py" -g  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/u_peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/u_peptide_infoK.txt" -a "u_peptide" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/LEVEL_CALIBRATOR_1#rule5#klibrate.log
+    - name: klibrate_6
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/u_peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/u_peptide_infoK.txt
+      parameters:
+        anal:
+          -a: u_peptide
+        k_const:
+          -k: ''
+        var(x):
+          -v: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/klibrate.py" -g  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/u_peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/u_peptide_infoK.txt" -a "u_peptide" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/LEVEL_CALIBRATOR_1#rule6#klibrate.log
+    - name: klibrate_7
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/u_peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/u_peptide_infoK.txt
+      parameters:
+        anal:
+          -a: u_peptide
+        k_const:
+          -k: ''
+        var(x):
+          -v: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/klibrate.py" -g  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/u_peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/u_peptide2protein.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/u_peptide_infoK.txt" -a "u_peptide" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/LEVEL_CALIBRATOR_1#rule7#klibrate.log
+- - name: INTEGRATE_1
+    description: Performs an integration from an existing lower level to a higher level using a created Relation Table
+    force: 0
+    rules:
+    - name: sanxot1_8
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_variance.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_variance.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1" -m "600" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule8#sanxot1.log
+    - name: sanxotsieve_9
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_infoSSieve.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_infoSSieve.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1" -f "0.01" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule9#sanxotsieve.log
+    - name: sanxot2_10
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1
+        tag:
+          --tags: '!out'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_infoSanXoT.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1" --tags="!out" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule10#sanxot2.log
+    - name: sanxot1_11
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_variance.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_variance.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2" -m "600" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule11#sanxot1.log
+    - name: sanxotsieve_12
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_infoSSieve.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_infoSSieve.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2" -f "0.01" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule12#sanxotsieve.log
+    - name: sanxot2_13
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2
+        tag:
+          --tags: '!out'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_infoSanXoT.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2" --tags="!out" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule13#sanxot2.log
+    - name: sanxot1_14
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_variance.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_variance.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3" -m "600" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule14#sanxot1.log
+    - name: sanxotsieve_15
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_infoSSieve.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_infoSSieve.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3" -f "0.01" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule15#sanxotsieve.log
+    - name: sanxot2_16
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3
+        tag:
+          --tags: '!out'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_infoSanXoT.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3" --tags="!out" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule16#sanxot2.log
+    - name: sanxot1_17
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_variance.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_variance.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4" -m "600" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule17#sanxot1.log
+    - name: sanxotsieve_18
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_infoSSieve.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/peptide2protein.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_infoSSieve.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4" -f "0.01" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule18#sanxotsieve.log
+    - name: sanxot2_19
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: peptide2protein
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4
+        tag:
+          --tags: '!out'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_infoSanXoT.txt" -a "peptide2protein" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4" --tags="!out" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_1#rule19#sanxot2.log
+  - name: INTEGRATE_2
+    description: Performs an integration from an existing lower level to a higher level using a created Relation Table
+    force: 0
+    rules:
+    - name: sanxot1_20
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_variance.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_variance.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1" -m "600" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule20#sanxot1.log
+    - name: sanxotsieve_21
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_infoSSieve.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_infoSSieve.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1" -f "0.01" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule21#sanxotsieve.log
+    - name: sanxot2_22
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/proteinall.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1
+        tag:
+          --tags: '!out & Homo sapiens'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_infoSanXoT.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1" --tags="!out & Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule22#sanxot2.log
+    - name: sanxot1_23
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_variance.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_variance.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2" -m "600" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule23#sanxot1.log
+    - name: sanxotsieve_24
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_infoSSieve.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_infoSSieve.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2" -f "0.01" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule24#sanxotsieve.log
+    - name: sanxot2_25
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/proteinall.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2
+        tag:
+          --tags: '!out & Homo sapiens'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_infoSanXoT.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2" --tags="!out & Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule25#sanxot2.log
+    - name: sanxot1_26
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_variance.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_variance.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3" -m "600" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule26#sanxot1.log
+    - name: sanxotsieve_27
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_infoSSieve.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_infoSSieve.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3" -f "0.01" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule27#sanxotsieve.log
+    - name: sanxot2_28
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/proteinall.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3
+        tag:
+          --tags: '!out & Homo sapiens'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_infoSanXoT.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3" --tags="!out & Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule28#sanxot2.log
+    - name: sanxot1_29
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_variance.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_variance.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4" -m "600" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule29#sanxot1.log
+    - name: sanxotsieve_30
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_infoSSieve.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_infoSSieve.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4" -f "0.01" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule30#sanxotsieve.log
+    - name: sanxot2_31
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/proteinall.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4
+        tag:
+          --tags: '!out & Homo sapiens'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_infoSanXoT.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4" --tags="!out & Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_2#rule31#sanxot2.log
+  - name: INTEGRATE_3
+    description: Performs an integration from an existing lower level to a higher level using a created Relation Table
+    force: 0
+    rules:
+    - name: sanxot1_32
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_variance.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B
+        var(x):
+          -v: ''
+        maxiterations:
+          -m: 600
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_variance.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B" -m "600" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_3#rule32#sanxot1.log
+    - name: sanxotsieve_33
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_infoSSieve.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: Homo sapiens
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/rels/protein2proteinall.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_infoSSieve.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B" -f "0.01" --tags="Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_3#rule33#sanxotsieve.log
+    - name: sanxot2_34
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/proteinall.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: protein2proteinall
+        place:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B
+        tag:
+          --tags: '!out & Homo sapiens'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/proteinall.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_infoSanXoT.txt" -a "protein2proteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B" --tags="!out & Homo sapiens" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/INTEGRATE_3#rule34#sanxot2.log
+- - name: NORCOMBINE_1
+    description: Combines integration data and relation tables from different experiments
+    force: 0
+    rule_infiles: multiple
+    rules:
+    - name: create_exp_tags_35
+      infiles:
+        -ii: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_lowerNormV.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_lowerNormV.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_lowerNormV.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_lowerNormV.tsv
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_tags.tsv
+      parameters: null
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/cmds/createCardenioTags.py"  -ii "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_lowerNormV.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_lowerNormV.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_lowerNormV.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_lowerNormV.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_tags.tsv" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/NORCOMBINE_1#rule35#create_exp_tags.log
+    - name: cardenio_36
+      infiles:
+        -t: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_tags.tsv
+      outfiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Data.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Rels.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Log.txt
+      parameters:
+        anal:
+          -a: protein2combproteinall
+        outdir:
+          -p: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/cardenio.py"  -t "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_tags.tsv" -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Data.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Rels.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Log.txt" -a "protein2combproteinall" -p "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/NORCOMBINE_1#rule36#cardenio.log
+    - name: sanxot1_37
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Data.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Rels.tsv
+      outfiles:
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_outStats1.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_outGraph1.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_variance.txt
+      parameters:
+        anal:
+          -a: protein2combproteinall
+        maxiterations:
+          -m: 600
+        var(x):
+          -v: ''
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -b -s  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Data.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Rels.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_outStats1.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_outGraph1.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_variance.txt" -a "protein2combproteinall" -m "600" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/NORCOMBINE_1#rule37#sanxot1.log
+    - name: sanxotsieve_38
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Data.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Rels.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_variance.txt
+      outfiles:
+        -n: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_tagged.tsv
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_infoSSieve.txt
+      parameters:
+        anal:
+          -a: protein2combproteinall
+        fdr:
+          -f: 0.01
+        var(x):
+          -v: ''
+        tag:
+          --tags: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxotsieve.py"  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Data.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Rels.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_variance.txt" -n "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_tagged.tsv" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_infoSSieve.txt" -a "protein2combproteinall" -f "0.01" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/NORCOMBINE_1#rule38#sanxotsieve.log
+    - name: sanxot2_39
+      infiles:
+        -d: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Data.tsv
+        -r: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_tagged.tsv
+        -V: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_variance.txt
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein.tsv
+        -z: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_outStats.tsv
+        -u: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_lowerNormW.tsv
+        -U: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_lowerNormV.tsv
+        -G: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_outGraph.png
+        -L: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_infoSanXoT.txt
+      parameters:
+        anal:
+          -a: protein2combproteinall
+        tag:
+          --tags: '!out'
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/SanXoT/sanxot.py" -g -f  -d "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_Data.tsv" -r "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_tagged.tsv" -V "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_variance.txt" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein.tsv" -z "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_outStats.tsv" -u "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_lowerNormW.tsv" -U "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_lowerNormV.tsv" -G "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_outGraph.png" -L "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2combproteinall_infoSanXoT.txt" -a "protein2combproteinall" --tags="!out" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/NORCOMBINE_1#rule39#sanxot2.log
+- - name: REPORT_1
+    description: Retrieve the reports
+    force: 0
+    rule_infiles: multiple
+    rules:
+    - name: report_40
+      infiles:
+        -ii: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outStats.tsv
+        --rep_file: ''
+        --rel_file: ''
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/reports/Npep2prot.tsv
+      parameters:
+        level:
+          -l: peptide2protein
+        vars:
+          -v: n
+        show_level:
+          -s: ''
+        filter:
+          -f: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/cmds/reporter.py" -vv  -ii "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/peptide2protein_outStats.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/reports/Npep2prot.tsv" -l "peptide2protein" -v "n" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/REPORT_1#rule40#report.log
+  - name: REPORT_2
+    description: Retrieve the reports
+    force: 0
+    rule_infiles: multiple
+    rules:
+    - name: report_41
+      infiles:
+        -ii: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outStats.tsv
+        --rep_file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/reports/Npep2prot.tsv
+        --rel_file: ''
+      outfiles:
+        -o: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/reports/Npep2prot_Quanprot.tsv
+      parameters:
+        level:
+          -l: protein2proteinall
+        vars:
+          -v: Z , tags
+        show_level:
+          -s: protein
+        filter:
+          -f: ''
+      more_params: ''
+      cline: '"S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\exec\python-3.9.7-win-x64\python.exe"  -Wignore  "S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT\app\resources\src/cmds/reporter.py" -vv  -ii "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b1_vs_a1/protein2proteinall_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b2_vs_a2/protein2proteinall_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b3_vs_a3/protein2proteinall_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/b4_vs_a4/protein2proteinall_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/jobs/B/protein2proteinall_outStats.tsv" --rep_file="S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/reports/Npep2prot.tsv" -o "S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/reports/Npep2prot_Quanprot.tsv" -l "protein2proteinall" -v "Z , tags" -s "protein" '
+      logfile: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WSPP_LabelFree/logs/20220907104046/REPORT_2#rule41#report.log
