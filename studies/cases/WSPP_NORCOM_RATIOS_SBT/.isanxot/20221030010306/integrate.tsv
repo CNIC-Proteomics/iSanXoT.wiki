@@ -1,0 +1,9 @@
+"force"	"input"	"low_level"	"hig_level"	"output"	"tag"	"fdr"	"var(x)"	"more_params"
+	Ind/*	scan	peptide					
+	Ind/*	peptide	protein					
+	Ind/*	protein	proteinall					
+	WT-C	protein	proteinall					
+	WT-AngII	protein	proteinall					
+	ISG15-C	protein	proteinall					
+	ISG15-AngII	protein	proteinall					
+								

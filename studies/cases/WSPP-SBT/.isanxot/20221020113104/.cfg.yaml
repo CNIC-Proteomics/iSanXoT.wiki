@@ -1,0 +1,47 @@
+name: isanxot
+version: 1.2.6-cnic
+date: '20221020113104'
+ncpu: '14'
+verbose: '-vv'
+prj_workspace:
+  expdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/exps
+  jobdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/jobs
+  reldir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/rels
+  rstdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/reports
+  logdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/logs
+  stadir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/stats
+inpcmds:
+  - name: CREATE_IDQ
+    params:
+      - key: __IDQ_FILE__
+        val: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT\ID-q.tsv
+      - key: __OUTDIR__
+        val: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT
+  - name: RELS_CREATOR
+    ttables:
+      - id: rels_creator
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/.isanxot/20221020113104/rels_creator.tsv
+  - name: WSPP_SBT
+    ttables:
+      - id: wspp_sbt
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/.isanxot/20221020113104/wspp_sbt.tsv
+  - name: SANSON
+    ttables:
+      - id: sanson
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/.isanxot/20221020113104/sanson.tsv
+  - name: REPORT
+    ttables:
+      - id: report
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WSPP-SBT/.isanxot/20221020113104/report.tsv

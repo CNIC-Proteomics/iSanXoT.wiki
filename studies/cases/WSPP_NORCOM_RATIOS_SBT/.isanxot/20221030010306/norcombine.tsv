@@ -1,0 +1,6 @@
+"force"	"input_group"	"level"	"norm"	"lowernorm"	"output"	"tag"	"fdr"	"var(x)"	"more_params"
+	Ind/WT-C-1 , Ind/WT-C-2 , Ind/WT-C-3 , Ind/WT-C-4	protein	proteinall	lowerNormV	WT-C				
+	Ind/WT-AngII-1 , Ind/WT-AngII-2 , Ind/WT-AngII-3 , Ind/WT-AngII-4	protein	proteinall	lowerNormV	WT-AngII				
+	Ind/ISG15-C-1 , Ind/ISG15-C-2 , Ind/ISG15-C-3 , Ind/ISG15-C-4	protein	proteinall	lowerNormV	ISG15-C				
+	Ind/ISG15-AngII-1 , Ind/ISG15-AngII-2 , Ind/ISG15-AngII-3 , Ind/ISG15-AngII-4	protein	proteinall	lowerNormV	ISG15-AngII				
+									

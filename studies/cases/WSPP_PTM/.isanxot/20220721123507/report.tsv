@@ -1,4 +1,0 @@
-"force"	"input_group"	"low_level"	"hig_level"	"reported_vars"	"output"	"show_level"	"rep_file"	"rel_file"	"filter"
-	*	scan	peptide	n	Nscan2pep	peptide			
-	*	peptide	protein	Z , FDR	Nscan2pep_Quanpepprot		Nscan2pep		
-									

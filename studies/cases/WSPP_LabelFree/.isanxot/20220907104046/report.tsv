@@ -1,4 +1,0 @@
-"force"	"input_group"	"low_level"	"hig_level"	"reported_vars"	"output"	"show_level"	"rep_file"	"rel_file"	"filter"
-	*	peptide	protein	n	Npep2prot				
-	*	protein	proteinall	Z , tags	Npep2prot_Quanprot	protein	Npep2prot		
-									

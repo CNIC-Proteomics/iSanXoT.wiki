@@ -1,5 +1,0 @@
-"force"	"output"	"inf_headers"	"sup_headers"	"thr_headers"	"rels_infiles"
-	uscan2peptide	ScanIdentifier	Sequence		
-	scan2peptide	ScanIdentifier	Sequence		
-	peptide2protein	Sequence	FASTAshort	Modifications	
-					
