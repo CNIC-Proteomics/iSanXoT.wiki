@@ -102,9 +102,9 @@ SanXoT software package [1].</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>The Compound modules perform a sequence of consecutive
-integrations based on the weighted spectrum, peptide and protein (WSPP)
-statistical model [3] and the systems-biology triangle (SBT) algorithm [2].</p>
+</span></span>The Compound modules perform a sequence of consecutive integrations
+based on the weighted spectrum, peptide and protein (WSPP) statistical model
+[3] and the systems-biology triangle (SBT) algorithm [2].</p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -176,19 +176,40 @@ style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_wor
 
 <p class=MsoNormal>&nbsp;</p>
 
-<h2>Help and Documentations</h2>
+<h2>More Documents</h2>
 
-<p class=MsoNormal>You can read the help and the user guide in the iSanXoT Wiki:</p>
+<p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki</span></a></p>
+<p class=MsoNormal>User Guide:</p>
 
-<p class=MsoNormal><a name="_License"></a>&nbsp;</p>
+<p class=MsoNormal><a name="_License"></a><a
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.x.pdf"><span
+style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.x.pdf</span></a></p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>Presentations:</p>
+
+<p class=MsoListParagraph style='text-indent:-18.0pt'><span style='font-family:
+Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>WSPP demo:</p>
+
+<p class=MsoNormal style='text-indent:35.4pt'><a
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf">https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf</a></p>
+
+<p class=MsoListParagraph style='text-indent:-18.0pt'><span style='font-family:
+Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span>Input Adaptor demo:</p>
+
+<p class=MsoNormal style='text-indent:35.4pt'><a
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/Input_Adaptor_iSanXoT_1.0.X.pdf">https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/Input_Adaptor_iSanXoT_1.0.X.pdf</a></p>
+
+<p class=MsoNormal>&nbsp;</p>
 
 <h2><a name="_Hlk118382155">License</a></h2>
 
-<p class=MsoNormal>This application is licensed under a <b>Creative Commons Attribution-NonCommercial-NoDerivs
-4.0 Unported License</b>.</p>
+<p class=MsoNormal>This application is licensed under a <b>Creative Commons
+Attribution-NonCommercial-NoDerivs 4.0 Unported License</b>.</p>
 
 <p class=MsoNormal><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"><span
 style='color:#4472C4'>https://creativecommons.org/licenses/by-nc-nd/4.0/</span></a></p>
@@ -209,7 +230,9 @@ style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/License</s
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+
+<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
 </div>
 

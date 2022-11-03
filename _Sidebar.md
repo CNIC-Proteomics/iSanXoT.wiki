@@ -40,7 +40,7 @@
     - [SANSON](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#SANSON)
       + [Standard parameters](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#standard-parameters-9)
       + [Advanced parameters](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#advanced-parameters-9)
-  *[Special parameters](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#special-parameters)
+  * [Special parameters](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#special-parameters)
     - [Multiple samples](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#multiple-samples)
     - [Asterisk is our jack of alltrades](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#asterisk-is-our-jack-of-alltrades)
     - [More params](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#more-params)
