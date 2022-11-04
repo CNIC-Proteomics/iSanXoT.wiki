@@ -51,15 +51,4 @@
   * [WSPP-SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_Workflows#WSPP-SBT)
   * [WSPP_NORCOM_RATIOS_SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_Workflows#WSPP_NORCOM_RATIOS_SBT)
   * [WSPP_PTM](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_Workflows#WSPP_PTM)
-
-
-
-
-
-<!-- 
-+ [Workflows](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows)
-  * [WSPP](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows#WSPP)
-  * [WSPP_NOR](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows#WSPP)
-  * [WSPP-SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows#WSPP_SBT)
-  * [WSPP_PTM](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Workflows#WSPP_PTM)
--->
++ [References](https://github.com/CNIC-Proteomics/iSanXoT/wiki/References)
