@@ -63,7 +63,7 @@ architectures and may add additional ones in the future:</p>
 iSanXoT wiki:</p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Installation"><span
+href="pages/Installation"><span
 style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Installation</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
