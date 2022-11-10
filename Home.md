@@ -63,7 +63,7 @@ architectures and may add additional ones in the future:</p>
 iSanXoT wiki:</p>
 
 <p class=MsoNormal><a
-href="pages/Installation"><span
+href="pages/Installation.md"><span
 style='color:#4472C4'>Installation</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
