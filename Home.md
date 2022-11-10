@@ -63,8 +63,8 @@ architectures and may add additional ones in the future:</p>
 iSanXoT wiki:</p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Installation"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Installation</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Installation"><span
+style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Installation</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -77,8 +77,8 @@ and how to set up an analysis with iSanXoT.</p>
 iSanXoT wiki:</p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Getting_started"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Getting_started</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Getting_started"><span
+style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Getting_started</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -120,8 +120,8 @@ elements they share.</p>
 wiki:</p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Modules"><span
+style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Modules</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -137,8 +137,8 @@ pipelines.</p>
 iSanXoT wiki:</p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Input_adaptor"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Input_adaptor</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Input_adaptor"><span
+style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Input_adaptor</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -171,8 +171,8 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 the iSanXoT wiki:</p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_workflows"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_workflows</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Sample_workflows"><span
+style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Sample_workflows</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -225,8 +225,8 @@ as long as you follow the license terms.</span></p>
 <h3><span lang=EN-US>Under the following terms</span></h3>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/License"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/License</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/License"><span
+style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/License</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
 

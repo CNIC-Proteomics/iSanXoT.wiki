@@ -1,0 +1,25 @@
+PEPTIDE2PROTEIN_SANXOT - 20652 - 11/10/2022 16:20:41 PM - start script : C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/SanXoT/sanxot.py -g -b -s -d S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide.tsv -r S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/peptide2protein.tsv -z S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_outStats1.tsv -G S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_outGraph1.png -L S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_variance.txt -a peptide2protein -p S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1 -m 600
+
+Solution found with variance seed = 0.001000, after 19 iterations and 1 tries
+
+PEPTIDE2PROTEIN_SANXOT - 20652 - 11/10/2022 16:21:06 PM - end script
+PEPTIDE2PROTEIN_SANXOTSIEVE - 20428 - 11/10/2022 16:21:08 PM - start script : C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/SanXoT/sanxotsieve.py -d S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide.tsv -r S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/peptide2protein.tsv -V S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_variance.txt -n S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_tagged.tsv -L S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_infoSSieve.txt -a peptide2protein -p S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1 -f 0.01
+
+700 outliers found, tagging 563 of them as 'out', and recalculating...
+
+58 outliers found, tagging 42 of them as 'out', and recalculating...
+
+No outliers found at 0.010000 FDR.
+
+PEPTIDE2PROTEIN_SANXOTSIEVE - 20428 - 11/10/2022 16:21:33 PM - end script
+PEPTIDE2PROTEIN_SANXOT - 19348 - 11/10/2022 16:21:35 PM - start script : C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/SanXoT/sanxot.py -g -f -d S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide.tsv -r S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_tagged.tsv -V S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_variance.txt -o S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/protein.tsv -z S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_outStats.tsv -u S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_lowerNormW.tsv -U S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_lowerNormV.tsv -G S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_outGraph.png -L S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_infoSanXoT.txt -a peptide2protein -p S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1 --tags=!out
+
+*** results ***
+variance = 0.3207740008491946
+
+Higher file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/protein.tsv
+Lower file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_lowerNormW.tsv
+Stats file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_outStats.tsv
+Graph in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_outGraph.png
+Info file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_infoSanXoT.txt
+PEPTIDE2PROTEIN_SANXOT - 19348 - 11/10/2022 16:21:49 PM - end script

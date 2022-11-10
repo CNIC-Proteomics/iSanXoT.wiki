@@ -1,0 +1,5 @@
+"force"	"output"	"inf_headers"	"sup_headers"	"thr_headers"	"rels_infiles"
+	u_peptide2protein	Peptide_Id	Proteins		
+	peptide2protein	Peptide_Id	Proteins		
+	protein2proteinall	Protein_Id	[1]	Species	S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree\HumanSaccEcoliPME12_divide_by_species.tsv
+					

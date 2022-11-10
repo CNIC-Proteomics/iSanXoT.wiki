@@ -1,0 +1,23 @@
+PROTEIN2PROTEINALL_SANXOT - 39920 - 11/10/2022 16:26:19 PM - start script : C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/SanXoT/sanxot.py -g -b -s -d S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein.tsv -r S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/protein2proteinall.tsv -z S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_outStats1.tsv -G S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_outGraph1.png -L S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_variance.txt -a protein2proteinall -p S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B -m 600 --tags=Homo sapiens
+
+Solution found with variance seed = 0.001000, after 23 iterations and 1 tries
+
+PROTEIN2PROTEINALL_SANXOT - 39920 - 11/10/2022 16:26:24 PM - end script
+PROTEIN2PROTEINALL_SANXOTSIEVE - 41316 - 11/10/2022 16:26:26 PM - start script : C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/SanXoT/sanxotsieve.py -d S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein.tsv -r S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/protein2proteinall.tsv -V S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_variance.txt -n S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_tagged.tsv -L S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_infoSSieve.txt -a protein2proteinall -p S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B -f 0.01 --tags=Homo sapiens
+
+1 outliers found, tagging 1 of them as 'out', and recalculating...
+
+No outliers found at 0.010000 FDR.
+
+PROTEIN2PROTEINALL_SANXOTSIEVE - 41316 - 11/10/2022 16:26:31 PM - end script
+PROTEIN2PROTEINALL_SANXOT - 12808 - 11/10/2022 16:26:33 PM - start script : C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/SanXoT/sanxot.py -g -f -d S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein.tsv -r S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_tagged.tsv -V S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_variance.txt -o S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/proteinall.tsv -z S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_outStats.tsv -u S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_lowerNormW.tsv -U S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_lowerNormV.tsv -G S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_outGraph.png -L S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_infoSanXoT.txt -a protein2proteinall -p S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B --tags=!out & Homo sapiens
+
+*** results ***
+variance = 0.38919289417894626
+
+Higher file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/proteinall.tsv
+Lower file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_lowerNormW.tsv
+Stats file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_outStats.tsv
+Graph in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_outGraph.png
+Info file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/B/protein2proteinall_infoSanXoT.txt
+PROTEIN2PROTEINALL_SANXOT - 12808 - 11/10/2022 16:26:36 PM - end script

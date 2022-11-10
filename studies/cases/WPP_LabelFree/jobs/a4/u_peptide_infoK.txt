@@ -1,0 +1,21 @@
+INFO FILE
+Klibrate v1.19
+Start: 2022-11-10 16:17:38
+Variance seed = 0.001
+K seed = 1.0
+Input data file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4/u_peptide.tsv
+Input relations file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/u_peptide2protein.tsv
+Output calibrated file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4/peptide.tsv
+Output info file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4/u_peptide_infoK.txt
+Output V rank graph file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4\u_peptide_outGraph_VRank.png
+Output V graph file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4\u_peptide_outGraph_VValue.png
+Output data file for graph: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4\u_peptide_outGraph_Data.tsv
+Parameters forced: False
+Max iterations: 0
+
+loading input raw data file
+loading relations file
+calculating K and variance
+
+K = 261965.91239315143
+Variance = 0.09388187940621667

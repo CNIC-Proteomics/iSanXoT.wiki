@@ -1,0 +1,82 @@
+INFO FILE
+SanXoT v2.20
+Start: 2022-11-10 16:21:04
+Variance seed = 0.001
+Input data file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1/peptide.tsv
+Input relations file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/peptide2protein.tsv
+Output higher file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1\peptide2protein_higherLevel.tsv
+Output lower file (with W weight): S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1\peptide2protein_lowerNormW.tsv
+Output lower file (with V weight): S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1\peptide2protein_lowerNormV.tsv
+Output stats file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1/peptide2protein_outStats1.tsv
+Output info file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1/peptide2protein_variance.txt
+Output graph file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1/peptide2protein_outGraph1.png
+Parameters forced: False
+Max iterations: 600
+Removing duplicate higher level elements: False
+Tags to filter relations: 
+Tag operators as words: False
+Include orphans: False
+Random seed using timer: False
+Random seed used (abs(hash(randomseed))): 0
+
+Starting Levenberg-Marquardt, showing steps:
+seed = 0.001, sigma2 = -60.01562801777935
+seed = 0.001, sigma2 = -60.01562801777935
+seed = 0.001, sigma2 = -60.01562801777935
+seed = 0.0010000000149011613, sigma2 = -60.015628545506836
+seed = -0.0007228659327532666, sigma2 = -52.64740833243151
+seed = -0.0007228659219817249, sigma2 = -52.647408527933145
+seed = -0.0015842988991299, sigma2 = -40.00850896942171
+seed = -0.0015842988755220067, sigma2 = -40.008509232269404
+seed = -0.003307164831883166, sigma2 = -28.017562860433845
+seed = -0.00330716478260257, sigma2 = -28.01756284248187
+seed = -0.0016207730614650308, sigma2 = -39.62878008182039
+seed = -0.003135250064848374, sigma2 = -28.889322393339793
+seed = -0.0032899398980543205, sigma2 = -28.10954015957015
+seed = -0.0033054420032126515, sigma2 = -28.02598466546712
+seed = -0.0033069925456625203, sigma2 = -28.017500087304025
+seed = -0.003306992496384491, sigma2 = -28.017500069345797
+seed = -0.003306647973221229, sigma2 = -28.017374465709175
+seed = -0.0033066479239483347, sigma2 = -28.017374447738433
+seed = -0.0033059588283386463, sigma2 = -28.019158937479403
+seed = -0.0033065790587329708, sigma2 = -28.01734932933506
+seed = -0.0033065790094611034, sigma2 = -28.017349311361837
+seed = -0.003306441229756454, sigma2 = -28.017299044530418
+seed = -0.00330644118048664, sigma2 = -28.017299026552184
+seed = -0.003306165571803421, sigma2 = -28.01719842669024
+seed = -0.0033061655225377147, sigma2 = -28.017198408701987
+seed = -0.0033056142558973546, sigma2 = -28.0237094712715
+seed = -0.0033061104402128142, sigma2 = -28.017178295404495
+seed = -0.0033061103909479295, sigma2 = -28.017178277414256
+seed = -0.003306000177031601, sigma2 = -28.01861293976891
+seed = -0.003306099413894693, sigma2 = -28.01730260326025
+seed = -0.003306109337581002, sigma2 = -28.017177892752525
+seed = -0.0033061092883161338, sigma2 = -28.017177874762275
+seed = -0.003306107132317378, sigma2 = -28.017200691630148
+seed = -0.0033061091170546396, sigma2 = -28.017177812222
+
+Solution did not converge, retrying with variance seed = 0.048814
+
+seed = 0.04881350392732475, sigma2 = 4.472365785002958
+seed = 0.04881350392732475, sigma2 = 4.472365785002958
+seed = 0.04881350392732475, sigma2 = 4.472365785002958
+seed = 0.04881350465470264, sigma2 = 4.472365688286325
+seed = 0.07492816511042948, sigma2 = 2.8330885538761046
+seed = 0.07492816622694615, sigma2 = 2.833088509326261
+seed = 0.12086937985641082, sigma2 = 1.69161769471606
+seed = 0.12086938165750492, sigma2 = 1.6916176678316397
+seed = 0.16720359672907992, sigma2 = 1.1945524118972515
+seed = 0.16720359922060765, sigma2 = 1.1945523933613618
+seed = 0.19335463344919154, sigma2 = 1.0316373308991311
+seed = 0.1933546363304001, sigma2 = 1.0316373147327438
+seed = 0.19899310707380458, sigma2 = 1.0024704851076314
+seed = 0.19899311003903294, sigma2 = 1.0024704693992403
+seed = 0.19945945353165026, sigma2 = 0.9999968304806152
+seed = 0.19945945650382774, sigma2 = 0.9999968147229237
+seed = 0.19945885570460742, sigma2 = 1.0000000000097298
+seed = 0.19945885867677599, sigma2 = 0.9999999842519874
+seed = 0.19945885570276994, sigma2 = 1.0000000000194713
+
+Solution found with variance seed = 0.048814, after 49 iterations and 2 tries
+
+Variance = 0.19945885570460742

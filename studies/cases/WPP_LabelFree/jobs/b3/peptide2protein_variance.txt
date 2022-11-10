@@ -1,0 +1,47 @@
+INFO FILE
+SanXoT v2.20
+Start: 2022-11-10 16:22:09
+Variance seed = 0.001
+Input data file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/peptide.tsv
+Input relations file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/peptide2protein.tsv
+Output higher file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3\peptide2protein_higherLevel.tsv
+Output lower file (with W weight): S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3\peptide2protein_lowerNormW.tsv
+Output lower file (with V weight): S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3\peptide2protein_lowerNormV.tsv
+Output stats file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/peptide2protein_outStats1.tsv
+Output info file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/peptide2protein_variance.txt
+Output graph file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/peptide2protein_outGraph1.png
+Parameters forced: False
+Max iterations: 600
+Removing duplicate higher level elements: False
+Tags to filter relations: 
+Tag operators as words: False
+Include orphans: False
+Random seed using timer: False
+Random seed used (abs(hash(randomseed))): 0
+
+Starting Levenberg-Marquardt, showing steps:
+seed = 0.001, sigma2 = 1.3147876633839821
+seed = 0.001, sigma2 = 1.3147876633839821
+seed = 0.001, sigma2 = 1.3147876633839821
+seed = 0.0010000000149011613, sigma2 = 1.3147876631922573
+seed = 0.02546579831995237, sigma2 = 1.006879887943486
+seed = 0.025465798699422337, sigma2 = 1.0068798869266038
+seed = 0.028033166507949698, sigma2 = 0.9846195810865962
+seed = 0.028033166507949698, sigma2 = 0.9846195810865962
+seed = 0.02617949386193576, sigma2 = 1.000489391892964
+seed = 0.02617949425204062, sigma2 = 1.000489391875527
+seed = 0.027606884945902542, sigma2 = 0.9885434702297067
+seed = 0.026322232970332437, sigma2 = 1.0004827211612712
+seed = 0.026322233362564274, sigma2 = 1.0004827211421436
+seed = 0.026607711187125793, sigma2 = 0.996496137371475
+seed = 0.026350780792011773, sigma2 = 1.0002920941156228
+seed = 0.026350781184669006, sigma2 = 1.00029208754035
+seed = 0.026368223850417434, sigma2 = 1.000000067393614
+seed = 0.026368224243334588, sigma2 = 1.000000060817024
+seed = 0.026368227876836483, sigma2 = 1.0000000000000175
+seed = 0.026368228269753696, sigma2 = 0.9999999934234283
+seed = 0.026368227876835435, sigma2 = 1.0000000000000353
+
+Solution found with variance seed = 0.001000, after 19 iterations and 1 tries
+
+Variance = 0.026368227876836483

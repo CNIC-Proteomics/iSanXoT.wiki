@@ -1,0 +1,9 @@
+INFO FILE
+SanXoTSieve v0.19
+Start: 2022-11-10 16:22:09
+Variance seed = 0.22670575741191198
+Input data file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4/protein.tsv
+Input relations file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/protein2proteinall.tsv
+Relations file tagging outliers: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4/protein2proteinall_tagged.tsv
+Tags to filter relations: !out&(Homo sapiens)
+Tag used for outliers: out

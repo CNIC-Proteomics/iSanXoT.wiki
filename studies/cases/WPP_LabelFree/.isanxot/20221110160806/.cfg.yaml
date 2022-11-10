@@ -1,0 +1,62 @@
+name: isanxot
+version: 1.2.6-cnic
+date: '20221110160806'
+ncpu: '14'
+verbose: '-vv'
+prj_workspace:
+  expdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/exps
+  jobdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/jobs
+  reldir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/rels
+  rstdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/reports
+  logdir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/logs
+  stadir: >-
+    S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/stats
+inpcmds:
+  - name: CREATE_IDQ
+    params:
+      - key: __IDQ_FILE__
+        val: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree\ID-q.tsv
+      - key: __OUTDIR__
+        val: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree
+  - name: RELS_CREATOR
+    ttables:
+      - id: rels_creator
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/rels_creator.tsv
+  - name: LEVEL_CREATOR
+    ttables:
+      - id: level_creator
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/level_creator.tsv
+  - name: LEVEL_CALIBRATOR
+    ttables:
+      - id: level_calibrator
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/level_calibrator.tsv
+  - name: INTEGRATE
+    ttables:
+      - id: integrate
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/integrate.tsv
+  - name: NORCOMBINE
+    ttables:
+      - id: norcombine
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/norcombine.tsv
+  - name: RATIOS_INT
+    ttables:
+      - id: ratios_int
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/ratios_int.tsv
+  - name: REPORT
+    ttables:
+      - id: report
+        file: >-
+          S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/report.tsv

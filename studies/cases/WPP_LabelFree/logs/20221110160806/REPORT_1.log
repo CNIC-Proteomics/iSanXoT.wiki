@@ -1,0 +1,20 @@
+REPORTER - 15700 - 11/10/2022 04:24:35 PM - INFO - start script: C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/cmds/reporter.py -vv -ii S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a2/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a3/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b2/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/peptide2protein_outStats.tsv;S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b4/peptide2protein_outStats.tsv -o S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/reports/Npep2prot.tsv -l peptide2protein -v n
+REPORTER - 15700 - 11/10/2022 04:24:35 PM - INFO - get the list of folder from the given files
+REPORTER - 15700 - 11/10/2022 04:24:35 PM - DEBUG - ['S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a1', 'S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a2', 'S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a3', 'S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a4', 'S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1', 'S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b2', 'S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3', 'S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b4']
+REPORTER - 15700 - 11/10/2022 04:24:35 PM - INFO - get all {prefix}_{SUFFIX_OUTSTATS} files
+REPORTER - 15700 - 11/10/2022 04:24:35 PM - INFO - extract the list of given variables
+REPORTER - 15700 - 11/10/2022 04:24:35 PM - INFO - create outStats df from list of input files
+REPORTER - 15700 - 11/10/2022 04:24:35 PM - DEBUG - peptide2protein: read and concat files
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - DEBUG - peptide2protein: remove columns excepts: [idinf,idsup,NAME,n]
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - DEBUG - peptide2protein: rename inf,sup columns
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - DEBUG - replace NaN table
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - DEBUG - peptide2protein: add prefix to all columns except the level columns and the nema_exp column
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - DEBUG - get the given sorted columns
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - DEBUG - pivot table
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - DEBUG - add  'LEVEL' label
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - DEBUG - discard the columns with 1's (all)
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - INFO - get the columns in order
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - INFO - get the max number of integrations and remove duplicates
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - INFO - sort again columns
+REPORTER - 15700 - 11/10/2022 04:24:36 PM - INFO - print output file
+REPORTER - 15700 - 11/10/2022 04:24:37 PM - INFO - end script

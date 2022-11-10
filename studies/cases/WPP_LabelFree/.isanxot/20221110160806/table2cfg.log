@@ -1,0 +1,11 @@
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - start script: C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\wfs\table2cfg.py --attfile S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/.cfg.yaml --indir S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806 --intpl C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\wfs\tpl_commands --outfile S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree/.isanxot/20221110160806/config.yaml
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - init the output file with the attributes of given workflow
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - read the multiple input files with the commands
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - check the tasktable parameters for each command
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - replace the constants for the config template and the command templates
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - create a command for each tasktable row
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - update the list of commands for '*' inputs based on the outputs
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - add command suffix and rule suffix
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - fill the clines
+TABLE2CFG - 42512 - 11/10/2022 04:17:23 PM - INFO - write the output file
+TABLE2CFG - 42512 - 11/10/2022 04:17:24 PM - INFO - end script

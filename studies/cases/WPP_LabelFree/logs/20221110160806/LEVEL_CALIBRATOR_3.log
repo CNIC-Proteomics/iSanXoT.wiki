@@ -1,0 +1,120 @@
+U_PEPTIDE_KLIBRATE - 32344 - 11/10/2022 16:17:39 PM - start script : C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/SanXoT/klibrate.py -g -d S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/u_peptide.tsv -r S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/u_peptide2protein.tsv -o S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/peptide.tsv -L S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/u_peptide_infoK.txt -a u_peptide
+
+loading input raw data file
+loading relations file
+calculating K and variance
+k = 1, var = 0.001, sumSQ = 1.939666e+10
+k = 1, var = 0.001, sumSQ = 1.939666e+10
+k = 1, var = 0.001, sumSQ = 1.939666e+10
+k = 1, var = 0.001, sumSQ = 1.939666e+10
+k = 1, var = 0.001, sumSQ = 1.939666e+10
+k = 56.4172, var = 0.00198999, sumSQ = 4.813784e+09
+k = 56.4172, var = 0.00198999, sumSQ = 4.813784e+09
+k = 56.4172, var = 0.00198999, sumSQ = 4.813784e+09
+k = 321.697, var = 0.00394052, sumSQ = 1.186248e+09
+k = 321.697, var = 0.00394052, sumSQ = 1.186248e+09
+k = 321.697, var = 0.00394052, sumSQ = 1.186248e+09
+k = 1508.66, var = 0.00772357, sumSQ = 2.884320e+08
+k = 1508.66, var = 0.00772357, sumSQ = 2.884320e+08
+k = 1508.66, var = 0.00772357, sumSQ = 2.884320e+08
+k = 6326.37, var = 0.0148397, sumSQ = 6.853241e+07
+k = 6326.37, var = 0.0148397, sumSQ = 6.853241e+07
+k = 6326.37, var = 0.0148397, sumSQ = 6.853241e+07
+k = 26682.3, var = 0.027333, sumSQ = 1.578426e+07
+k = 26682.3, var = 0.027333, sumSQ = 1.578426e+07
+k = 26682.3, var = 0.027333, sumSQ = 1.578426e+07
+k = 91875, var = 0.0467377, sumSQ = 3.768989e+06
+k = 91875, var = 0.0467377, sumSQ = 3.768989e+06
+k = 91875, var = 0.0467377, sumSQ = 3.768989e+06
+k = 230301, var = 0.0710963, sumSQ = 1.370785e+06
+k = 230301, var = 0.0710963, sumSQ = 1.370785e+06
+k = 230301, var = 0.0710963, sumSQ = 1.370785e+06
+k = 406250, var = 0.0908095, sumSQ = 1.034846e+06
+k = 406250, var = 0.0908095, sumSQ = 1.034846e+06
+k = 406250, var = 0.0908095, sumSQ = 1.034846e+06
+k = 553111, var = 0.0949218, sumSQ = 1.003803e+06
+k = 553111, var = 0.0949218, sumSQ = 1.003803e+06
+k = 553111, var = 0.0949218, sumSQ = 1.003803e+06
+k = 790793, var = 0.0856304, sumSQ = 9.608476e+05
+k = 790793, var = 0.0856304, sumSQ = 9.608476e+05
+k = 790793, var = 0.0856304, sumSQ = 9.608476e+05
+k = 910598, var = 0.078805, sumSQ = 9.341625e+05
+k = 910598, var = 0.078805, sumSQ = 9.341625e+05
+k = 910598, var = 0.078805, sumSQ = 9.341625e+05
+k = 1.03e+06, var = 0.0738426, sumSQ = 9.127999e+05
+k = 1.03e+06, var = 0.0738426, sumSQ = 9.127999e+05
+k = 1.03e+06, var = 0.0738426, sumSQ = 9.127999e+05
+k = 1.20425e+06, var = 0.0676165, sumSQ = 8.772365e+05
+k = 1.20425e+06, var = 0.0676165, sumSQ = 8.772365e+05
+k = 1.20425e+06, var = 0.0676165, sumSQ = 8.772365e+05
+k = 1.53462e+06, var = 0.0573955, sumSQ = 7.821587e+05
+k = 1.53462e+06, var = 0.0573955, sumSQ = 7.821587e+05
+k = 1.53462e+06, var = 0.0573955, sumSQ = 7.821587e+05
+k = 1.84657e+06, var = 0.0497686, sumSQ = 6.849447e+05
+k = 1.84657e+06, var = 0.0497686, sumSQ = 6.849447e+05
+k = 1.84657e+06, var = 0.0497686, sumSQ = 6.849447e+05
+k = 2.09942e+06, var = 0.0427713, sumSQ = 6.004628e+05
+k = 2.09942e+06, var = 0.0427713, sumSQ = 6.004628e+05
+k = 2.09942e+06, var = 0.0427713, sumSQ = 6.004628e+05
+k = 2.30849e+06, var = 0.0380256, sumSQ = 5.402301e+05
+k = 2.30849e+06, var = 0.0380256, sumSQ = 5.402301e+05
+k = 2.30849e+06, var = 0.0380256, sumSQ = 5.402301e+05
+k = 2.73588e+06, var = 0.0315526, sumSQ = 4.400018e+05
+k = 2.73588e+06, var = 0.0315526, sumSQ = 4.400018e+05
+k = 2.73588e+06, var = 0.0315526, sumSQ = 4.400018e+05
+k = 2.99988e+06, var = 0.027438, sumSQ = 3.757115e+05
+k = 2.99988e+06, var = 0.027438, sumSQ = 3.757115e+05
+k = 2.99988e+06, var = 0.027438, sumSQ = 3.757115e+05
+k = 3.4719e+06, var = 0.0224035, sumSQ = 3.248270e+05
+k = 3.4719e+06, var = 0.0224035, sumSQ = 3.248270e+05
+k = 3.4719e+06, var = 0.0224035, sumSQ = 3.248270e+05
+k = 3.50904e+06, var = 0.020869, sumSQ = 3.116556e+05
+k = 3.50904e+06, var = 0.020869, sumSQ = 3.116556e+05
+k = 3.50904e+06, var = 0.020869, sumSQ = 3.116556e+05
+k = 3.59136e+06, var = 0.0186105, sumSQ = 2.794999e+05
+k = 3.59136e+06, var = 0.0186105, sumSQ = 2.794999e+05
+k = 3.59136e+06, var = 0.0186105, sumSQ = 2.794999e+05
+k = 3.76487e+06, var = 0.0170321, sumSQ = 2.446204e+05
+k = 3.76487e+06, var = 0.0170321, sumSQ = 2.446203e+05
+k = 3.76487e+06, var = 0.0170321, sumSQ = 2.446204e+05
+k = 4.11355e+06, var = 0.0153883, sumSQ = 1.987258e+05
+k = 4.11355e+06, var = 0.0153883, sumSQ = 1.987258e+05
+k = 4.11355e+06, var = 0.0153883, sumSQ = 1.987258e+05
+k = 4.45881e+06, var = 0.0144285, sumSQ = 1.784479e+05
+k = 4.45881e+06, var = 0.0144285, sumSQ = 1.784478e+05
+k = 4.45881e+06, var = 0.0144285, sumSQ = 1.784479e+05
+k = 4.6154e+06, var = 0.0136881, sumSQ = 1.719754e+05
+k = 4.6154e+06, var = 0.0136881, sumSQ = 1.719754e+05
+k = 4.6154e+06, var = 0.0136881, sumSQ = 1.719754e+05
+k = 4.84978e+06, var = 0.0126085, sumSQ = 1.620058e+05
+k = 4.84978e+06, var = 0.0126085, sumSQ = 1.620058e+05
+k = 4.84978e+06, var = 0.0126085, sumSQ = 1.620058e+05
+k = 5.0463e+06, var = 0.0117719, sumSQ = 1.590054e+05
+k = 5.0463e+06, var = 0.0117719, sumSQ = 1.590054e+05
+k = 5.0463e+06, var = 0.0117719, sumSQ = 1.590054e+05
+k = 5.10811e+06, var = 0.0115567, sumSQ = 1.580300e+05
+k = 5.10811e+06, var = 0.0115567, sumSQ = 1.580300e+05
+k = 5.10811e+06, var = 0.0115567, sumSQ = 1.580300e+05
+k = 5.1609e+06, var = 0.0113752, sumSQ = 1.574827e+05
+k = 5.1609e+06, var = 0.0113752, sumSQ = 1.574827e+05
+k = 5.1609e+06, var = 0.0113752, sumSQ = 1.574827e+05
+k = 5.178e+06, var = 0.0113027, sumSQ = 1.574350e+05
+k = 5.178e+06, var = 0.0113027, sumSQ = 1.574350e+05
+k = 5.178e+06, var = 0.0113027, sumSQ = 1.574350e+05
+k = 5.17822e+06, var = 0.0113012, sumSQ = 1.574350e+05
+k = 5.17822e+06, var = 0.0113012, sumSQ = 1.574350e+05
+k = 5.17822e+06, var = 0.0113012, sumSQ = 1.574350e+05
+k = 5.1782e+06, var = 0.0113013, sumSQ = 1.574350e+05
+
+K = 5178199.061640515
+Variance = 0.011301288760260967
+
+*** results ***
+k = 5178199.061640515
+variance = 0.011301288760260967
+
+Output calibrated file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/peptide.tsv
+Graph with rank of V in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3\u_peptide_outGraph_VRank.png
+Graph with value of V in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3\u_peptide_outGraph_VValue.png
+Info file in: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/u_peptide_infoK.txt
+U_PEPTIDE_KLIBRATE - 32344 - 11/10/2022 16:22:08 PM - end script
