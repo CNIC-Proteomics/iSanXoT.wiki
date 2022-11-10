@@ -64,7 +64,7 @@ iSanXoT wiki:</p>
 
 <p class=MsoNormal><a
 href="pages/Installation"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/pages/Installation</span></a></p>
+style='color:#4472C4'>Installation</span></a></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
