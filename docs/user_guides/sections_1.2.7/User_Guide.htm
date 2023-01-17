@@ -1359,6 +1359,7 @@ p.MsoTitleCxSpLast, li.MsoTitleCxSpLast, div.MsoTitleCxSpLast
 	letter-spacing:-.5pt;}
 a:link, span.MsoHyperlink
 	{font-family:"Calibri",sans-serif;
+	color:#2E74B5;
 	text-decoration:underline;}
 a:visited, span.MsoHyperlinkFollowed
 	{color:#954F72;
@@ -1586,7 +1587,7 @@ ul
 
 </head>
 
-<body lang=EN-US link="#000000" vlink="#954F72">
+<body lang=EN-US link="#2E74B5" vlink="#954F72">
 
 <div class=WordSection1>
 
@@ -1820,8 +1821,8 @@ Application to Case Studies</a></p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:1.0in;text-indent:-.25in'><span
 style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
-</span></span><a href="#_Workflow_1:_One-step">Workflow 1: One-step
-quantification in a labeled experiment</a></p>
+</span></span><a href="#_Workflow_1:_One-step">Workflow 1: One-step quantification
+in a labeled experiment</a></p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:1.0in;text-indent:-.25in'><span
 style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
@@ -1834,26 +1835,43 @@ style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&n
 of posttranslationally modified peptides in a labeled experiment</a></p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:1.0in;text-indent:-.25in'><span
-style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
-</span></span><a href="#_Workflow_4:_Label-free">Workflow 4: Label-free
-quantification</a></p>
+class=MsoHyperlink><span style='font-family:"Courier New";text-decoration:none'>o<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><a
+href="#_Workflow_4:_Label-free">Workflow 4: Label-free quantification</a></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
-class=MsoBookTitle><span style='line-height:107%;font-family:Symbol;letter-spacing:
-0pt;font-weight:normal;font-style:normal'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span></span><a href="#_Adaptors">Input Adaptor</a></p>
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="#_Executing_a_workflow">Executing a workflow template</a></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="#_Creating_the_identification/quantif">Creating the
+identification/quantification file from proteomics pipelines</a></p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:1.0in;text-indent:-.25in'><span
-class=MsoBookTitle><span style='line-height:107%;font-family:"Courier New";
-letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><span
-class=MsoHyperlink>Input provided by user</span></p>
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span><a href="#_Preparing_the_ID-q">Preparing the ID-q file from
+Proteome Discoverer output</a></p>
 
 <p class=MsoListParagraphCxSpMiddle style='margin-left:1.0in;text-indent:-.25in'><span
-class=MsoBookTitle><span style='line-height:107%;font-family:"Courier New";
-letter-spacing:0pt;font-weight:normal;font-style:normal'>o<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp; </span></span></span><a
-href="#_Inputs_from_PD">Inputs adapted from Proteomic Pipelines results</a> </p>
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span><a href="#_Preparing_the_ID-q_1">Preparing the ID-q file from
+MaxQuant output</a></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:1.0in;text-indent:-.25in'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span><a href="#_Preparing_the_ID-q_2">Preparing the ID-q file from
+Trans-Proteomic Pipeline output</a></p>
+
+<p class=MsoListParagraphCxSpMiddle style='margin-left:1.0in;text-indent:-.25in'><span
+style='font-family:"Courier New"'>o<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;
+</span></span><a href="#_Preparing_the_ID-q_3">Preparing the ID-q file from
+FragPipe output</a></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
+style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="#_Adapting_the_results">Adapting the results from
+proteomics pipelines for iSanXoT</a></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><span
 class=MsoHyperlink><span style='font-family:Symbol;text-decoration:none'>·<span
@@ -1875,8 +1893,6 @@ name="_Introduction"></a>Introduction</h1>
 
 </div>
 
-<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
-
 <p class=MsoNormal><b><span lang=EN-GB>iSanXoT</span></b><span lang=EN-GB> is a
 standalone application for statistical analysis of mass spectrometry-based
 quantitative proteomics data.  iSanXoT builds upon SanXoT </span><span
@@ -1893,7 +1909,7 @@ analysis</b>, <b>integration and comparison of experiments</b>.</span></p>
 
 <p class=MsoNormal><span lang=EN-GB>iSanXoT was developed by the <b><i>Cardiovascular
 Proteomics Lab</i></b>/<b><i>Proteomic Unit</i></b> at <b>The National Centre
-for Cardiovascular Research</b> (CNIC, </span><a href="https://www.cnic.es/"><span
+for Cardiovascular Research</b> (CNIC, </span><a href="https://www.cnic.es"><span
 lang=EN-GB style='color:#4472C4'>https://www.cnic.es</span></a><span
 lang=EN-GB>).</span></p>
 
@@ -1996,11 +2012,11 @@ lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki
 
 <h2><span lang=EN-GB>Input Adaptor</span></h2>
 
-<p class=MsoNormal><span lang=EN-GB>The iSanXoT Input Adaptor offers users the
-possibility to either provide their own Identification/Quantification file,
-which contains the identification and quantification data, or have the Input
-Adaptor prepare this file from the results obtained using any of the mainstream
-proteomics pipelines.</span></p>
+<p class=MsoNormal><span lang=EN-GB>The iSanXoT Input Adaptor offers users the possibility
+to either provide their own Identification/Quantification file, which contains
+the identification and quantification data, or have the Input Adaptor prepare
+this file from the results obtained using any of the mainstream proteomics
+pipelines.</span></p>
 
 <p class=MsoNormal><span lang=EN-GB>For further details, read the “Input
 Adaptor” section in the iSanXoT wiki:</span></p>
@@ -2013,47 +2029,47 @@ lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki
 
 <h2><span lang=EN-GB>Sample Workflows</span></h2>
 
-<p class=MsoNormal><span lang=EN-GB>We describe in detail four sample workflows
-that illustrate the capacity of iSanXoT to statistically ascertain abundance
-changes in both multiplexed, isotopically labeled </span><span
-lang=EN-GB>[3]</span><span lang=EN-GB>, 6-8] and label-free [9] proteomics
-experiments.</span></p>
+<p class=MsoNormal>We describe in detail four sample workflows that illustrate
+the capacity of iSanXoT to statistically ascertain abundance changes in both
+multiplexed, isotopically labeled [3-5] and label-free [6]
+proteomics experiments.</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><span lang=EN-GB
-style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-GB>Workflow 1: One-step quantification in a labeled
-experiment.</span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
-lang=EN-GB style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-GB>Workflow 2: Step-by-step quantification and
-sample combination in a labeled experiment.</span></p>
+<p class=MsoListParagraphCxSpFirst align=left style='text-align:left;
+text-indent:-.25in'><span lang=EN-GB style='font-family:Symbol'>·<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_1"><span
+lang=EN-GB>Workflow 1</span></a><span lang=EN-GB>: One-step quantification in a
+labeled experiment ()</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
 lang=EN-GB style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-GB>Workflow 3: Quantification of
+</span></span><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_2"><span
+lang=EN-GB>Workflow 2</span></a><span lang=EN-GB>: Step-by-step quantification
+and sample combination in a labeled experiment.</span></p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
+lang=EN-GB style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_3"><span
+lang=EN-GB>Workflow 3</span></a><span lang=EN-GB>: Quantification of
 posttranslationally modified peptides in a labeled experiment.</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><span lang=EN-GB
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-GB>Workflow 4: Label-free quantification.</span></p>
+</span></span><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_4"><span
+lang=EN-GB>Workflow 4</span></a><span lang=EN-GB>: Label-free quantification.</span></p>
 
-<p class=MsoNormal><span lang=EN-GB>For further details, read the “Sample
-workflows” section in the iSanXoT wiki:</span></p>
-
-<p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_workflows"><span
-lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_workflows</span></a></p>
+<p class=MsoNormal><span lang=EN-GB>For further details, read each section in the
+iSanXoT wiki. </span></p>
 
 <p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
 <h2><span lang=EN-GB>More Documents</span></h2>
 
-<p class=MsoNormal><span lang=EN-GB>User Guide:</span></p>
+<p class=MsoNormal><span lang=EN-GB>User Guide (v1.2.7):</span></p>
 
 <p class=MsoNormal><a name="_License"></a><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.x.pdf"><span
-lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.x.pdf</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.7.pdf"><span
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.7.pdf</span></a></p>
 
 <p class=MsoNormal><span lang=EN-GB>Presentations:</span></p>
 
@@ -2527,8 +2543,8 @@ the corresponding workflow logs displayed (see below).</p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Workflow logs table displays status for the jobs set up in the workflow
-modules. If you click on a row you will see the trace log of the involved<span
+</span></span>Workflow logs table displays status for the jobs set up in the
+workflow modules. If you click on a row you will see the trace log of the involved<span
 class=MsoCommentReference><span style='font-size:8.0pt;line-height:107%'> j</span></span>obs
 (unless the job status is “cached”).</p>
 
@@ -2559,8 +2575,8 @@ color:#BF8F00'>&nbsp;</span></b></p>
 
 <p class=MsoNormal>The iSanXoT desktop application houses a number of modules
 based on the SanXoT software package [1].
-The information required to setup and execute every module is provided in a task-table.
-  </p>
+The information required to setup and execute every module is provided in a task-table. 
+ </p>
 
 <p class=MsoNormal>There are four types of modules:</p>
 
@@ -2871,9 +2887,9 @@ discarding the outliers tagged in the new relation table (<b>Figure
 11</b>).</p>
 
 <p class=MsoNormal>The output data files generated by INTEGRATE contain the
-quantitative data for the higher level and can be used as inputs to other modules;
-in addition, each integration generates several additional files which contain
-information about the integration. For further details see SanXoT documentation
+quantitative data for the higher level and can be used as inputs to other
+modules; in addition, each integration generates several additional files which
+contain information about the integration. For further details see SanXoT documentation
 [1].</p>
 
 <p class=MsoNormal>&nbsp;</p>
@@ -3041,8 +3057,7 @@ values (i.e. the values obtained after subtracting the high level value) in the
 second column, and either the integration statistical weight (in the case of <i>lowerNormV</i>)
 or the variance (for <i>lowerNormW).</i> The SanXoT program “Cardenio” [1]
 is then used to generate merged data files and relation tables that are later
-integrated to the grouped level using “SanXoT” and “SanXoTSieve” (<b>Figure
-15</b>).</p>
+integrated to the grouped level using “SanXoT” and “SanXoTSieve” (<b>Figure 15</b>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
 border=0 width=452 height=522 id="Picture 115"
@@ -3109,9 +3124,9 @@ lower level are integrated into the higher level. The tags must be specified in
 the third column of the corresponding Relation Table. This allows the user to
 discard elements for integration without needing to eliminate them from the Relation
 Table. Thus, if the label “marked” is used as a Tag, only the lower level
-elements containing the label marked in the third column of the
-lower_level2higher_level Relation table will be integrated. Logical operators
-can also be used in the Tag field to make complex decisions.</p>
+elements containing the label marked in the third column of the lower_level2higher_level
+Relation table will be integrated. Logical operators can also be used in the
+Tag field to make complex decisions.</p>
 
 <p class=MsoListParagraphCxSpMiddle><span lang=EN-GB>By default, iSanXoT
 eliminates outliers from the lower level according to an FDR&lt;1% threshold.</span></p>
@@ -3484,8 +3499,8 @@ force the execution or not.</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i>Experiment</i> is the column header that designates which elements
-from the Identification file will be used in the starting scan-to-peptide
+</span></span><i>Experiment</i> is the column header that designates which
+elements from the Identification file will be used in the starting scan-to-peptide
 integration.</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
@@ -3532,8 +3547,8 @@ Logical operators can also be used in the Tag field to make complex decisions.</
 <p class=MsoListParagraphCxSpMiddle><span lang=EN-GB>By default, iSanXoT
 eliminates outliers from the lower level according to an FDR&lt;1% threshold.</span></p>
 
-<p class=MsoListParagraphCxSpMiddle>For further details, read the Advanced Parameters
-for the <a href="#_Advanced_parameters">INTEGRATE</a> module.</p>
+<p class=MsoListParagraphCxSpMiddle>For further details, read the Advanced
+Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a> module.</p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -3887,13 +3902,13 @@ border=0 width=600 height=156 id="Picture 26"
 src="User_Guide_files/image039.png"></p>
 
 <p class=MsoCaption><a name="_Ref103116369"><b>Figure </b></a><b>30</b><b>.
-Report merging in the REPORT module.</b> The first task table row creates a
-report file (“Nscan_pep”) with the (n)umber of scans per peptide. The second
-row creates a report file called “Nscan_Normpep_prot_XZ” that contains, apart
-from the variables “Xinf”, “Z”, and “FDR” coming from the peptide-to-protein
-integration, the (n)umber of scans per peptide previously stored in the “Nscan_pep”
-report, as these two reports share the lower level elements showing under the
-“peptide” header.</p>
+Report merging in the REPORT module.</b> The first task table row creates a report
+file (“Nscan_pep”) with the (n)umber of scans per peptide. The second row creates
+a report file called “Nscan_Normpep_prot_XZ” that contains, apart from the
+variables “Xinf”, “Z”, and “FDR” coming from the peptide-to-protein integration,
+the (n)umber of scans per peptide previously stored in the “Nscan_pep” report,
+as these two reports share the lower level elements showing under the “peptide”
+header.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -3917,9 +3932,9 @@ Adding data from relation tables into the report files. </b>The relation table “
 contains a column with protein identifiers under the “protein” header and
 another column with the corresponding gene name under the “gene” header,
 whereas the relation table “protein2description” contains, apart from the
-“protein” elements, a column with the corresponding protein description. The first
-task table row will prompt REPORT to incorporate the gene names and protein
-descriptions contained in the relation tables to the report file “Npep_Quanprot_cat”
+“protein” elements, a column with the corresponding protein description. The
+first task table row will prompt REPORT to incorporate the gene names and
+protein descriptions contained in the relation tables to the report file “Npep_Quanprot_cat”
 report file, as “protein” is the <span style='font-style:normal'>Lower level</span>
 they all three shares.</p>
 
@@ -4039,8 +4054,8 @@ can also be used in the Tag field to make complex decisions.</p>
 <p class=MsoListParagraphCxSpMiddle><span lang=EN-GB>By default, iSanXoT
 eliminates outliers from the lower level according to an FDR&lt;1% threshold.</span></p>
 
-<p class=MsoListParagraphCxSpMiddle>For further details, read the Advanced Parameters
-for the <a href="#_Advanced_parameters">INTEGRATE</a> module.<i> </i></p>
+<p class=MsoListParagraphCxSpMiddle>For further details, read the Advanced
+Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a> module.<i> </i></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -4168,20 +4183,19 @@ parameters of composed programs indicated by a name.</p>
 &quot; -m 300 -g &quot;, &quot;sanxot2&quot;: &quot;-s --sweepdecimals=2.5&quot;</p>
 
 <p class=MsoNormal>In above example the first “sanxot” program that compose the
-INTEGRATE module, receives the “-m 300 -g” as parameter, and the second “sanxot”
-receives also the parameter &quot;-s --sweepdecimals=2.5&quot;.</p>
+INTEGRATE module, receives the “-m 300 -g” as parameter, and the second
+“sanxot” receives also the parameter &quot;-s --sweepdecimals=2.5&quot;.</p>
 
 <p class=MsoNormal style='margin-left:35.4pt'>WSPP-SBT:</p>
 
 <p class=MsoNormal style='margin-left:35.4pt;text-indent:35.4pt'>&quot;p2q_sanxot2&quot;:
 &quot; -m 100 -s &quot;, &quot;q2a_sanxot1&quot;: &quot;-m 100&quot;</p>
 
-<p class=MsoNormal>In this example, the WSPP-SBT module has multiple
-integrations: scan-to-peptide, peptide-to-protein, etc. For more information, see
-the WSPP-SBT section. Thus, the second “sanxot” program of peptide-to-protein (q)
-integration will receive the parameter “-m 100 -s”, and then, the first
-“sanxot” of protein (q)-to-proteinall (a) integration will receive the “-m
-100”.</p>
+<p class=MsoNormal>In this example, the WSPP-SBT module has multiple integrations:
+scan-to-peptide, peptide-to-protein, etc. For more information, see the
+WSPP-SBT section. Thus, the second “sanxot” program of peptide-to-protein (q) integration
+will receive the parameter “-m 100 -s”, and then, the first “sanxot” of protein
+(q)-to-proteinall (a) integration will receive the “-m 100”.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -4267,19 +4281,13 @@ proteomics experiments.</p>
 
 <p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Hlk122708883"></a><a name="_Toc124328441"></a><a
-name="_Workflow_1:_One-step"></a><b><span style='font-size:20.0pt;line-height:
-107%;font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow 1: One-step
-quantification in a labeled experiment</span></b></p>
+<h2><a name="_Hlk122708883"></a><a name="_Toc124328441"></a><a
+name="_Workflow_1:_One-step"></a>Workflow 1: One-step quantification in a
+labeled experiment</h2>
 
 <p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328442"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Experimental</span></b></a></p>
+<h3><a name="_Toc124328442">Experimental</a></h3>
 
 <p class=MsoNormal>The identification and quantification data from
 García-Marqués <i>et al</i>. [3] were used to illustrate workflow 1
@@ -4297,10 +4305,7 @@ refined method [7].</p>
 
 <p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328443"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow operation</span></b></a></p>
+<h3><a name="_Toc124328443">Workflow operation</a></h3>
 
 <p class=MsoNormal>Workflow 1 is made up of the compound module WSPP-SBT and
 the basic module REPORT (<i><span style='line-height:107%;color:#BF8F00'>Figure
@@ -4473,8 +4478,8 @@ line-height:normal'><a name="_Ref123771474"></a><a name="_Ref122623033"><i><span
 style='color:#BF8F00'>Figure </span></i></a><i><span
 style='color:#BF8F00'>40</span></i><i><span style='color:#BF8F00'>. Relative
 abundance of proteins (Zq, Left) and functional categories (Zc, Right)
-retrieved from the Npep2prot_Quanprot and Nprot2cat_Quancat reports,
-respectively, generated with the REPORT module of Workflow1 (</span></i><i><span style='color:#BF8F00'>Figure 39</span></i><i><span style='color:#BF8F00'>).</span></i></p>
+retrieved from the Npep2prot_Quanprot and Nprot2cat_Quancat reports, respectively,
+generated with the REPORT module of Workflow1 (</span></i><i><span style='color:#BF8F00'>Figure 39</span></i><i><span style='color:#BF8F00'>).</span></i></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
@@ -4488,16 +4493,14 @@ those at 2 h, were essentially the same that were altered at 6 h (<i><span style
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328444"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span></b></a></p>
+<h3><a name="_Toc124328444">Workflow execution</a></h3>
 
 <p class=MsoNormal>The workflow template and input files that are needed to
 execute this workflow can be downloaded from</p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip">https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip</a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP-SBT.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP-SBT.zip</span></a></p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>
@@ -4510,19 +4513,12 @@ clear=all style='page-break-before:always'>
 
 <p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328445"></a><a name="_Workflow_2:_Step-by-step"></a><b><span
-style='font-size:20.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Workflow 2: Step-by-step quantification and sample combination
-in a labeled experiment</span></b></p>
+<h2><a name="_Toc124328445"></a><a name="_Workflow_2:_Step-by-step"></a>Workflow
+2: Step-by-step quantification and sample combination in a labeled experiment</h2>
 
 <p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328446"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Experimental</span></b></a></p>
+<h3><a name="_Toc124328446">Experimental</a></h3>
 
 <p class=MsoNormal style='page-break-after:avoid'>We have applied workflow 2 to
 quantitative data obtained by González-Amor <i>et al</i>. [5]
@@ -4555,10 +4551,7 @@ INTEGRATE, NORCOMBINE, RATIOS, SBT, and REPORT (A) and RELS CREATOR (B).</span><
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328447"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow operation</span></b></a></p>
+<h3><a name="_Toc124328447">Workflow operation</a></h3>
 
 <p class=MsoNormal>Workflow 2 comprises all six basic modules: LEVEL CREATOR,
 LEVEL CALIBRATOR, INTEGRATE, NORCOMBINE, RATIOS, and SBT plus the REPORT module
@@ -4673,17 +4666,18 @@ NORCOMBINE task table for workflow 2.</span></i></p>
 <p class=MsoNormal>                The four new samples (grouped levels or
 sample groups) are then used by the RATIOS basic module to calculate two
 ratios: <i>WT-AngIIvsWT-C</i>, where wild-type AngII-treated animals are
-compared to controls; and <i>ISG15-AngIIvsISG15-C</i>, where ISG15 AngII-treated
-animals are compared to controls (<i><span style='line-height:107%;color:#BF8F00'>Figure
-47</span></i>). The module calculates the new log2 ratios as the difference
-between <i>Ratio numerator</i> and <i>Ratio denominator</i> values, whereas the
-corresponding statistical weight is assessed according to the <i>V Method</i>
-indicated in the task table (<i>max</i> in this case, which means the maximum
-weight between the samples indicated under <i>Ratio numerator</i> and <i>Ratio
-denominator</i>. The other two choices are <i>avg</i>, the average of the two
-weights; and <i>form</i>, 1/(1/V<sub>n</sub> + 1/V<sub>d</sub>), where V<sub>n</sub>
-and V<sub>d</sub> are the statistical weight of the samples indicated under<i>
-Ratio numerator</i> and <i>Ratio denominator</i>, respectively).</p>
+compared to controls; and <i>ISG15-AngIIvsISG15-C</i>, where ISG15
+AngII-treated animals are compared to controls (<i><span style='line-height:
+107%;color:#BF8F00'>Figure 47</span></i>). The module calculates the new log2
+ratios as the difference between <i>Ratio numerator</i> and <i>Ratio denominator</i>
+values, whereas the corresponding statistical weight is assessed according to
+the <i>V Method</i> indicated in the task table (<i>max</i> in this case, which
+means the maximum weight between the samples indicated under <i>Ratio numerator</i>
+and <i>Ratio denominator</i>. The other two choices are <i>avg</i>, the average
+of the two weights; and <i>form</i>, 1/(1/V<sub>n</sub> + 1/V<sub>d</sub>),
+where V<sub>n</sub> and V<sub>d</sub> are the statistical weight of the samples
+indicated under<i> Ratio numerator</i> and <i>Ratio denominator</i>,
+respectively).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
 border=0 width=400 height=76 id="Picture 55" src="User_Guide_files/image064.png"></p>
@@ -4781,10 +4775,10 @@ the REPORT module have been used in this workflow (<i><span style='line-height:
 
 <ul style='margin-top:0in' type=disc>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'><i>Merge with report</i> designates the report file whose variables
-     will be incorporated into the current report on the basis of their element
-     identifiers. Thus, for example, the <i>Npep2prot_Quanprot</i> report is
-     first populated with the <i>Z</i> values of the <i>protein-to-proteinall</i>
+     normal'><i>Merge with report</i> designates the report file whose
+     variables will be incorporated into the current report on the basis of
+     their element identifiers. Thus, for example, the <i>Npep2prot_Quanprot</i>
+     report is first populated with the <i>Z</i> values of the <i>protein-to-proteinall</i>
      integration, and then added the number of peptides per protein coming from
      the <i>Npep2prot</i> report (<i><span style='color:#BF8F00'>Figure 49</span></i>).
      This is possible because the <i>protein</i> level is present in both
@@ -4819,16 +4813,14 @@ standard deviation at the category (Zc) and protein (Zq) level, respectively.</s
 
 <p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328448"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span></b></a></p>
+<h3><a name="_Toc124328448">Workflow execution</a></h3>
 
 <p class=MsoNormal>The workflow template and input files that are needed to
 execute this workflow can be downloaded from </p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_NORCOM_RATIOS_SBT.zip">https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_NORCOM_RATIOS_SBT.zip</a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_NORCOM_RATIOS_SBT.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_NORCOM_RATIOS_SBT.zip</span></a></p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>
@@ -4842,19 +4834,13 @@ clear=all style='page-break-before:always'>
 <p class=MsoNormal><b><span lang=EN-GB style='font-size:18.0pt;line-height:
 107%'>&nbsp;</span></b></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328449"></a><a name="_Workflow_3:_Quantification"></a><b><span
-style='font-size:20.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Workflow 3: Quantification of posttranslationally modified
-peptides in a labeled experiment</span></b></p>
+<h2><a name="_Toc124328449"></a><a name="_Workflow_3:_Quantification"></a>Workflow
+3: Quantification of posttranslationally modified peptides in a labeled
+experiment</h2>
 
 <p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328450"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Experimental</span></b></a></p>
+<h3><a name="_Toc124328450">Experimental</a></h3>
 
 <p class=MsoNormal>This workflow was used to quantitate Cys-oxidized peptides
 in mouse embryonic fibroblast (MEF) preparations subjected to chemical
@@ -4885,10 +4871,7 @@ INTEGRATE, and REPORT (A) and RELS CREATOR (B).</span></i></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328451"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow operation</span></b></a></p>
+<h3><a name="_Toc124328451">Workflow operation</a></h3>
 
 <p class=MsoNormal>Workflow 3 comprises the basic modules LEVEL CREATOR, LEVEL
 CALIBRATOR, and INTEGRATE, as well as the RELS CREATOR and REPORT modules (<i><span style='line-height:107%;color:#BF8F00'>Figure 51</span></i>). The starting
@@ -4932,8 +4915,8 @@ statistical weights (right column).</span></i></p>
 <p class=MsoNormal style='text-indent:.5in'>Prior to their integration into a
 higher level, <i>uscan</i> levels are calibrated to account for the variability
 of the LC-MS/MS analysis with the LEVEL CALIBRATOR module, which results in
-scan calibrated levels with recalculated statistical weights (<i><span style='line-height:107%;color:#BF8F00'>Figure 54</span></i>, Top). Then the
-INTEGRATE module performs the <i>scan-to-peptide</i> and <i>peptide-to-</i> <i>protein</i>
+scan calibrated levels with recalculated statistical weights (<i><span style='line-height:107%;color:#BF8F00'>Figure 54</span></i>, Top). Then the INTEGRATE
+module performs the <i>scan-to-peptide</i> and <i>peptide-to-</i> <i>protein</i>
 integrations according to the module task table (<i><span style='line-height:
 107%;color:#BF8F00'>Figure 54</span></i>, Bottom). The latter integration will
 provide the differential abundance of peptides (including posttranslationally
@@ -4979,8 +4962,8 @@ relation table describes the relationships between the peptide level (<i>i.e</i>
 the lower level) and the protein level (<i>i.e</i>. the higher level), and in
 this case includes a third column headed by <i>Modifications</i> where
 Cys-containing peptides have been tagged with <i>C_Modification</i> (<i><span style='line-height:107%;color:#BF8F00'>Figure 56</span></i>). Accordingly,
-Cys-containing peptides will not be considered for the calculation of variance in
-the <i>peptide-to-protein</i> integration.</p>
+Cys-containing peptides will not be considered for the calculation of variance
+in the <i>peptide-to-protein</i> integration.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
 border=0 width=535 height=193 id="Picture 255"
@@ -5019,7 +5002,7 @@ as prompted by the asterisk (<i><span style='line-height:107%;color:#BF8F00'>Fig
 <p class=MsoNormal>&nbsp;</p>
 
 <p class=MsoNormal style='text-indent:.25in'>The advanced options of the REPORT
-module (<i><span style='line-height:107%'>Figure 57</span></i>A):</p>
+module (<i><span style='line-height:107%;color:#BF8F00'>Figure 57</span></i>A):</p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><span
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -5056,23 +5039,19 @@ expressed in units of standard deviation corrected by the protein mean (Zpq).</s
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328452"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span></b></a></p>
+<h3><a name="_Toc124328452">Workflow execution</a></h3>
 
 <p class=MsoNormal>The workflow template and input files that are needed to
 execute this workflow can be downloaded from </p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_PTM.zip">https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_PTM.zip</a>.</p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_PTM.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_PTM.zip</span></a></p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>
 
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
+<p class=MsoNormal>&nbsp;</p>
 
 <span style='font-size:11.0pt;line-height:107%;font-family:"Calibri",sans-serif'><br
 clear=all style='page-break-before:always'>
@@ -5081,18 +5060,12 @@ clear=all style='page-break-before:always'>
 <p class=MsoNormal><b><span lang=EN-GB style='font-size:18.0pt;line-height:
 107%'>&nbsp;</span></b></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328453"></a><a name="_Workflow_4:_Label-free"></a><b><span
-style='font-size:20.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Workflow 4: Label-free quantification</span></b></p>
+<h2><a name="_Toc124328453"></a><a name="_Workflow_4:_Label-free"></a>Workflow
+4: Label-free quantification</h2>
 
 <p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328454"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Experimental</span></b></a></p>
+<h3><a name="_Toc124328454">Experimental</a></h3>
 
 <p class=MsoNormal>This workflow has been applied to quantitative data obtained
 in a multicenter study aimed at evaluating different bioinformatics tools [6]. The authors generated two hybrid proteome samples consisting of tryptic digests of
@@ -5117,10 +5090,7 @@ CREATOR (B).</span></i></p>
 
 <p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328455"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow operation</span></b></a></p>
+<h3><a name="_Toc124328455">Workflow operation</a></h3>
 
 <p class=MsoNormal>Workflow 4 includes the basic iSanXoT modules LEVEL CREATOR,
 LEVEL CALIBRATOR, INTEGRATE, NORCOMBINE, and RATIOS along with the REPORT and
@@ -5331,8 +5301,8 @@ the REPORT module have been used in this workflow (<i><span style='line-height:
      written to the corresponding <i>Output report</i> to those from the <i>protein</i>
      level (lower level; both lower and higher levels are used unless otherwise
      stated). This prevents data duplication when <i>Npep2prot_Quanprot</i> and
-     <i>Npep2prot </i>reports are merged, as the latter contains also the
-     peptide level.</li>
+     <i>Npep2prot </i>reports are merged, as the latter contains also the peptide
+     level.</li>
 </ul>
 
 <p class=MsoNormalCxSpMiddle style='margin-left:.5in'>&nbsp;</p>
@@ -5360,16 +5330,14 @@ according to the combined statistics B_vs_A.</span></i></p>
 
 <p class=MsoNormal style='text-indent:.5in'>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328456"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span></b></a></p>
+<h3><a name="_Toc124328456">Workflow execution</a></h3>
 
 <p class=MsoNormal>The workflow template and input files that are needed to
 execute this workflow can be downloaded from </p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_LabelFree.zip">https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_LabelFree.zip</a>.</p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WPP_LabelFree.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WPP_LabelFree.zip</span></a></p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>
@@ -5384,11 +5352,8 @@ clear=all style='page-break-before:always'>
 
 <div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0in 0in 0in'>
 
-<p class=MsoNormal align=center style='margin-top:12.0pt;margin-right:0in;
-margin-bottom:0in;margin-left:0in;margin-bottom:.0001pt;text-align:center;
-page-break-after:avoid;border:none;padding:0in'><a name="_Toc124328457"><b><span
-style='font-size:26.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Executing a workflow template</span></b></a></p>
+<h1><a name="_Toc124328457"></a><a name="_Executing_a_workflow"></a>Executing a
+workflow template</h1>
 
 </div>
 
@@ -5398,7 +5363,8 @@ color:#BF8F00'>Executing a workflow template</span></b></a></p>
 iSanXoT, we shall make use of the sample workflows described in detail in the
 previous Section. Start by downloading, for instance, workflow 1 template and
 input files from the iSanXoT wiki (<a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip">https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip</a>).
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip</span></a>).
 Extract the files included in the compressed archive Then proceed as follows:</p>
 
 <ul style='margin-top:0in' type=disc>
@@ -5482,8 +5448,8 @@ the identification/quantification (ID-q) file for the newly-created project.</sp
 
 <ul style='margin-top:0in' type=disc>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Bear in mind that any path included in the RELS CREATOR module
-     task table of the workflow imported will need be updated.</li>
+     normal'>Bear in mind that any path included in the RELS CREATOR module task
+     table of the workflow imported will need be updated.</li>
 </ul>
 
 <p class=MsoNormal>&nbsp;</p>
@@ -5496,12 +5462,9 @@ clear=all style='page-break-before:always'>
 
 <div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0in 0in 0in'>
 
-<p class=MsoNormal align=center style='margin-top:12.0pt;margin-right:0in;
-margin-bottom:0in;margin-left:0in;margin-bottom:.0001pt;text-align:center;
-page-break-after:avoid;border:none;padding:0in'><a name="_Toc124328458"><b><span
-style='font-size:26.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Creating the identification/quantification file from proteomics
-pipelines</span></b></a></p>
+<h1><a name="_Hlk124849730"></a><a name="_Toc124328458"></a><a
+name="_Creating_the_identification/quantif"></a>Creating the
+identification/quantification file from proteomics pipelines</h1>
 
 </div>
 
@@ -6179,11 +6142,8 @@ multiple experiments.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328464"><b><span style='font-size:20.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Preparing the <i>ID-q</i>
-file from Proteome Discoverer output</span></b></a></p>
+<h2><a name="_Toc124328464"></a><a name="_Preparing_the_ID-q"></a>Preparing the
+<i>ID-q</i> file from Proteome Discoverer output</h2>
 
 <p class=MsoNormal>In the case of Proteome Discoverer version 2.5 [9],
 the quantitative data required to prepare the <i>ID-q</i> file are extracted by
@@ -6192,10 +6152,7 @@ labelled experiments) and <i>Minora Feature Detector</i> (for label-free
 experiments). These data are written by the <i>Consensus</i> workflow to a text
 file suffixed with <i>_PSMs.txt</i> displaying:</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><b><span
-style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Label-free experiments</span></b></p>
+<h3>Label-free experiments</h3>
 
 <ul style='margin-top:0in' type=disc>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -6224,10 +6181,7 @@ union of <i>Sequence</i> and <i>Modifications</i> fields.</p>
 <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
 normal'>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><b><span
-style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Labelled experiments</span></b></p>
+<h3>Labelled experiments</h3>
 
 <ul style='margin-top:0in' type=disc>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -6261,26 +6215,20 @@ normal'>&nbsp;</p>
 .25in;line-height:normal'>In the case of multiple experiments, we recommend the
 creation of a unique identifier for a Scan is composed by the union of the
 fields: <i>Spectrum File</i>, <i>First </i>Scan and <i>Charge</i>; otherwise,
-the <i>PSMs Peptide ID</i> field is enough for the Scan identification. The unequivocally
-identifier for a peptide has to be composed by the union of <i>Sequence</i> and
-<i>Modifications</i> fields.</p>
+the <i>PSMs Peptide ID</i> field is enough for the Scan identification. The
+unequivocally identifier for a peptide has to be composed by the union of <i>Sequence</i>
+and <i>Modifications</i> fields.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328459"><b><span style='font-size:20.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Preparing the <i>ID-q</i>
-file from MaxQuant output</span></b></a></p>
+<h2><a name="_Toc124328459"></a><a name="_Preparing_the_ID-q_1"></a>Preparing
+the <i>ID-q</i> file from MaxQuant output</h2>
 
 <p class=MsoNormal>The way MaxQuant version 1.6.5.0 [8]
 data are adapted for use with iSanXoT depends on whether they originate from
 label-free or labelled proteomics experiments:</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328460"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Label-free experiments</span></b></a></p>
+<h3><a name="_Toc124328460">Label-free experiments</a></h3>
 
 <p class=MsoNormal>In this case, the necessary data can be found in the <i>peptides.txt</i>
 file, which is stored in the <i>“…combined/txt</i>” folder:</p>
@@ -6292,8 +6240,8 @@ file, which is stored in the <i>“…combined/txt</i>” folder:</p>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
      normal'><i>Sequence</i>: Amino acid sequence of the identified peptide;</li>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'><i>Leading razor protein</i>: Identifier of the top scoring protein
-     to which the peptide <i>Sequence</i> is ascribed;</li>
+     normal'><i>Leading razor protein</i>: Identifier of the top scoring
+     protein to which the peptide <i>Sequence</i> is ascribed;</li>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
      normal'><i>Intensity + Experiment</i>: Summed up extracted ion current of
      all isotopic clusters associated with the peptide <i>Sequence</i>
@@ -6302,10 +6250,7 @@ file, which is stored in the <i>“…combined/txt</i>” folder:</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328461"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Labelled experiments</span></b></a></p>
+<h3><a name="_Toc124328461">Labelled experiments</a></h3>
 
 <p class=MsoNormal>When dealing with labelled experiments (e.g. iTRAQ- or
 TMT-based), the necessary data can be found in the <i>msmsScans.txt</i> file,
@@ -6323,8 +6268,8 @@ which is stored in the <i>“…combined/txt</i>” folder:</p>
      normal'><i>Sequence</i>: Amino acid sequence of the identified peptide.
      This parameter is nonblank only when identification was successful.</li>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'><i>Proteins</i>: Identifier(s) of the protein(s) to which the peptide
-     <i>Sequence</i> is ascribed;</li>
+     normal'><i>Proteins</i>: Identifier(s) of the protein(s) to which the
+     peptide <i>Sequence</i> is ascribed;</li>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
      normal'><i>Reporter intensity + n</i>: Intensity of the reporter ion
      corresponding to sample <i>n</i>.</li>
@@ -6339,11 +6284,8 @@ number, </i>and<i> Charge</i>.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328462"><b><span style='font-size:20.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Preparing the <i>ID-q</i>
-file from Trans-Proteomic Pipeline output</span></b></a></p>
+<h2><a name="_Toc124328462"></a><a name="_Preparing_the_ID-q_2"></a>Preparing
+the <i>ID-q</i> file from Trans-Proteomic Pipeline output</h2>
 
 <p class=MsoNormal>Trans-Proteomics Pipeline version 6.0.0 [10]
 comprises a number of tools (<i>e.g</i>. <i>ASAPRatio</i>, <i>XPRESS</i> and <i>Libra</i>)
@@ -6351,10 +6293,7 @@ that allow both label-free and isotopically labelled quantitative data to be
 saved to a <i>pepXML</i> file. Using the <i>PepXML Viewer</i> application, this
 file can be exported as a spreadsheet displaying:</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><b><span
-style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Label-free experiments</span></b></p>
+<h3>Label-free experiments</h3>
 
 <ul style='margin-top:0in' type=disc>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -6373,10 +6312,7 @@ color:#BF8F00'>Label-free experiments</span></b></p>
 <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
 normal'>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><b><span
-style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Labelled experiments</span></b></p>
+<h3>Labelled experiments</h3>
 
 <ul style='margin-top:0in' type=disc>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -6394,21 +6330,15 @@ color:#BF8F00'>Labelled experiments</span></b></p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328463"><b><span style='font-size:20.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Preparing the <i>ID-q</i>
-file from FragPipe output</span></b></a></p>
+<h2><a name="_Toc124328463"></a><a name="_Preparing_the_ID-q_3"></a>Preparing
+the <i>ID-q</i> file from FragPipe output</h2>
 
 <p class=MsoNormal>Fragpipe version 1.8.1 [11]
 relies on the <i>Quant (MS1)</i> and <i>Quant (Isobaric)</i> modules to
 generate a <i>psm.tsv</i> output file that contains the quantitative data
 obtained from label-free and labelled experiments, respectively:</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><b><span
-style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Label-free experiments</span></b></p>
+<h3>Label-free experiments</h3>
 
 <ul style='margin-top:0in' type=disc>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -6421,8 +6351,8 @@ color:#BF8F00'>Label-free experiments</span></b></p>
      normal'><i>Protein: </i>Identifier of the protein to which the <i>Peptide</i>
      sequence is ascribed;</li>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'><i>Intensity: </i>Precursor ion intensity (to be used in label-free
-     experiments);</li>
+     normal'><i>Intensity: </i>Precursor ion intensity (to be used in
+     label-free experiments);</li>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
      normal'><i>Channel identifier</i>:  Reporter ion intensity (to be used in
      labelled experiments).</li>
@@ -6431,10 +6361,7 @@ color:#BF8F00'>Label-free experiments</span></b></p>
 <p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
 normal'>&nbsp;</p>
 
-<p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><b><span
-style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Labelled experiments</span></b></p>
+<h3>Labelled experiments</h3>
 
 <ul style='margin-top:0in' type=disc>
  <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
@@ -6464,11 +6391,9 @@ clear=all style='page-break-before:always'>
 
 <div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0in 0in 0in'>
 
-<p class=MsoNormal align=center style='margin-top:12.0pt;margin-right:0in;
-margin-bottom:0in;margin-left:0in;margin-bottom:.0001pt;text-align:center;
-page-break-after:avoid;border:none;padding:0in'><a name="_Toc124328465"><b><span
-style='font-size:26.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
-color:#BF8F00'>Adapting the results from proteomics pipelines for iSanXoT</span></b></a></p>
+<h1><a name="_Hlk124849833"></a><a name="_Toc124328465"></a><a
+name="_Adapting_the_results"></a>Adapting the results from proteomics pipelines
+for iSanXoT</h1>
 
 </div>
 
@@ -6565,8 +6490,8 @@ and </i>Modifications<i>).</i></span></p>
       they are selected;</li>
   <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;
       line-height:normal'>The interface on the right displays the header names
-      selected to generate the identifier as well as the identifier name provided
-      by the user.</li>
+      selected to generate the identifier as well as the identifier name
+      provided by the user.</li>
  </ul>
 </ul>
 
@@ -6598,82 +6523,54 @@ clear=all style='page-break-before:always'>
 
 <p class=MsoNormal><span lang=ES>&nbsp;</span></p>
 
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span lang=ES>[1] Trevisan-Herraz M, Bagwan N, Garcia-Marques F, Rodriguez JM, Jorge
-I, Ezkurdia I, et al. </span>SanXoT: a modular and versatile package for the
-quantitative analysis of high-throughput proteomics experiments. <span lang=ES>Bioinformatics.
-2019;35(9):1594-6.</span></p>
+<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[1] Trevisan-Herraz M, Bagwan N, Garcia-Marques F, Rodriguez JM, Jorge I, Ezkurdia I,
+et al. SanXoT: a modular and versatile package for the quantitative analysis of
+high-throughput proteomics experiments. Bioinformatics. 2019;35(9):1594-6.</p>
 
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span
-lang=ES>&nbsp;</span></p>
+<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[2]
+Navarro P, Trevisan-Herraz M, Bonzon-Kulichenko E, Nunez E, Martinez-Acedo P,
+Perez-Hernandez D, et al. General statistical framework for quantitative
+proteomics by stable isotope labeling. J Proteome Res. 2014;13(3):1234-47.</p>
 
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span
-lang=ES>[2] Navarro P, Trevisan-Herraz M, Bonzon-Kulichenko E, Nunez E,
-Martinez-Acedo P, Perez-Hernandez D, et al. </span>General statistical
-framework for quantitative proteomics by stable isotope labeling. <span
-lang=ES>J Proteome Res. 2014;13(3):1234-47.</span></p>
+<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[3]
+Garcia-Marques F, Trevisan-Herraz M, Martinez-Martinez S, Camafeita E, Jorge I,
+Lopez JA, et al. A Novel Systems-Biology Algorithm for the Analysis of
+Coordinated Protein Responses Using Quantitative Proteomics. Mol Cell
+Proteomics. 2016;15(5):1740-60.</p>
 
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span
-lang=ES>&nbsp;</span></p>
+<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[4]
+Bonzon-Kulichenko E, Camafeita E, Lopez JA, Gomez-Serrano M, Jorge I, Calvo E,
+et al. Improved integrative analysis of the thiol redox proteome using
+filter-aided sample preparation. J Proteomics. 2020;214:103624.</p>
 
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span
-lang=ES>[3] Garcia-Marques F, Trevisan-Herraz M, Martinez-Martinez S, Camafeita
-E, Jorge I, Lopez JA, et al. </span>A Novel Systems-Biology Algorithm for the
-Analysis of Coordinated Protein Responses Using Quantitative Proteomics. <span
-lang=ES>Mol Cell Proteomics. 2016;15(5):1740-60.</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span
-lang=ES>&nbsp;</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span
-lang=ES>[4] Bonzon-Kulichenko E, Camafeita E, Lopez JA, Gomez-Serrano M, Jorge
-I, Calvo E, et al. </span>Improved integrative analysis of the thiol redox
-proteome using filter-aided sample preparation. <span lang=ES>J Proteomics.
-2020;214:103624.</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span
-lang=ES>&nbsp;</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'><span
-lang=ES>[5] Gonzalez-Amor M, Garcia-Redondo AB, Jorge I, Zalba G, Becares M,
-Ruiz-Rodriguez MJ, et al. </span>Interferon stimulated gene 15 pathway is a
-novel mediator of endothelial dysfunction and aneurysms development in
-angiotensin II infused mice through increased oxidative stress. Cardiovasc Res.
-2021.</p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>&nbsp;</p>
+<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[5]
+Gonzalez-Amor M, Garcia-Redondo AB, Jorge I, Zalba G, Becares M, Ruiz-Rodriguez
+MJ, et al. Interferon stimulated gene 15 pathway is a novel mediator of
+endothelial dysfunction and aneurysms development in angiotensin II infused
+mice through increased oxidative stress. Cardiovasc Res. 2021.</p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[6]
 Navarro P, Kuharev J, Gillet LC, Bernhardt OM, MacLean B, Rost HL, et al. A
 multicenter study benchmarks software tools for label-free proteome
 quantification. Nat Biotechnol. 2016;34(11):1130-6.</p>
 
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>&nbsp;</p>
-
 <p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[7]
 Navarro P, Vazquez J. A refined method to calculate false discovery rates for
 peptide identification using decoy databases. J Proteome Res. 2009;8(4):1792-6.</p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>&nbsp;</p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[8]
 Tyanova S, Temu T, Cox J. The MaxQuant computational platform for mass
 spectrometry-based shotgun proteomics. Nat Protoc. 2016;11(12):2301-19.</p>
 
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>&nbsp;</p>
-
 <p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[9]
 Orsburn BC. Proteome Discoverer-A Community Enhanced Data Processing Suite for
 Protein Informatics. Proteomes. 2021;9(1).</p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>&nbsp;</p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>[10]
 Deutsch EW, Mendoza L, Shteynberg D, Slagel J, Sun Z, Moritz RL.
 Trans-Proteomic Pipeline, a standardized data processing pipeline for
 large-scale reproducible proteomics informatics. Proteomics Clin Appl.
 2015;9(7-8):745-54.</p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in;margin-bottom:.0001pt'>&nbsp;</p>
 
 <p class=EndNoteBibliography>[11] Kong AT, Leprevost FV, Avtonomov DM,
 Mellacheruvu D, Nesvizhskii AI. MSFragger: ultrafast and comprehensive peptide

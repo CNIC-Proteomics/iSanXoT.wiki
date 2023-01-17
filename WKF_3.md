@@ -228,8 +228,8 @@ font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span><
 execute this workflow can be downloaded from </p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_PTM.zip"><span
-style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_PTM.zip</span></a>.</p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_PTM.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_PTM.zip</span></a></p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>
