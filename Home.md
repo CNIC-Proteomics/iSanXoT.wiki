@@ -1,238 +1,247 @@
 <html>
 
 <head>
-<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
+
 </head>
 
-<body lang=EN-GB link="#000000" vlink="#954F72">
+<body lang=EN-US link="#2E74B5" vlink="#954F72">
 
 <div class=WordSection1>
 
-<div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0cm 0cm 0cm'>
+<div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0in 0in 0in'>
 
-<h1><a name="_Hlk118304308"><span lang=EN-US>Introduction</span></a></h1>
+<h1><a name="_Hlk118304308">Introduction</a></h1>
 
 </div>
 
-<img src="images/isanxot.png" width="100">
+<p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB><img
+width=61 height=61 id="Picture 37" src="Introduction_files/image001.png"></span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><b><span lang=EN-GB>iSanXoT</span></b><span lang=EN-GB> is a
+standalone application for statistical analysis of mass spectrometry-based
+quantitative proteomics data.† iSanXoT builds upon SanXoT </span><span
+lang=EN-GB>[1]</span><span lang=EN-GB>, our previous publicly available
+implementation of the weighted spectrum, peptide, and protein (WSPP)
+statistical model </span><span
+lang=EN-GB>[2]</span><span lang=EN-GB> using the Generic Integration Algorithm
+(GIA) </span><span
+lang=EN-GB>[3]</span><span lang=EN-GB>.</span></p>
 
-<p class=MsoNormal><b>iSanXoT</b> is a standalone application for statistical
-analysis of mass spectrometry-based quantitative proteomics data.¬† iSanXoT
-builds upon SanXoT[1], our previous publicly available implementation of the
-weighted spectrum, peptide, and protein (WSPP) statistical model[3] using the
-Generic Integration Algorithm (GIA)[2].</p>
+<p class=MsoNormal><span lang=EN-GB>iSanXoT executes several kind of workflows
+for quantitative high-throughput proteomics, <b>systems biology </b>and the <b>statistical
+analysis</b>, <b>integration and comparison of experiments</b>.</span></p>
 
-<p class=MsoNormal>iSanXoT executes several kind of workflows for quantitative
-high-throughput proteomics, <b>systems biology </b>and the <b>statistical
-analysis</b>, <b>integration and comparison of experiments</b>.</p>
+<p class=MsoNormal><span lang=EN-GB>iSanXoT was developed by the <b><i>Cardiovascular
+Proteomics Lab</i></b>/<b><i>Proteomic Unit</i></b> at <b>The National Centre
+for Cardiovascular Research</b> (CNIC, </span><a href="https://www.cnic.es"><span
+lang=EN-GB style='color:#4472C4'>https://www.cnic.es</span></a><span
+lang=EN-GB>).</span></p>
 
-<p class=MsoNormal>iSanXoT was developed by the <b><i>Cardiovascular Proteomics
-Lab</i></b>/<b><i>Proteomic Unit</i></b> at <b>The National Centre for
-Cardiovascular Research</b> (CNIC, <a href="https://www.cnic.es"><span
-style='color:#4472C4'>https://www.cnic.es</span></a>).</p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<h2><span lang=EN-GB>Download</span></h2>
 
-<h2>Download</h2>
-
-<p class=MsoNormal>The multiple releases are available in the
-&quot;release&quot; section, located in the following link:</p>
+<p class=MsoNormal><span lang=EN-GB>The multiple releases are available in the
+&quot;release&quot; section, located in the following link:</span></p>
 
 <p class=MsoNormal><a href="https://github.com/CNIC-Proteomics/iSanXoT/releases"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/releases</span></a></p>
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/releases</span></a></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<h2>Installation</h2>
+<h2><span lang=EN-GB>Installation</span></h2>
 
-<h3>Available operating systems</h3>
+<h3><span lang=EN-GB>Available operating systems</span></h3>
 
-<p class=MsoNormal>iSanXoT maintains the following operating systems and
-architectures and may add additional ones in the future:</p>
+<p class=MsoNormal><span lang=EN-GB>iSanXoT maintains the following operating
+systems and architectures and may add additional ones in the future:</span></p>
 
-<p class=MsoNormal style='margin-left:35.4pt'>Windows 10 Pro (x64)</p>
+<p class=MsoNormal style='margin-left:35.4pt'><span lang=EN-GB>Windows 10 Pro
+(x64)</span></p>
 
-<p class=MsoNormal style='margin-left:35.4pt'>MacOs High Sierra (10.13.6)</p>
+<p class=MsoNormal style='margin-left:35.4pt'><span lang=EN-GB>MacOs High
+Sierra (10.13.6)</span></p>
 
-<p class=MsoNormal style='margin-left:35.4pt'>Ubuntu 20.04 (x64)</p>
+<p class=MsoNormal style='margin-left:35.4pt'><span lang=EN-GB>Ubuntu 20.04
+(x64)</span></p>
 
-<p class=MsoNormal>For more details, read the ‚ÄúInstallation‚Äù section in the
-iSanXoT wiki:</p>
+<p class=MsoNormal><span lang=EN-GB>For more details, read the ìInstallationî section
+in the iSanXoT wiki:</span></p>
 
 <p class=MsoNormal><a
 href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Installation"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Installation</span></a></p>
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Installation</span></a></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<h2>Getting Started</h2>
+<h2><span lang=EN-GB>Getting Started</span></h2>
 
-<p class=MsoNormal>This chapter describes iSanXoT‚Äôs graphical user interface
-and how to set up an analysis with iSanXoT.</p>
+<p class=MsoNormal><span lang=EN-GB>This chapter describes iSanXoTís graphical
+user interface and how to set up an analysis with iSanXoT.</span></p>
 
-<p class=MsoNormal>For more details, read the ‚ÄúGetting Started‚Äù section in the
-iSanXoT wiki:</p>
+<p class=MsoNormal><span lang=EN-GB>For more details, read the ìGetting Startedî
+section in the iSanXoT wiki:</span></p>
 
 <p class=MsoNormal><a
 href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Getting_started"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Getting_started</span></a></p>
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Getting_started</span></a></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<h2>Modules</h2>
+<h2><span lang=EN-GB>Modules</span></h2>
 
-<p class=MsoNormal>The iSanXoT desktop application houses a number of modules
-based on the SanXoT software package [1]. The information required to setup and
-execute every module is provided in a task-table.¬†¬† </p>
+<p class=MsoNormal><span lang=EN-GB>The iSanXoT desktop application houses a
+number of modules based on the SanXoT software package </span><span
+lang=EN-GB>[1]</span><span lang=EN-GB>. The information required to setup and
+execute every module is provided in a task-table.†† </span></p>
 
-<p class=MsoNormal>There are four types of modules:</p>
+<p class=MsoNormal><span lang=EN-GB>There are four types of modules:</span></p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Relation tables is a module that creates the relation tables used
-by the iSanXoT modules.</p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><span lang=EN-GB
+style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-GB>Relation tables is a module that creates the
+relation tables used by the iSanXoT modules.</span></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>The Basic modules call the individual scripts included in the
-SanXoT software package [1].</p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
+lang=EN-GB style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-GB>The Basic modules call the individual scripts
+included in the SanXoT software package </span><span
+lang=EN-GB>[1]</span><span lang=EN-GB>.</span></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>The Compound modules perform a sequence of consecutive integrations
-based on the weighted spectrum, peptide and protein (WSPP) statistical model
-[3] and the systems-biology triangle (SBT) algorithm [2].</p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
+lang=EN-GB style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-GB>The Compound modules perform a sequence of
+consecutive integrations based on the weighted spectrum, peptide and protein
+(WSPP) statistical model </span><span
+lang=EN-GB>[2]</span><span lang=EN-GB> and the systems-biology triangle (SBT)
+algorithm </span><span
+lang=EN-GB>[3]</span><span lang=EN-GB>.</span></p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Finally, there are two Reports: REPORT generates report files
-displaying the quantitative results produced by the above Basic and Composite
-modules when a workflow is executed; SANSON generates a similarity graph
-showing relationships between functional categories on the basis of the protein
-elements they share.</p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><span lang=EN-GB
+style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-GB>Finally, there are two Reports: REPORT generates
+report files displaying the quantitative results produced by the above Basic
+and Composite modules when a workflow is executed; SANSON generates a
+similarity graph showing relationships between functional categories on the
+basis of the protein elements they share.</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
-
-<p class=MsoNormal>For more details, read the ‚ÄúModules‚Äù section in the iSanXoT
-wiki:</p>
+<p class=MsoNormal><span lang=EN-GB>For more details, read the ìModulesî section
+in the iSanXoT wiki:</span></p>
 
 <p class=MsoNormal><a
 href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules</span></a></p>
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules</span></a></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<h2>Input Adaptor</h2>
+<h2><span lang=EN-GB>Input Adaptor</span></h2>
 
-<p class=MsoNormal>The iSanXoT Input Adaptor offers users the possibility to
-either provide their own Identification/Quantification file, which contains the
-identification and quantification data, or have the Input Adaptor prepare this
-file from the results obtained using any of the mainstream proteomics
-pipelines.</p>
+<p class=MsoNormal><span lang=EN-GB>The iSanXoT Input Adaptor offers users the
+possibility to either provide their own Identification/Quantification file,
+which contains the identification and quantification data, or have the Input
+Adaptor prepare this file from the results obtained using any of the mainstream
+proteomics pipelines.</span></p>
 
-<p class=MsoNormal>For further details, read the ‚ÄúInput Adaptor‚Äù section in the
-iSanXoT wiki:</p>
+<p class=MsoNormal><span lang=EN-GB>For further details, read the ìInput
+Adaptorî section in the iSanXoT wiki:</span></p>
 
 <p class=MsoNormal><a
 href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Input_adaptor"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Input_adaptor</span></a></p>
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Input_adaptor</span></a></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<h2>Sample Workflows</h2>
+<h2><span lang=EN-GB>Sample Workflows</span></h2>
 
 <p class=MsoNormal>We describe in detail four sample workflows that illustrate
 the capacity of iSanXoT to statistically ascertain abundance changes in both
-multiplexed, isotopically labeled [2, 6-8] and label-free [9] proteomics
-experiments.</p>
+multiplexed, isotopically labeled [3-5] and label-free [6]
+proteomics experiments.</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Workflow 1: One-step quantification in a labeled experiment.</p>
+<p class=MsoListParagraphCxSpFirst align=left style='text-align:left;
+text-indent:-.25in'><span lang=EN-GB style='font-family:Symbol'>∑<span
+style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_1"><span
+lang=EN-GB>Workflow 1</span></a><span lang=EN-GB>: One-step quantification in a
+labeled experiment ()</span></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Workflow 2: Step-by-step quantification and sample combination in
-a labeled experiment.</p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
+lang=EN-GB style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_2"><span
+lang=EN-GB>Workflow 2</span></a><span lang=EN-GB>: Step-by-step quantification
+and sample combination in a labeled experiment.</span></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Workflow 3: Quantification of posttranslationally modified
-peptides in a labeled experiment.</p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><span
+lang=EN-GB style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_3"><span
+lang=EN-GB>Workflow 3</span></a><span lang=EN-GB>: Quantification of
+posttranslationally modified peptides in a labeled experiment.</span></p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Workflow 4: Label-free quantification.</p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><span lang=EN-GB
+style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><a href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_4"><span
+lang=EN-GB>Workflow 4</span></a><span lang=EN-GB>: Label-free quantification.</span></p>
 
-<p class=MsoNormal>For further details, read the ‚ÄúSample workflows‚Äù section in
-the iSanXoT wiki:</p>
+<p class=MsoNormal><span lang=EN-GB>For further details, read each section in the
+iSanXoT wiki. </span></p>
 
-<p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_workflows"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_workflows</span></a></p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<h2><span lang=EN-GB>More Documents</span></h2>
 
-<h2>More Documents</h2>
-
-<p class=MsoNormal>&nbsp;</p>
-
-<p class=MsoNormal>User Guide:</p>
+<p class=MsoNormal><span lang=EN-GB>User Guide (v1.2.7):</span></p>
 
 <p class=MsoNormal><a name="_License"></a><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.x.pdf"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.x.pdf</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.7.pdf"><span
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.7.pdf</span></a></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-GB>Presentations:</span></p>
 
-<p class=MsoNormal>Presentations:</p>
-
-<p class=MsoListParagraph style='text-indent:-18.0pt'><span style='font-family:
-Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>WSPP demo:</p>
+<p class=MsoListParagraph style='text-indent:-.25in'><span lang=EN-GB
+style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-GB>WSPP demo:</span></p>
 
 <p class=MsoNormal style='text-indent:35.4pt'><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf">https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf</a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf"><span
+lang=EN-GB>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/WSPP_Demo_iSanXoT_1.0.X.pdf</span></a></p>
 
-<p class=MsoListParagraph style='text-indent:-18.0pt'><span style='font-family:
-Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span>Input Adaptor demo:</p>
+<p class=MsoListParagraph style='text-indent:-.25in'><span lang=EN-GB
+style='font-family:Symbol'>∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></span><span lang=EN-GB>Input Adaptor demo:</span></p>
 
 <p class=MsoNormal style='text-indent:35.4pt'><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/Input_Adaptor_iSanXoT_1.0.X.pdf">https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/Input_Adaptor_iSanXoT_1.0.X.pdf</a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/Input_Adaptor_iSanXoT_1.0.X.pdf"><span
+lang=EN-GB>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/presentations/Input_Adaptor_iSanXoT_1.0.X.pdf</span></a></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<h2><a name="_Hlk118382155">License</a></h2>
+<h2><a name="_Hlk118382155"><span lang=EN-GB>License</span></a></h2>
 
-<p class=MsoNormal>This application is licensed under a <b>Creative Commons
-Attribution-NonCommercial-NoDerivs 4.0 Unported License</b>.</p>
+<p class=MsoNormal><span lang=EN-GB>This application is licensed under a <b>Creative
+Commons Attribution-NonCommercial-NoDerivs 4.0 Unported License</b>.</span></p>
 
 <p class=MsoNormal><a href="https://creativecommons.org/licenses/by-nc-nd/4.0/"><span
-style='color:#4472C4'>https://creativecommons.org/licenses/by-nc-nd/4.0/</span></a></p>
+lang=EN-GB style='color:#4472C4'>https://creativecommons.org/licenses/by-nc-nd/4.0/</span></a></p>
 
-<h4><span lang=EN-US>You are free to:</span></h4>
+<h4>You are free to:</h4>
 
-<p class=MsoNormal><span lang=EN-US>Share - copy and redistribute the material
-in any medium or format.</span></p>
+<p class=MsoNormal>Share - copy and redistribute the material in any medium or
+format.</p>
 
-<p class=MsoNormal><span lang=EN-US>The licensor cannot revoke these freedoms
-as long as you follow the license terms.</span></p>
+<p class=MsoNormal>The licensor cannot revoke these freedoms as long as you
+follow the license terms.</p>
 
-<h3><span lang=EN-US>Under the following terms</span></h3>
+<h3>Under the following terms</h3>
 
 <p class=MsoNormal><a
 href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/License"><span
-style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/License</span></a></p>
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/License</span></a></p>
 
-<p class=MsoNormal>&nbsp;</p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
-
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
 </div>
 

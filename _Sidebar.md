@@ -1,3 +1,5 @@
+<img src="images/isanxot.png" width="100">
+
 + [Home](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Home)
 + [Releases](https://github.com/CNIC-Proteomics/iSanXoT/releases)
 + [Installation](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Installation)
@@ -45,10 +47,11 @@
     - [Asterisk is our jack of alltrades](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#asterisk-is-our-jack-of-alltrades)
     - [More params](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#more-params)
     - [Filter for report and sanson modules](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#filter-for-report-and-sanson)
++ [Executing a workflow template](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Executing_workflow_template)
 + [Input Adaptor](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Input_Adaptor)
-+ [Sample Workflows](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_Workflows)
-  * [WSPP](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_Workflows#WSPP)
-  * [WSPP-SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_Workflows#WSPP-SBT)
-  * [WSPP_NORCOM_RATIOS_SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_Workflows#WSPP_NORCOM_RATIOS_SBT)
-  * [WSPP_PTM](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Sample_Workflows#WSPP_PTM)
++ [Sample Workflows]
+  * [WSPP-SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_1)
+  * [WSPP_NORCOM_RATIOS_SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_2)
+  * [WSPP_PTM](https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_3)
+  * [WPP_LabelFree](https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_4)
 + [References](https://github.com/CNIC-Proteomics/iSanXoT/wiki/References)
