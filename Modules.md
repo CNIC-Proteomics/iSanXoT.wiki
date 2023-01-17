@@ -1,1827 +1,2292 @@
 <html>
 
 <head>
-<meta http-equiv=Content-Type content="text/html; charset=utf-8">
+<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
+
 </head>
 
-<body lang=EN-GB link="#000000" vlink="#954F72">
+<body lang=EN-US link="#000000" vlink="#954F72">
 
 <div class=WordSection1>
 
-<div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0cm 0cm 0cm'>
+<div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0in 0in 0in'>
 
-<h1><span lang=EN-US>Modules</span></h1>
+<h1><b><font size=6 color="#bf8f00" face="Calibri Light"><span
+style='font-size:26.0pt;line-height:107%'><span style='line-height:107%'>Modules</span></span></font></b></h1>
 
 </div>
 
-<p class=MsoNormal><span lang=EN-US>The iSanXoT desktop application houses a
-number of modules based on the SanXoT software package [1]. The information
-required to setup and execute every module is provided in a task-table.¬†¬† </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The iSanXoT desktop application houses a number of modules
+based on the SanXoT software package [1]. The information required to setup and
+execute every module is provided in a task-table.† †</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>There are four types of modules:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>There are four types of modules:</span></font></p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Relation tables is a module that creates the
-relation tables used by the iSanXoT modules.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>Relation tables is a module that creates the
+relation tables used by the iSanXoT modules.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>The Basic modules call the individual scripts
-included in the SanXoT software package [1].</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>The Basic modules call the individual scripts
+included in the SanXoT software package [1].</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>The Compound modules perform a sequence of
-consecutive integrations based on the weighted spectrum, peptide and protein
-(WSPP) statistical model [3] and the systems-biology triangle (SBT) algorithm
-[2].</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>The Compound modules perform a sequence of
+consecutive integrations based on the weighted spectrum, peptide and protein (WSPP)
+statistical model [3] and the systems-biology triangle (SBT) algorithm [2].</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Finally, there are two Reports: REPORT generates
-report files displaying the quantitative results produced by the above Basic
-and Composite modules when a workflow is executed; SANSON generates a
-similarity graph showing relationships between functional categories on the
-basis of the protein elements they share.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>Finally, there are two Reports: REPORT generates report
+files displaying the quantitative results produced by the above Basic and
+Composite modules when a workflow is executed; SANSON generates a similarity
+graph showing relationships between functional categories on the basis of the
+protein elements they share.</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
 <h2 align=center style='text-align:center'><a name="_Basic_modules"></a><a
-name="_Relation_tables_module"></a><span lang=EN-US>Relation tables module</span></h2>
+name="_Relation_tables_module"></a><b><font size=5 color="#bf8f00"
+face="Calibri Light"><span style='font-size:20.0pt;line-height:107%'><span
+style='line-height:107%'>Relation tables module</span></span></font></b></h2>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_RELS_CREATOR"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>RELS
-CREATOR</span></h3>
+<h3><a name="_RELS_CREATOR"></a><b><font size=5 color="#bf8f00" face=Calibri><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>RELS CREATOR</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module generates relation tables (RT) from
-tab-separated values (TSV) files. Relation tables, which are TSV files relating
-lower level identifiers (e.g. peptides) to the corresponding higher level
-elements (e.g. proteins), are required for module execution. For this reason,
-the naming convention for the file indicated under ‚ÄúRelation Table to be
-created‚Äù in the RELS CREATOR task table is <i>lower level + ‚Äú2‚Äù + higher level</i>;
-e.g. whether an integration is from the ‚Äúpeptide‚Äù level to the ‚Äúprotein‚Äù level,
-a relation table called ‚Äúpeptide2protein‚Äù will be necessary.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>This module generates relation tables (RT) from tab-separated
+values (TSV) files. Relation tables, which are TSV files relating lower level
+identifiers (e.g. peptides) to the corresponding higher level elements (e.g.
+proteins), are required for module execution. For this reason, the naming convention
+for the file indicated under ìRelation Table to be createdî in the RELS CREATOR
+task table is <i><span style='font-style:italic'>lower level + ì2î + higher
+level</span></i>; e.g. whether an integration is from the ìpeptideî level to the
+ìproteinî level, a relation table called ìpeptide2proteinî will be necessary.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The fields showing in the RELS CREATOR task
-table are (</span><span lang=EN-US><b>Figure 1</b></span><span lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The fields showing in the RELS CREATOR task table are (</span></font><b><span style='font-weight:bold'>Figure 1</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Relation Table to be created</span></i><span
-lang=EN-US> specifies relation table filenames. As commented above, the naming
-convention for these files is <i>lower level + ‚Äú2‚Äù + higher level</i>; e.g.
-whether an integration is from the ‚Äúpeptide‚Äù level to the ‚Äúprotein‚Äù level, a
-relation table called ‚Äúpeptide2protein‚Äù will be necessary.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Relation Table
+to be created</span></i> specifies relation table filenames. As commented above,
+the naming convention for these files is <i><span style='font-style:italic'>lower
+level + ì2î + higher level</span></i>; e.g. whether an integration is from the
+ìpeptideî level to the ìproteinî level, a relation table called
+ìpeptide2proteinî will be necessary.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Column name of Lower level</span></i><span
-lang=EN-US> is the column header that designates which elements from the
-indicated file (see below) will be taken as lower level elements in the
-resulting relation table.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Column name of
+Lower level</span></i> is the column header that designates which elements from
+the indicated file (see below) will be taken as lower level elements in the
+resulting relation table.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Column name of Higher level</span></i><span
-lang=EN-US> is the column header that designates which elements from the
-indicated file (see below) will be taken as higher level elements in the
-resulting relation table.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Column name of
+Higher level</span></i> is the column header that designates which elements
+from the indicated file (see below) will be taken as higher level elements in
+the resulting relation table.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Column name of 3<sup>rd</sup> column</span></i><span
-lang=EN-US> is the column header that designates which elements from the
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Column name of 3<sup>rd</sup>
+column</span></i> is the column header that designates which elements from the
 indicated file (see below) will be taken as third column elements in the
-resulting relation table.</span></p>
+resulting relation table.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Table from which RT is extracted is the full
-path name for the TSV file to be used to build the relation tables. If the cell
-is empty, the Input file (ID-q.tsv) is applied for iSanXoT workflow.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>Table from which RT is extracted is the full path
+name for the TSV file to be used to build the relation tables. If the cell is
+empty, the Input file (ID-q.tsv) is applied for iSanXoT workflow.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img width=579 height=163 src="Modules_files/image001.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+width=577 height=161 src="Modules/img001.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114314"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>1</span></b><b><span lang=EN-US>. A sample Task-Table in the example
-of RELS CREATOR module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114314"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>1</span></b><b><span style='font-weight:bold'>. A
+sample Task-Table in the example of RELS CREATOR module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h2 align=center style='text-align:center'><a name="_Basic_modules_1"></a><span
-lang=EN-US>Basic modules</span></h2>
+<h2 align=center style='text-align:center'><a name="_Basic_modules_1"></a><b><font
+size=5 color="#bf8f00" face="Calibri Light"><span style='font-size:20.0pt;
+line-height:107%'><span style='line-height:107%'>Basic modules</span></span></font></b></h2>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_LEVEL_CREATOR"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>LEVEL
-CREATOR</span></h3>
+<h3><a name="_LEVEL_CREATOR"></a><b><font size=5 color="#bf8f00" face=Calibri><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>LEVEL CREATOR</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module creates levels, which are TSV
-files containing identifiers, log<sub>2</sub>-ratio values and statistical
-weight values. The data are extracted from the Identification/Quantification
-file (see <a href="#_Adaptors">Input Adaptor</a> section).</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>This module creates levels, which are TSV files containing
+identifiers, log<sub>2</sub>-ratio values and statistical weight values. The
+data are extracted from the Identification/Quantification file (see <a
+href="#_Adaptors">Input Adaptor</a> section).</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The following fields are displayed in the
-LEVEL CREATOR task table (</span><span lang=EN-US><b>Figure 2</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The following fields are displayed in the LEVEL CREATOR task
+table (</span></font><b><span style='font-weight:bold'>Figure 2</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Experiment</span></i><span lang=EN-US> is the
-column header that designates which elements from the Identification file will
-be used to create the level indicated. </span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Experiment</span></i>
+is the column header that designates which elements from the Identification
+file will be used to create the level indicated. </p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Identifier column header</span></i><span
-lang=EN-US> is the identification file column header that unambiguously
-identifies the scans.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Identifier
+column header</span></i> is the identification file column header that
+unambiguously identifies the scans.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio numerator column</span></i><span
-lang=EN-US> specifies which column header from the identification file
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio numerator
+column</span></i> specifies which column header from the identification file
 designates the quantitative values to be used as a numerator for the log<sub>2</sub>-ratio
-calculation.</span></p>
+calculation.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio denominator column(s)</span></i><span
-lang=EN-US> specifies which column header from the identification file
-designates the quantitative values to be used as a denominator for the log<sub>2</sub>-ratio
-calculation.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio
+denominator column(s)</span></i> specifies which column header from the identification
+file designates the quantitative values to be used as a denominator for the log<sub>2</sub>-ratio
+calculation.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Level to be created</span></i><span
-lang=EN-US> designates the level name.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Level to be
+created</span></i> designates the level name.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US> indicates the name of the folder where the level data file will be
-saved.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Output Sample
+folder</span></i> indicates the name of the folder where the level data file will
+be saved.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=581 height=174 src="Modules_files/image002.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=580 height=173 src="Modules/img002.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114332"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>2</span></b><b><span lang=EN-US>. A sample task-table in the LEVEL
-CREATOR module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114332"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>2</span></b><b><span style='font-weight:bold'>. A
+sample task-table in the LEVEL CREATOR module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_LEVEL_CALIBRATOR"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>LEVEL
-CALIBRATOR</span></h3>
+<h3><a name="_LEVEL_CALIBRATOR"></a><b><font size=5 color="#bf8f00"
+face=Calibri><span style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>LEVEL CALIBRATOR</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module calibrates the above-described
-levels using the ‚ÄúKlibrate‚Äù program included in the SanXoT software package
-[1]. To perform the calibration, two parameters (weight constant and variance)
-are iteratively calculated using the Levenberg-Marquardt algorithm (for more
-details see the information about ‚ÄúKlibrate‚Äù in the SanXoT software package
-[1]).</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>This module calibrates the above-described levels using the ìKlibrateî
+program included in the SanXoT software package [1]. To perform the calibration,
+two parameters (weight constant and variance) are iteratively calculated using
+the Levenberg-Marquardt algorithm (for more details see the information about ìKlibrateî
+in the SanXoT software package [1]).</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The output calibrated level contains new
-statistic weight values for the identifier and log<sub>2</sub>-ratio elements
-displayed in the uncalibrated level data file. This is necessary for the levels
-to be used as inputs to the INTEGRATE module.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The output calibrated level contains new statistic weight
+values for the identifier and log<sub>2</sub>-ratio elements displayed in the
+uncalibrated level data file. This is necessary for the levels to be used as
+inputs to the INTEGRATE module.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The fields to be completed in this module
-are (</span><span lang=EN-US><b>Figure 3</b></span><span lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The fields to be completed in this module are (</span></font><b><span style='font-weight:bold'>Figure 3</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Sample folder(s)</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Sample folder(s)</span></i>
 indicates the name(s) of the folder(s) containing the uncalibrated data file(s)
-that were previously generated by the LEVEL CREATOR module.</span></p>
+that were previously generated by the LEVEL CREATOR module.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Lower level for integration</span></i><span
-lang=EN-US> indicates which lower level elements are to be used in the
-integration carried out for the calibration.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Lower level for
+integration</span></i> indicates which lower level elements are to be used in
+the integration carried out for the calibration.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Higher level for integration</span></i><span
-lang=EN-US> indicates which higher level elements are to be used in the
-integration carried out for the calibration.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Higher level for
+integration</span></i> indicates which higher level elements are to be used in
+the integration carried out for the calibration.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Name of calibrated level</span></i><span
-lang=EN-US> is the name for the output data file containing the new, calibrated
-statistical weight values.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Name of
+calibrated level</span></i> is the name for the output data file containing the
+new, calibrated statistical weight values.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US> specifies the name of the folder where the output data file
-containing the new, calibrated statistical weight values will be saved. If the cell
-is empty, the output sample folder is the given ‚ÄúSample folder‚Äù (second
-column).</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Output Sample
+folder</span></i> specifies the name of the folder where the output data file
+containing the new, calibrated statistical weight values will be saved. If the
+cell is empty, the output sample folder is the given ìSample folderî (second
+column).</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=579 height=193 id="Picture 5"
-src="Modules_files/image003.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=577 height=191 id="Picture 5" src="Modules/img003.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114351"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>3</span></b><b><span lang=EN-US>. A sample task table in the LEVEL
-CALIBRATOR module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114351"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>3</span></b><b><span style='font-weight:bold'>. A sample
+task table in the LEVEL CALIBRATOR module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The LEVEL_CALIBRATOR module accepts the
-following additional parameters (</span><span lang=EN-US><b>Figure 4</b></span><span
-lang=EN-US>): </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The LEVEL_CALIBRATOR module accepts the following additional
+parameters (</span></font><b><span style='font-weight:bold'>Figure 4</span></b>):
+</p>
 
-<p class=MsoNormal><span lang=EN-US>To perform the calibration two parameters,
-have to be calculated: the k (weight constant), and the variance.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>To perform the calibration two parameters, have to be
+calculated: the k (weight constant), and the variance.</span></font></p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>K-constant </span></i><span lang=EN-US>sets a
-forced value for the k-constant. Using this parameter, the introduced value is
-forced as K-constant.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>K-constant </span></i>sets
+a forced value for the k-constant. Using this parameter, the introduced value
+is forced as K-constant.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Var(x)</span></i><span lang=EN-US> sets a forced
-value for the variance. Using this parameter, the introduced value is forced as
-the variance.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Var(x)</span></i>
+sets a forced value for the variance. Using this parameter, the introduced
+value is forced as the variance.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
-adding more parameters to the internal programs of the module. For more details
-see <a href="#_More_params">More params</a> in the ‚ÄúSpecial Parameters‚Äù
-Section.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>More params</span></i>
+allows adding more parameters to the internal programs of the module. For more
+details see <a href="#_More_params">More params</a> in the ìSpecial Parametersî
+Section.</p>
 
-<p class=MsoNormal style='page-break-after:avoid'><span lang=EN-US><img
-border=0 width=579 height=145 id="Picture 11" src="Modules_files/image004.png"></span></p>
+<p class=MsoNormal style='page-break-after:avoid'><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'><img border=0 width=577 height=143
+id="Picture 11" src="Modules/img004.gif"></span></font></p>
 
-<p class=MsoCaption style='text-align:justify'><a name="_Ref103114398"><b><span
-lang=EN-US>Figure </span></b></a><b><span lang=EN-US>4</span></b><b><span
-lang=EN-US>. A task-table displaying advanced parameters for the LEVEL
-CALIBRATOR module.</span></b></p>
+<p class=MsoCaption style='text-align:justify'><a name="_Ref103114398"><b><i><font
+size=2 color="#bf8f00" face=Calibri><span style='font-size:11.0pt;font-weight:
+bold'>Figure </span></font></i></b></a><b><span
+style='font-weight:bold'>4</span></b><b><span style='font-weight:bold'>. A
+task-table displaying advanced parameters for the LEVEL CALIBRATOR module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_INTEGRATE"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>INTEGRATE</span></h3>
+<h3><a name="_INTEGRATE"></a><b><font size=5 color="#bf8f00" face=Calibri><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>INTEGRATE</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The INTEGRATE module performs statistical calculations
-based on the WSPP model by iteratively applying the generic integration
-algorithm (GIA) [2] on calibrated data files (</span><span
-lang=EN-US><b>Figure 5</b></span><span lang=EN-US>). </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The INTEGRATE module performs statistical calculations based
+on the WSPP model by iteratively applying the generic integration algorithm
+(GIA) [2] on calibrated data files (</span></font><b><span style='font-weight:
+bold'>Figure 5</span></b>). </p>
 
-<p class=MsoNormal><span lang=EN-US>Integrations are carried out from lower
-level data to higher level data (e.g. from the peptide level to the protein
-level and from the protein level to the gene level).</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>Integrations are carried out from lower level data to higher level
+data (e.g. from the peptide level to the protein level and from the protein level
+to the gene level).</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=423 height=414 id="Picture 58"
-src="Modules_files/image005.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=423 height=414 id="Picture 58" src="Modules/img005.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103096863"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>5</span></b><b><span lang=EN-US>. Schematic representation of the
-INTEGRATE module.</span></b><span lang=EN-US> The integration is carried out
-from any lower level to any higher level using the programs ‚ÄúSanXoT‚Äù and
-‚ÄúSanXoTSieve‚Äù and the generic integration algorithm (GIA).</span></p>
+<p class=MsoCaption><a name="_Ref103096863"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>5</span></b><b><span style='font-weight:bold'>.
+Schematic representation of the INTEGRATE module.</span></b> The integration is
+carried out from any lower level to any higher level using the programs
+ìSanXoTî and ìSanXoTSieveî and the generic integration algorithm (GIA).</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>More in detail, the INTEGRATE module needs
-two TSV files as inputs:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>More in detail, the INTEGRATE module needs two TSV files as
+inputs:</span></font></p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US>1.<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>A data file containing three data columns: identifier
-(a text string that is used to unambiguously identify the low level elements),
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>1.<font size=1
+face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>A data file containing three data columns:
+identifier (a text string that is used to unambiguously identify the low level elements),
 quantitative value (log<sub>2</sub>-ratio of the two measurements to be
 compared) and statistical weight (a parameter that measures the accuracy of the
-quantitative value).</span></p>
+quantitative value).</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US>2.<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span
-lang=EN-US>A relation table, which links the lower level identifiers to those
-in the higher level. This file contains two columns: higher level identifiers
-on the left and lower level identifiers on the right.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>2.<font size=1
+face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>A relation table, which links the lower level identifiers
+to those in the higher level. This file contains two columns: higher level
+identifiers on the left and lower level identifiers on the right.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=582 height=524 id="Picture 41"
-src="Modules_files/image006.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=582 height=524 id="Picture 41" src="Modules/img006.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114442"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>6</span></b><b><span lang=EN-US>. The INTEGRATE module flowchart.</span></b><span
-lang=EN-US> A first integration is done with ‚ÄúSanXoT‚Äù that calculates the
-variance; then ‚ÄúSanXoTSieve‚Äù removes outliers tagging them in a new relation
-table; finally, a second integration is done with ‚ÄúSanXoT‚Äù using the variance
-calculated.</span></p>
+<p class=MsoCaption><a name="_Ref103114442"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>6</span></b><b><span style='font-weight:bold'>. The
+INTEGRATE module flowchart.</span></b> A first integration is done with
+ìSanXoTî that calculates the variance; then ìSanXoTSieveî removes outliers
+tagging them in a new relation table; finally, a second integration is done
+with ìSanXoTî using the variance calculated.</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>For every integration, the SanXoT program
-calculates the general variance using a robust iterative method. Then
-SanXoTSieve is used to tag outlier elements [3] by assessing the probability
-that a lower level element be a significant outlier of the standardized (i.e.
-N(0,1)) log<sub>2</sub>-ratio distribution. The most extreme outliers are thus
-removed sequentially and the integration repeated until all outliers below a
-user-defined false discovery rate (FDR) threshold have been removed. Finally, a
-second integration is carried out by SanXoT using the variance calculated in
-the first integration and discarding the outliers tagged in the new relation
-table (</span><span lang=EN-US><b>Figure 6</b></span><span lang=EN-US>).</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>For every integration, the SanXoT program calculates the general
+variance using a robust iterative method. Then SanXoTSieve is used to tag
+outlier elements [3] by assessing the probability that a lower level element be
+a significant outlier of the standardized (i.e. N(0,1)) log<sub>2</sub>-ratio
+distribution. The most extreme outliers are thus removed sequentially and the
+integration repeated until all outliers below a user-defined false discovery
+rate (FDR) threshold have been removed. Finally, a second integration is carried
+out by SanXoT using the variance calculated in the first integration and
+discarding the outliers tagged in the new relation table (</span></font><b><span style='font-weight:bold'>Figure 6</span></b>).</p>
 
-<p class=MsoNormal><span lang=EN-US>The output data files generated by
-INTEGRATE contain the quantitative data for the higher level and can be used as
-inputs to other modules; in addition, each integration generates several
-additional files which contain information about the integration. For further
-details see SanXoT documentation [1].</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The output data files generated by INTEGRATE contain the
+quantitative data for the higher level and can be used as inputs to other
+modules; in addition, each integration generates several additional files which
+contain information about the integration. For further details see SanXoT documentation
+[1].</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The parameters to be provided in the
-INTEGRATE module task table are (</span><span lang=EN-US><b>Figure 7</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The parameters to be provided in the INTEGRATE module task
+table are (</span></font><b><span style='font-weight:bold'>Figure 7</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Sample folder(s)</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Sample folder(s)</span></i>
 indicates the names of the folder(s) where the lower level data file is
-located.</span></p>
+located.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Lower level</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Lower level</span></i>
 indicates the name of the lower level data file to be used. This file contains
-three data columns: identifier, quantitative value and statistical weight.</span></p>
+three data columns: identifier, quantitative value and statistical weight.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Higher level</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Higher level</span></i>
 indicates the name of the higher level to which the lower level elements will
-be integrated.</span></p>
+be integrated.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=282 height=159 id="Picture 6"
-src="Modules_files/image007.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=280 height=157 id="Picture 6" src="Modules/img007.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114454"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>7</span></b><b><span lang=EN-US>. A sample task-table in the
-INTEGRATE module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114454"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>7</span></b><b><span style='font-weight:bold'>. A
+sample task-table in the INTEGRATE module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><a name="_Advanced_parameters"></a><span lang=EN-US>Advanced parameters</span></h4>
+<h4><a name="_Advanced_parameters"></a><i><font size=4 color="#bf8f00"
+face="Calibri Light"><span style='font-size:14.0pt;line-height:107%'><span
+style='line-height:107%'>Advanced parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The INTEGRATE module accepts the following
-additional parameters (</span><span lang=EN-US><b>Figure 8</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The INTEGRATE module accepts the following additional parameters
+(</span></font><b><span style='font-weight:bold'>Figure 8</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US> is the name of the folder where the level data and statistics are saved.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Output Sample
+folder</span></i> is the name of the folder where the level data and statistics
+are saved.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Tag</span></i><span lang=EN-US> is a text
-label that indicates which elements from the lower level are integrated into
-the higher level. The tags must be specified in the third column of the
-corresponding Relation Table. This allows the user to discard elements for
-integration without needing to eliminate them from the Relation Table. Thus, if
-the label ‚Äúmarked‚Äù is used as a Tag, only the lower level elements containing
-the label marked in the third column of the lower_level2higher_level Relation Table
-will be integrated. Logical operators can also be used in the Tag field to make
-complex decisions.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Tag</span></i>
+is a text label that indicates which elements from the lower level are
+integrated into the higher level. The tags must be specified in the third
+column of the corresponding Relation Table. This allows the user to discard
+elements for integration without needing to eliminate them from the Relation Table.
+Thus, if the label ìmarkedî is used as a Tag, only the lower level elements
+containing the label marked in the third column of the lower_level2higher_level
+Relation Table will be integrated. Logical operators can also be used in the
+Tag field to make complex decisions.</p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><i><span lang=EN-US>Tag</span></i><span
-lang=EN-US> is a parameter to distinguish groups to perform the integration. For
-instance, if the user specifies ‚Äúmarked‚Äù the elements containing the label
-‚Äúmarked‚Äù in the third column of the ‚Äúlower_level2higher_level‚Äù Relation Table
-will be included in (or discarded from) the integration.</span></p>
+<p class=MsoListParagraphCxSpMiddle><i><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%;font-style:italic'>Tag</span></font></i>
+is a parameter to distinguish groups to perform the integration. For instance,
+if the user specifies ìmarkedî the elements containing the label ìmarkedî in
+the third column of the ìlower_level2higher_levelî Relation Table will be
+included in (or discarded from) the integration.</p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>The tag can be used by
-inclusion, such as &quot;mod&quot; or by exclusion, putting first the
-&quot;!&quot; symbol, such as &quot;!mod&quot;.¬† Tags should be included in a
-third column of the relations file.</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>The tag can be used by inclusion,
+such as &quot;mod&quot; or by exclusion, putting first the &quot;!&quot;
+symbol, such as &quot;!mod&quot;.† Tags should be included in a third column of
+the relations file.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>Different tags can be
-combined using logical operators &quot;and&quot; (&amp;), &quot;or&quot; (|),
-and &quot;not&quot; (!), and parentheses. Some examples:</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>Different tags can be combined using
+logical operators &quot;and&quot; (&amp;), &quot;or&quot; (|), and
+&quot;not&quot; (!), and parentheses. Some examples:</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
-lang=EN-US>!out&amp;mod</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>!out&amp;mod</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
-lang=EN-US>!out&amp;(dig0|dig1)</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>!out&amp;(dig0|dig1)</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
-lang=EN-US>(!dig0&amp;!dig1)|mod1</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>(!dig0&amp;!dig1)|mod1</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
-lang=EN-US>mod1|mod2|mod3</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>mod1|mod2|mod3</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><span
-lang=EN-US>&nbsp;</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><b><i><span lang=EN-US>Warning</span></i></b><span
-lang=EN-US>: Unless specified otherwise by the user, by default iSanXoT
-eliminates outliers from the lower level according to an FDR&lt;1% threshold.</span></p>
+<p class=MsoListParagraphCxSpMiddle><b><i><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%;font-weight:bold;font-style:italic'>Warning</span></font></i></b>:
+Unless specified otherwise by the user, by default iSanXoT eliminates outliers
+from the lower level according to an FDR&lt;1% threshold.</p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>iSanXoT automatically adds
-the tag ‚Äúout‚Äù in the third column of the relation table to label outliers, so
-that they are not integrated. It is not thus recommended to use this tag for
-other purposes.</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>iSanXoT automatically adds the tag
+ìoutî in the third column of the relation table to label outliers, so that they
+are not integrated. It is not thus recommended to use this tag for other
+purposes.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><b><i><span lang=EN-US>Note</span></i></b><span
-lang=EN-US> that although the discarded elements will not be included in
-calculations, the parameter Z will be calculated and tabulated in the
-corresponding output (outStats) file.</span></p>
+<p class=MsoListParagraphCxSpMiddle><b><i><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%;font-weight:bold;font-style:italic'>Note</span></font></i></b>
+that although the discarded elements will not be included in calculations, the
+parameter Z will be calculated and tabulated in the corresponding output
+(outStats) file.</p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details see
-SanXoT wiki [6].</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>For further details see SanXoT wiki [6].</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>FDR</span></i><span lang=EN-US> is an FDR
-threshold other than the default value (0.01, i.e. 1%) for outlier removal. If
-‚Äú0‚Äù is specified as the FDR value, then no outliers will be discarded.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>FDR</span></i> is
+an FDR threshold other than the default value (0.01, i.e. 1%) for outlier
+removal. If ì0î is specified as the FDR value, then no outliers will be discarded.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Var(x)</span></i><span lang=EN-US> sets a
-fixed value for the variance. The default value (blank) means that the variance
-will be iteratively calculated based on the Levenberg-Marquardt algorithm in
-the first <i>Lower level-to-Higher level</i> integration.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Var(x)</span></i>
+sets a fixed value for the variance. The default value (blank) means that the
+variance will be iteratively calculated based on the Levenberg-Marquardt algorithm
+in the first <i><span style='font-style:italic'>Lower level-to-Higher level</span></i>
+integration.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
-adding more parameters to the internal programs of the module. For more details
-see <a href="#_More_params">More params</a> in the ‚ÄúSpecial Parameters‚Äù
-Section.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>More params</span></i>
+allows adding more parameters to the internal programs of the module. For more
+details see <a href="#_More_params">More params</a> in the ìSpecial Parametersî
+Section.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=579 height=136 src="Modules_files/image008.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=577 height=134 src="Modules/img008.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114466"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>8</span></b><b><span lang=EN-US>. A sample task-table displaying
-advanced parameters for the INTEGRATE module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114466"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>8</span></b><b><span style='font-weight:bold'>. A
+sample task-table displaying advanced parameters for the INTEGRATE module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_NORCOMBINE"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>NORCOMBINE</span></h3>
+<h3><a name="_NORCOMBINE"></a><b><font size=5 color="#bf8f00" face=Calibri><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>NORCOMBINE</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The NORCOMBINE module combines technical or
-biological replicates (</span><span lang=EN-US><b>Figure 9</b></span><span
-lang=EN-US>). For example, NORCOMBINE can be used to merge the protein level
-data from 4 individual patients and 4 individual controls into a patient- and a
-control level protein dataset, respectively.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The NORCOMBINE module combines technical or biological
+replicates (</span></font><b><span style='font-weight:bold'>Figure 9</span></b>).
+For example, NORCOMBINE can be used to merge the protein level data from 4 individual
+patients and 4 individual controls into a patient- and a control level protein
+dataset, respectively.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=451 height=388 id="Picture 114"
-src="Modules_files/image009.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=451 height=388 id="Picture 114" src="Modules/img009.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114484"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>9</span></b><b><span lang=EN-US>. Schematic representation of the
-NORCOMBINE module used to combine technical or biological replicates.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114484"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>9</span></b><b><span style='font-weight:bold'>.
+Schematic representation of the NORCOMBINE module used to combine technical or
+biological replicates.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>Experiment merging relies on the ‚ÄúCardenio‚Äù
-program from the SanXoT software package [1], which is used to generate merged
-data files and relation tables that are later integrated to the grouped level
-using ‚ÄúSanXoT‚Äù and ‚ÄúSanXoTSieve‚Äù (</span><span
-lang=EN-US><b>Figure 9</b></span><span lang=EN-US>).</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>Experiment merging relies on the ìCardenioî program from the
+SanXoT software package [1], which is used to generate merged data files and
+relation tables that are later integrated to the grouped level using ìSanXoTî
+and ìSanXoTSieveî (</span></font><b><span style='font-weight:bold'>Figure 9</span></b>).</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>NORCOMBINE requires the user to specify
-which <i>lowerNorm</i> files contain the necessary data for the samples to be
-combined. These <i>lowerNorm</i> files, previously generated by the INTEGRATE
-module, display the lower level identifiers on the left, followed by the
-corresponding centred log<sub>2</sub>-ratio values (i.e. the values obtained
-after subtracting the high level value) in the second column, and either the
-integration statistical weight (in the case of <i>lowerNormV</i>) or the
-variance (for <i>lowerNormW).</i> The SanXoT program ‚ÄúCardenio‚Äù [1] is then
-used to generate merged data files and relation tables that are later
-integrated to the grouped level using ‚ÄúSanXoT‚Äù and ‚ÄúSanXoTSieve‚Äù (</span><span lang=EN-US><b>Figure 10</b></span><span lang=EN-US>).¬† </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>NORCOMBINE requires the user to specify which <i><span
+style='font-style:italic'>lowerNorm</span></i> files contain the necessary data
+for the samples to be combined. These <i><span style='font-style:italic'>lowerNorm</span></i>
+files, previously generated by the INTEGRATE module, display the lower level
+identifiers on the left, followed by the corresponding centred log<sub>2</sub>-ratio
+values (i.e. the values obtained after subtracting the high level value) in the
+second column, and either the integration statistical weight (in the case of <i><span
+style='font-style:italic'>lowerNormV</span></i>) or the variance (for <i><span
+style='font-style:italic'>lowerNormW).</span></i> The SanXoT program ìCardenioî
+[1] is then used to generate merged data files and relation tables that are
+later integrated to the grouped level using ìSanXoTî and ìSanXoTSieveî (</span></font><b><span style='font-weight:bold'>Figure 10</span></b>).† </p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=452 height=522 id="Picture 115"
-src="Modules_files/image010.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=452 height=522 id="Picture 115" src="Modules/img010.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114585"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>10</span></b><b><span lang=EN-US>. The NORCOMBINE module flowchart.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114585"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>10</span></b><b><span style='font-weight:bold'>. The NORCOMBINE
+module flowchart.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The default NORCOMBINE module task table
-shows the following fields (</span><span lang=EN-US><b>Figure 11</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The default NORCOMBINE module task table shows the following
+fields (</span></font><b><span style='font-weight:bold'>Figure 11</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Sample folders</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Sample folders</span></i>
 indicates the names of the folder(s) containing the lower level data (samples)
-to be combined.</span></p>
+to be combined.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Level</span></i><span lang=EN-US> indicates
-the type of elements to be combined (e.g. peptides or proteins). </span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Level</span></i>
+indicates the type of elements to be combined (e.g. peptides or proteins). </p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Norm</span></i><span lang=EN-US> specifies
-the normalization scheme to be used in the integrations.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Norm</span></i>
+specifies the normalization scheme to be used in the integrations.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>lowerNorm</span></i><span lang=EN-US>
-specifies the type of <i>lowerNorm</i> file (see above) to be used.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>lowerNorm</span></i>
+specifies the type of <i><span style='font-style:italic'>lowerNorm</span></i>
+file (see above) to be used.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US> is the name of the folder where the grouped level data and
-statistics are saved.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Output Sample
+folder</span></i> is the name of the folder where the grouped level data and
+statistics are saved.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=467 height=89 src="Modules_files/image011.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=465 height=87 src="Modules/img011.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114601"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>11</span></b><b><span lang=EN-US>. A sample task-table in the
-NORCOMBINE module.</span></b><span lang=EN-US> In this case, the asterisk
-wildcard has been used to select multiple sample folders.</span></p>
+<p class=MsoCaption><a name="_Ref103114601"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>11</span></b><b><span style='font-weight:bold'>. A
+sample task-table in the NORCOMBINE module.</span></b> In this case, the
+asterisk wildcard has been used to select multiple sample folders.</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The NORCOMBINE module accepts the following
-additional parameters (</span><span lang=EN-US><b>Figure 12</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The NORCOMBINE module accepts the following additional parameters
+(</span></font><b><span style='font-weight:bold'>Figure 12</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Tag</span></i><span lang=EN-US> is a text
-label that indicates which elements from the lower level are integrated into
-the higher level. The tags must be specified in the third column of the
-corresponding Relation Table. This allows the user to discard elements for
-integration without needing to eliminate them from the Relation Table. Thus, if
-the label ‚Äúmarked‚Äù is used as a Tag, only the lower level elements containing
-the label marked in the third column of the lower_level2higher_level Relation table
-will be integrated. Logical operators can also be used in the Tag field to make
-complex decisions.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Tag</span></i>
+is a text label that indicates which elements from the lower level are
+integrated into the higher level. The tags must be specified in the third
+column of the corresponding Relation Table. This allows the user to discard
+elements for integration without needing to eliminate them from the Relation Table.
+Thus, if the label ìmarkedî is used as a Tag, only the lower level elements
+containing the label marked in the third column of the lower_level2higher_level
+Relation table will be integrated. Logical operators can also be used in the
+Tag field to make complex decisions.</p>
 
-<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers from
-the lower level according to an FDR&lt;1% threshold.</p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span lang=EN-GB
+style='font-size:11.0pt;line-height:107%'>By default, iSanXoT eliminates
+outliers from the lower level according to an FDR&lt;1% threshold.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
-the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
-module. </span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>For further details, read the
+Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module. </span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>FDR</span></i><span lang=EN-US> is an FDR
-threshold other than the default value (0.01, i.e. 1%) for outlier removal. If
-‚Äú0‚Äù is specified as the FDR value, then no outliers will be discarded.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>FDR</span></i> is
+an FDR threshold other than the default value (0.01, i.e. 1%) for outlier
+removal. If ì0î is specified as the FDR value, then no outliers will be
+discarded.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Var(x) sets a fixed value for the variance. The
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>Var(x) sets a fixed value for the variance. The
 default value (blank) means that the variance will be iteratively calculated
-based on the Levenberg-Marquardt algorithm.</span></p>
+based on the Levenberg-Marquardt algorithm.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
-adding more parameters to the internal programs of the module. For more details
-see <a href="#_More_params">More params</a> in the ‚ÄúSpecial Parameters‚Äù Section.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>More params</span></i>
+allows adding more parameters to the internal programs of the module. For more
+details see <a href="#_More_params">More params</a> in the ìSpecial Parametersî
+Section.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=579 height=72 id="Picture 9"
-src="Modules_files/image012.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=577 height=70 id="Picture 9" src="Modules/img012.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114615"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>12</span></b><b><span lang=EN-US>. A sample task table with advanced
-parameters in the NORCOMBINE module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114615"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>12</span></b><b><span style='font-weight:bold'>. A
+sample task table with advanced parameters in the NORCOMBINE module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_RATIOS"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>RATIOS</span></h3>
+<h3><a name="_RATIOS"></a><b><font size=5 color="#bf8f00" face=Calibri><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>RATIOS</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module prepares the data file and
-relation table required as a first step in the calculation of a ratio defined
-by the user (e.g KO vs WT). For that, the new log<sub>2</sub>-ratio is
-calculated as the difference between numerator and denominator values, whereas
-the corresponding statistical weight is assessed according to the method
-indicated by the user in the V Method filed of the RATIOS task table (</span><span lang=EN-US><b>Figure 13</b></span><span lang=EN-US> and </span><span
-lang=EN-US><b>Figure 14</b></span><span lang=EN-US>): </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>This module prepares the data file and relation table
+required as a first step in the calculation of a ratio defined by the user (e.g
+KO vs WT). For that, the new log<sub>2</sub>-ratio is calculated as the
+difference between numerator and denominator values, whereas the corresponding
+statistical weight is assessed according to the method indicated by the user in
+the V Method filed of the RATIOS task table (</span></font><b><span style='font-weight:bold'>Figure 13</span></b> and <b><span style='font-weight:bold'>Figure
+14</span></b>): </p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>max</span></i><span lang=EN-US> uses the
-maximum value between the numerator and denominator statistical weight value. </span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>max</span></i>
+uses the maximum value between the numerator and denominator statistical weight
+value. </p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>form</span></i><span lang=EN-US> uses the
-value resulting from 1/(1/Vn + 1/Vd), where Vn and Vd are the statistical
-weight value for the numerator and the denominator, respectively.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>form</span></i>
+uses the value resulting from 1/(1/Vn + 1/Vd), where Vn and Vd are the
+statistical weight value for the numerator and the denominator, respectively.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>avg</span></i><span lang=EN-US> uses the average
-value between the numerator and denominator statistical weight value.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>avg</span></i>
+uses the average value between the numerator and denominator statistical weight
+value.</p>
 
-<p class=MsoNormal style='page-break-after:avoid'><span lang=EN-US><img
-border=0 width=581 height=199 id="Picture 17" src="Modules_files/image013.png"></span></p>
+<p class=MsoNormal style='page-break-after:avoid'><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'><img border=0 width=581 height=199
+id="Picture 17" src="Modules/img013.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114679"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>13</span></b><b><span lang=EN-US>. The RATIOS module flowchart.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114679"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>13</span></b><b><span style='font-weight:bold'>. The
+RATIOS module flowchart.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The RATIOS module task table displays the
-following parameter fields (</span><span lang=EN-US><b>Figure 14</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The RATIOS module task table displays the following parameter
+fields (</span></font><b><span style='font-weight:bold'>Figure 14</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio numerator column</span></i><span
-lang=EN-US> specifies the name of the folder containing the quantitative value
-to be used as a numerator for the new log<sub>2</sub>-ratio calculation.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio numerator
+column</span></i> specifies the name of the folder containing the quantitative
+value to be used as a numerator for the new log<sub>2</sub>-ratio calculation.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio denominator column(s)</span></i><span
-lang=EN-US> specifies the name of the folder(s) containing the quantitative
-values to be used as a denominator for the new log<sub>2</sub>-ratio
-calculation. The sample folders have to be separated by comma.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio
+denominator column(s)</span></i> specifies the name of the folder(s) containing
+the quantitative values to be used as a denominator for the new log<sub>2</sub>-ratio
+calculation. The sample folders have to be separated by comma.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Level </span></i><span lang=EN-US>designates
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Level </span></i>designates
 the level (i.e. peptide, protein, gene or category) at which the ratio is to be
-calculated.</span></p>
+calculated.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US> indicates the name of the folder where the resulting log<sub>2</sub>-ratio
-and statistical weight values will be saved (e.g. KO_vs_WT).</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Output Sample
+folder</span></i> indicates the name of the folder where the resulting log<sub>2</sub>-ratio
+and statistical weight values will be saved (e.g. KO_vs_WT).</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=574 height=65 src="Modules_files/image014.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=572 height=63 src="Modules/img014.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103114687"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>14</span></b><b><span lang=EN-US>. A sample task-table in the RATIOS
-module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103114687"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>14</span></b><b><span style='font-weight:bold'>. A
+sample task-table in the RATIOS module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_SBT"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>SBT</span></h3>
+<h3><a name="_SBT"></a><b><font size=5 color="#bf8f00" face=Calibri><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>SBT</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>This module is based on the Systems Biology
-Triangle (SBT) algorithm [2], which performs an integration between the lower
-and the higher levels using the variance previously obtained in an integration
-between the lower and an intermediate level (</span><span
-lang=EN-US><b>Figure 15</b></span><span lang=EN-US>). Usually the SBT module is
-applied to carry out the protein-to-grand mean integration using the variance
-associated with the protein-to-category integration.¬†¬† </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>This module is based on the Systems Biology Triangle (SBT)
+algorithm [2], which performs an integration between the lower and the higher
+levels using the variance previously obtained in an integration between the
+lower and an intermediate level (</span></font><b><span style='font-weight:
+bold'>Figure 15</span></b>). Usually the SBT module is applied to carry out the
+protein-to-grand mean integration using the variance associated with the
+protein-to-category integration. ††</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=436 height=435 id="Picture 131"
-src="Modules_files/image015.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=436 height=435 id="Picture 131" src="Modules/img015.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103093737"></a><a name="_Ref103093681"><b><span
-lang=EN-US>Figure </span></b></a><b><span lang=EN-US>15</span></b><b><span
-lang=EN-US>. <a name="_Ref103093692">Schematic representation of the SBT
-module.</a></span></b></p>
+<p class=MsoCaption><a name="_Ref103093737"></a><a name="_Ref103093681"><b><i><font
+size=2 color="#bf8f00" face=Calibri><span style='font-size:11.0pt;font-weight:
+bold'>Figure </span></font></i></b></a><b><span
+style='font-weight:bold'>15</span></b><b><span style='font-weight:bold'>. <a
+name="_Ref103093692">Schematic representation of the SBT module.</a></span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The standard parameters to be entered in
-the SBT module task table are (</span><span lang=EN-US><b>Figure 16</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The standard parameters to be entered in the SBT module task
+table are (</span></font><b><span style='font-weight:bold'>Figure 16</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Sample folder(s)</span></i><span lang=EN-US>
-indicates the name of the folder(s) where the lower level data are located.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Sample folder(s)</span></i>
+indicates the name of the folder(s) where the lower level data are located.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Lower level</span></i><span lang=EN-US>
-indicates the name of the lower level (e.g. protein).</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Lower level</span></i>
+indicates the name of the lower level (e.g. protein).</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Intermediate level</span></i><span
-lang=EN-US> indicates the name of the intermediate level (e.g. category).</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Intermediate
+level</span></i> indicates the name of the intermediate level (e.g. category).</p>
 
-<p class=MsoNormal><span lang=EN-US>By default, the higher level is the grand
-mean of the lower level elements.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>By default, the higher level is the grand mean of the lower
+level elements.</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=292 height=66 id="Picture 13"
-src="Modules_files/image016.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=290 height=64 src="Modules/img016.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103094105"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>16</span></b><b><span lang=EN-US>. A sample task table in the SBT
-module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103094105"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>16</span></b><b><span style='font-weight:bold'>. A
+sample task table in the SBT module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>This module accepts the following
-additional parameters (</span><span lang=EN-US><b>Figure 17</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>This module accepts the following additional parameters (</span></font><b><span style='font-weight:bold'>Figure 17</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Output Sample folder</span></i><span
-lang=EN-US> indicates an alternative folder to store the resulting log<sub>2</sub>-ratio
-and statistical weight values other than ‚ÄúSample folder(s)‚Äù.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Output Sample
+folder</span></i> indicates an alternative folder to store the resulting log<sub>2</sub>-ratio
+and statistical weight values other than ìSample folder(s)î.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Lower-Higher level</span></i><span
-lang=EN-US> and <i>Int(ermediate)-Higher level </i>specify an alternative
-higher level other than the grand mean of the lower level elements.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Lower-Higher
+level</span></i> and <i><span style='font-style:italic'>Int(ermediate)-Higher
+level </span></i>specify an alternative higher level other than the grand mean
+of the lower level elements.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Low(er)-to-Int(ermediate)</span></i><span
-lang=EN-US> Tag and <i>Int(ermediate)-to-Hig(her)</i> are the text label that
-indicates which elements from the lower level are integrated into the intermediate
-level, and the intermediate level are integrated into higher level. The tags
-must be specified in the third column of the corresponding Relation Table. This
-allows the user to discard elements for integration without needing to
-eliminate them from the Relation Table. Thus, if the label ‚Äúmarked‚Äù is used as
-a Tag, only the lower level elements containing the label marked in the third
-column of the lower_level2intermediate_level and intermediate_level2higher_level
-Relation Tables will be integrated. Logical operators can also be used in the
-Tag field to make complex decisions.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Low(er)-to-Int(ermediate)</span></i>
+Tag and <i><span style='font-style:italic'>Int(ermediate)-to-Hig(her)</span></i>
+are the text label that indicates which elements from the lower level are
+integrated into the intermediate level, and the intermediate level are
+integrated into higher level. The tags must be specified in the third column of
+the corresponding Relation Table. This allows the user to discard elements for
+integration without needing to eliminate them from the Relation Table. Thus, if
+the label ìmarkedî is used as a Tag, only the lower level elements containing
+the label marked in the third column of the lower_level2intermediate_level and
+intermediate_level2higher_level Relation Tables will be integrated. Logical
+operators can also be used in the Tag field to make complex decisions.</p>
 
-<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
-from the lower level according to an FDR&lt;1% threshold.</p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span lang=EN-GB
+style='font-size:11.0pt;line-height:107%'>By default, iSanXoT eliminates
+outliers from the lower level according to an FDR&lt;1% threshold.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
-the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
-module. </span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>For further details, read the
+Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module. </span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Low(er)-to-Int(ermediate) FDR </span></i><span
-lang=EN-US>and<i> Int(ermediate)-to-Hig(her) FDR</i> determine an FDR threshold
-other than the default value (0.01, i.e. 1%) for outlier removal in the lower
-level-to-intermediate level and intermediate level-to-higher level integration,
-respectively. If ‚Äú0‚Äù is specified as the FDR value, then no outliers will be
-discarded.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Low(er)-to-Int(ermediate)
+FDR </span></i>and<i><span style='font-style:italic'> Int(ermediate)-to-Hig(her)
+FDR</span></i> determine an FDR threshold other than the default value (0.01, i.e.
+1%) for outlier removal in the lower level-to-intermediate level and
+intermediate level-to-higher level integration, respectively. If ì0î is
+specified as the FDR value, then no outliers will be discarded.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Low(er)-to-Int(ermediate) Var(x)</span></i><span
-lang=EN-US> and <i>Int(ermediate)-to-Hig(her) Var(x)</i> indicate the variance
-to be used in the lower level-to-intermediate level and intermediate level-to-higher
-level integration, respectively, as an alternative to the variance calculated
-in the lower level-to-intermediate level integration.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Low(er)-to-Int(ermediate)
+Var(x)</span></i> and <i><span style='font-style:italic'>Int(ermediate)-to-Hig(her)
+Var(x)</span></i> indicate the variance to be used in the lower level-to-intermediate
+level and intermediate level-to-higher level integration, respectively, as an
+alternative to the variance calculated in the lower level-to-intermediate level
+integration.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
-adding more parameters to the internal programs of the module. For more details
-see <a href="#_More_params">More params</a> in the ‚ÄúSpecial Parameters‚Äù
-Section.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>More params</span></i>
+allows adding more parameters to the internal programs of the module. For more
+details see <a href="#_More_params">More params</a> in the ìSpecial Parametersî
+Section.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=554 height=168 id="Picture 10"
-src="Modules_files/image017.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=554 height=168 id="Picture 10" src="Modules/img017.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103094086"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>17</span></b><b><span lang=EN-US>. A sample task table with advanced
-parameters in the SBT module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103094086"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>17</span></b><b><span style='font-weight:bold'>. A
+sample task table with advanced parameters in the SBT module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h2 align=center style='text-align:center'><a name="_Compound_modules"></a><span
-lang=EN-US>Compound modules</span></h2>
+<h2 align=center style='text-align:center'><a name="_Compound_modules"></a><b><font
+size=5 color="#bf8f00" face="Calibri Light"><span style='font-size:20.0pt;
+line-height:107%'><span style='line-height:107%'>Compound modules</span></span></font></b></h2>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The Compound modules perform a sequence of
-consecutive integrations based on the WSPP statistical model [3] and the SBT
-algorithm [2]. In addition, each module creates the initial level and calibrate
-this initial level. The WSPP-SBT and WSPPG-SBT modules create and calibrate the
-‚Äúscan‚Äù level; and the WPP-SBT and WPPG-SBT create and calibrate the ‚Äúpeptide‚Äù
-level.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The Compound modules perform a sequence of consecutive
+integrations based on the WSPP statistical model [3] and the SBT algorithm [2].
+In addition, each module creates the initial level and calibrate this initial
+level. The WSPP-SBT and WSPPG-SBT modules create and calibrate the ìscanî
+level; and the WPP-SBT and WPPG-SBT create and calibrate the ìpeptideî level.</span></font></p>
 
-<h3><span lang=EN-US style='font-family:"Calibri",sans-serif'>WSPP-SBT</span></h3>
+<h3><b><font size=5 color="#bf8f00" face=Calibri><span style='font-size:16.0pt;
+line-height:107%;font-family:"Calibri",sans-serif'><span style='line-height:
+107%'>WSPP-SBT</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The WSPP-SBT module performs the following
-integrations: scan-to-peptide, peptide-to-protein, protein-to-category, protein-to-proteinall,
-and category-to-categoryall. In addition, the SBT algorithm is used to
-calculate the variance associated to the protein-to-category integration, which
-is applied to the protein-to-proteinall integration.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The WSPP-SBT module performs the following integrations: scan-to-peptide,
+peptide-to-protein, protein-to-category, protein-to-proteinall, and category-to-categoryall.
+In addition, the SBT algorithm is used to calculate the variance associated to
+the protein-to-category integration, which is applied to the protein-to-proteinall
+integration.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The standard parameters required by the
-WSPP-SBT module are (</span><span lang=EN-US><b>Figure 18</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The standard parameters required by the WSPP-SBT module are (</span></font><b><span style='font-weight:bold'>Figure 18</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Experiment</span></i><span lang=EN-US> is the
-column header that designates which elements from the Identification file will
-be used in the starting scan-to-peptide integration.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Experiment</span></i>
+is the column header that designates which elements from the Identification
+file will be used in the starting scan-to-peptide integration.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Identifier column header</span></i><span
-lang=EN-US> is the identification file column header that unambiguously
-identifies the scans.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Identifier
+column header</span></i> is the identification file column header that
+unambiguously identifies the scans.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio numerator</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio numerator</span></i>
 specifies which identification file column header designates the quantitative
-values to be used as a numerator for the log<sub>2</sub>-ratio calculation.</span></p>
+values to be used as a numerator for the log<sub>2</sub>-ratio calculation.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio denominator</span></i><span lang=EN-US>
-specifies which identification file column header designates the quantitative
-values to be used as a denominator for the log<sub>2</sub>-ratio calculation.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio
+denominator</span></i> specifies which identification file column header
+designates the quantitative values to be used as a denominator for the log<sub>2</sub>-ratio
+calculation.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Output Sample folder: indicates the name of the
-folder where the resulting data files will be saved.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>Output Sample folder: indicates the name of the
+folder where the resulting data files will be saved.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=564 height=227 src="Modules_files/image018.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=563 height=225 src="Modules/img018.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103096252"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>18</span></b><b><span lang=EN-US>. A sample task table in the
-WSPP-SBT, WSPPG-SBT, WPP-SBT, and WPPG-SBT modules.</span></b></p>
+<p class=MsoCaption><a name="_Ref103096252"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>18</span></b><b><span style='font-weight:bold'>. A
+sample task table in the WSPP-SBT, WSPPG-SBT, WPP-SBT, and WPPG-SBT modules.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The WSPP-SBT module accepts the following
-advanced parameters (</span><span lang=EN-US><b>Figure 19</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The WSPP-SBT module accepts the following advanced parameters
+(</span></font><b><span style='font-weight:bold'>Figure 19</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>p&gt;q Tag</span></i><span lang=EN-US>, <i>p&gt;a
-Tag</i>, <i>c&gt;a Tag</i> are the text label that indicates which elements
-from the lower level (‚Äúp‚Äù and ‚Äúc‚Äù) are integrated into the higher level (‚Äúq‚Äù
-and ‚Äúa‚Äù). The tags must be specified in the third column of the corresponding Relation
-Table. This allows the user to discard elements for integration without needing
-to eliminate them from the Relation Table. Thus, if the label ‚Äúmarked‚Äù is used
-as a Tag, only the lower level elements containing the label marked¬† in the
-third column of the lower_level2higher_level Relation table will be integrated.
-Logical operators can also be used in the Tag field to make complex decisions.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>p&gt;q Tag</span></i>,
+<i><span style='font-style:italic'>p&gt;a Tag</span></i>, <i><span
+style='font-style:italic'>c&gt;a Tag</span></i> are the text label that
+indicates which elements from the lower level (ìpî and ìcî) are integrated into
+the higher level (ìqî and ìaî). The tags must be specified in the third column
+of the corresponding Relation Table. This allows the user to discard elements
+for integration without needing to eliminate them from the Relation Table.
+Thus, if the label ìmarkedî is used as a Tag, only the lower level elements
+containing the label marked† in the third column of the lower_level2higher_level
+Relation table will be integrated. Logical operators can also be used in the
+Tag field to make complex decisions.</p>
 
-<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
-from the lower level according to an FDR&lt;1% threshold.</p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span lang=EN-GB
+style='font-size:11.0pt;line-height:107%'>By default, iSanXoT eliminates
+outliers from the lower level according to an FDR&lt;1% threshold.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
-the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
-module.</span><span class=MsoCommentReference><span lang=EN-US
-style='font-size:8.0pt;line-height:107%'> </span></span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>For further details, read the
+Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.</span></font><span class=MsoCommentReference><font size=1><span
+style='font-size:8.0pt;line-height:107%'> </span></font></span></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>s&gt;p FDR</span></i><span lang=EN-US>, <i>p&gt;q
-FDR</i>, <i>q&gt;c FDR</i> establish an FDR threshold other than 0.01 (1%) for
-outlier removal in the integrations scan-to-peptide, peptide-to-protein, and
-protein-to-category, respectively. If FDR = 0 is selected, then the outliers
-are not discarded.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>s&gt;p FDR</span></i>,
+<i><span style='font-style:italic'>p&gt;q FDR</span></i>, <i><span
+style='font-style:italic'>q&gt;c FDR</span></i> establish an FDR threshold
+other than 0.01 (1%) for outlier removal in the integrations scan-to-peptide,
+peptide-to-protein, and protein-to-category, respectively. If FDR = 0 is
+selected, then the outliers are not discarded.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>s&gt;p Var(x)</span></i><span lang=EN-US>, <i>p&gt;q
-Var(x)</i>, <i>q&gt;c Var(x)</i> set a fixed value for the variance in the
-integrations scan-to-peptide, peptide-to-protein, and protein-to-category,
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>s&gt;p Var(x)</span></i>,
+<i><span style='font-style:italic'>p&gt;q Var(x)</span></i>, <i><span
+style='font-style:italic'>q&gt;c Var(x)</span></i> set a fixed value for the
+variance in the integrations scan-to-peptide, peptide-to-protein, and protein-to-category,
 respectively. By default, the variance will be iteratively calculated based on
 the Levenberg-Marquardt algorithm in the first lower level-to-higher level
-integration (</span><span lang=EN-US><b>Figure 5</b></span><span lang=EN-US>).</span></p>
+integration (<b><span style='font-weight:bold'>Figure 5</span></b>).</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
-adding more parameters to the internal programs of the module. For more details
-see <a href="#_More_params">More params</a> in the ‚ÄúSpecial Parameters‚Äù Section.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>More params</span></i>
+allows adding more parameters to the internal programs of the module. For more
+details see <a href="#_More_params">More params</a> in the ìSpecial Parametersî
+Section.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=567 height=99 id="Picture 23"
-src="Modules_files/image019.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=567 height=99 id="Picture 23" src="Modules/img019.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103096290"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>19</span></b><b><span lang=EN-US>. Task-Table with advanced
-parameters in the WSPP-SBT module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103096290"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>19</span></b><b><span style='font-weight:bold'>.
+Task-Table with advanced parameters in the WSPP-SBT module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><span lang=EN-US style='font-family:"Calibri",sans-serif'>WSPPG-SBT</span></h3>
+<h3><b><font size=5 color="#bf8f00" face=Calibri><span style='font-size:16.0pt;
+line-height:107%;font-family:"Calibri",sans-serif'><span style='line-height:
+107%'>WSPPG-SBT</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The WSPPG-SBT module performs the following
-integrations: scan-to-peptide, peptide-to-protein, protein-to-gene, gene-to-category,
-gene-to-geneall, and category-to-categoryall. In addition, the SBT algorithm is
-used to calculate the variance associated to the gen-to-category integration,
-which is applied to the gen-to-geneall integration.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The WSPPG-SBT module performs the following integrations:
+scan-to-peptide, peptide-to-protein, protein-to-gene, gene-to-category, gene-to-geneall,
+and category-to-categoryall. In addition, the SBT algorithm is used to
+calculate the variance associated to the gen-to-category integration, which is
+applied to the gen-to-geneall integration.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The standard parameters required by the
-WSPPG-SBT module are (</span><span lang=EN-US><b>Figure 18</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The standard parameters required by the WSPPG-SBT module are
+(</span></font><b><span style='font-weight:bold'>Figure 18</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Experiment</span></i><span lang=EN-US> is the
-column header that designates which elements from the Identification file will
-be used in the starting scan-to-peptide integration.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Experiment</span></i>
+is the column header that designates which elements from the Identification
+file will be used in the starting scan-to-peptide integration.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Identifier column header</span></i><span
-lang=EN-US> is the identification file column header that unambiguously
-identifies the scans.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Identifier
+column header</span></i> is the identification file column header that
+unambiguously identifies the scans.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio numerator</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio numerator</span></i>
 specifies which identification file column header designates the quantitative
-values to be used as a numerator for the log<sub>2</sub>-ratio calculation.</span></p>
+values to be used as a numerator for the log<sub>2</sub>-ratio calculation.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio denominator</span></i><span lang=EN-US>
-specifies which identification file column header designates the quantitative
-values to be used as a denominator for the log<sub>2</sub>-ratio calculation.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio
+denominator</span></i> specifies which identification file column header
+designates the quantitative values to be used as a denominator for the log<sub>2</sub>-ratio
+calculation.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Output Sample folder: indicates the name of the
-folder where the resulting data files will be saved.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>Output Sample folder: indicates the name of the
+folder where the resulting data files will be saved.</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The WSPPG-SBT module accepts the following
-advanced parameters (</span><span lang=EN-US><b>Figure 20</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The WSPPG-SBT module accepts the following advanced
+parameters (</span></font><b><span style='font-weight:bold'>Figure 20</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>p&gt;q Tag</span></i><span lang=EN-US>, <i>q&gt;g
-Tag</i>, <i>p&gt;a Tag</i>, <i>c&gt;a Tag</i> are the text label that indicates
-which elements from the lower level (‚Äúp‚Äù, ‚Äúq‚Äù and ‚Äúc‚Äù) are integrated into the higher
-level (‚Äúq‚Äù, ‚Äúg‚Äù and ‚Äúa‚Äù). The tags must be specified in the third column of the
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>p&gt;q Tag</span></i>,
+<i><span style='font-style:italic'>q&gt;g Tag</span></i>, <i><span
+style='font-style:italic'>p&gt;a Tag</span></i>, <i><span style='font-style:
+italic'>c&gt;a Tag</span></i> are the text label that indicates which elements
+from the lower level (ìpî, ìqî and ìcî) are integrated into the higher level
+(ìqî, ìgî and ìaî). The tags must be specified in the third column of the
 corresponding Relation Table. This allows the user to discard elements for
 integration without needing to eliminate them from the Relation Table. Thus, if
-the label ‚Äúmarked‚Äù is used as a Tag, only the lower level elements containing
+the label ìmarkedî is used as a Tag, only the lower level elements containing
 the label marked in the third column of the lower_level2higher_level Relation table
 will be integrated. Logical operators can also be used in the Tag field to make
-complex decisions.</span></p>
+complex decisions.</p>
 
-<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
-from the lower level according to an FDR&lt;1% threshold.</p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span lang=EN-GB
+style='font-size:11.0pt;line-height:107%'>By default, iSanXoT eliminates
+outliers from the lower level according to an FDR&lt;1% threshold.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
-the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
-module.</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>For further details, read the
+Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>s&gt;p FDR</span></i><span lang=EN-US>, <i>p&gt;q
-FDR</i>, <i>q&gt;g FDR</i>, <i>g&gt;c FDR</i> establish an FDR threshold other
-than 0.01 (1%) for outlier removal in the following integrations: scan-to-peptide,
-peptide-to-protein, protein-to-gene, and gene-to-category, respectively. If FDR
-= 0 is selected, then the outliers are not discarded.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>s&gt;p FDR</span></i>,
+<i><span style='font-style:italic'>p&gt;q FDR</span></i>, <i><span
+style='font-style:italic'>q&gt;g FDR</span></i>, <i><span style='font-style:
+italic'>g&gt;c FDR</span></i> establish an FDR threshold other than 0.01 (1%)
+for outlier removal in the following integrations: scan-to-peptide, peptide-to-protein,
+protein-to-gene, and gene-to-category, respectively. If FDR = 0 is selected,
+then the outliers are not discarded.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>s&gt;p Var(x)</span></i><span lang=EN-US>, <i>p&gt;q
-Var(x)</i>, <i>q&gt;g Var(x)</i>, <i>g&gt;c Var(x)</i> set a fixed value for
-the variance in the integrations: scan-to-peptide, peptide-to-protein, protein-to-gene,
-and gene-to-category, respectively. By default, the variance will be
-iteratively calculated based on the Levenberg-Marquardt algorithm in the first
-lower level-to-higher level integration (</span><span
-lang=EN-US><b>Figure 5</b></span><span lang=EN-US>).</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>s&gt;p Var(x)</span></i>,
+<i><span style='font-style:italic'>p&gt;q Var(x)</span></i>, <i><span
+style='font-style:italic'>q&gt;g Var(x)</span></i>, <i><span style='font-style:
+italic'>g&gt;c Var(x)</span></i> set a fixed value for the variance in the
+integrations: scan-to-peptide, peptide-to-protein, protein-to-gene, and gene-to-category,
+respectively. By default, the variance will be iteratively calculated based on
+the Levenberg-Marquardt algorithm in the first lower level-to-higher level
+integration (<b><span style='font-weight:bold'>Figure 5</span></b>).</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
-adding more parameters to the internal programs of the module. For more details
-see <a href="#_More_params">More params</a> in the ‚ÄúSpecial Parameters‚Äù
-Section.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>More params</span></i>
+allows adding more parameters to the internal programs of the module. For more
+details see <a href="#_More_params">More params</a> in the ìSpecial Parametersî
+Section.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=567 height=54 id="Picture 24"
-src="Modules_files/image020.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=567 height=54 id="Picture 24" src="Modules/img020.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103096474"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>20</span></b><b><span lang=EN-US>. Task-table with advanced
-parameters in the WSPPG-SBT module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103096474"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>20</span></b><b><span style='font-weight:bold'>.
+Task-table with advanced parameters in the WSPPG-SBT module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><span lang=EN-US style='font-family:"Calibri",sans-serif'>WPP-SBT</span></h3>
+<h3><b><font size=5 color="#bf8f00" face=Calibri><span style='font-size:16.0pt;
+line-height:107%;font-family:"Calibri",sans-serif'><span style='line-height:
+107%'>WPP-SBT</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The WPP-SBT module performs the
-integrations peptide-to-protein, protein-to-category, protein-to-proteinall and
-category-to-categoryall. In addition, the SBT algorithm is used to calculate
-the variance associated to the protein-to-category integration, which is
-applied to the protein-to-proteinall integration.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The WPP-SBT module performs the integrations peptide-to-protein,
+protein-to-category, protein-to-proteinall and category-to-categoryall. In
+addition, the SBT algorithm is used to calculate the variance associated to the
+protein-to-category integration, which is applied to the protein-to-proteinall
+integration.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The standard parameters required by the
-WPP-SBT module are (</span><span lang=EN-US><b>Figure 18</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The standard parameters required by the WPP-SBT module are (</span></font><b><span style='font-weight:bold'>Figure 18</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Experiment</span></i><span lang=EN-US> is the
-column header that designates which elements from the Identification file will
-be used in the starting scan-to-peptide integration.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Experiment</span></i>
+is the column header that designates which elements from the Identification
+file will be used in the starting scan-to-peptide integration.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Identifier column header</span></i><span
-lang=EN-US> is the identification file column header that unambiguously
-identifies the scans.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Identifier
+column header</span></i> is the identification file column header that
+unambiguously identifies the scans.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio numerator</span></i><span lang=EN-US> specifies
-which identification file column header designates the quantitative values to
-be used as a numerator for the log<sub>2</sub>-ratio calculation.</span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio denominator</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio numerator</span></i>
 specifies which identification file column header designates the quantitative
-values to be used as a denominator for the log<sub>2</sub>-ratio calculation.</span></p>
+values to be used as a numerator for the log<sub>2</sub>-ratio calculation.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Output Sample folder: indicates the name of the
-folder where the resulting data files will be saved.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio
+denominator</span></i> specifies which identification file column header
+designates the quantitative values to be used as a denominator for the log<sub>2</sub>-ratio
+calculation.</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>Output Sample folder: indicates the name of the
+folder where the resulting data files will be saved.</p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The WPP-SBT module accepts the following
-advanced parameters (</span><span lang=EN-US><b>Figure 21</b></span><span
-lang=EN-US>):</span></p>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>p&gt;q Tag</span></i><span lang=EN-US>, <i>p&gt;a
-Tag</i>, <i>c&gt;a Tag</i> are the text label that indicates which elements
-from the lower level (‚Äúp‚Äù and ‚Äúc‚Äù) are integrated into the higher level (‚Äúq‚Äù
-and ‚Äúa‚Äù). The tags must be specified in the third column of the corresponding Relation
-Table. This allows the user to discard elements for integration without needing
-to eliminate them from the Relation Table. Thus, if the label ‚Äúmarked‚Äù is used
-as a Tag, only the lower level elements containing the label marked in the
-third column of the lower_level2higher_level Relation Table will be integrated.
-Logical operators can also be used in the Tag field to make complex decisions.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The WPP-SBT module accepts the following advanced parameters
+(</span></font><b><span style='font-weight:bold'>Figure 21</span></b>):</p>
 
-<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
-from the lower level according to an FDR&lt;1% threshold.</p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>p&gt;q Tag</span></i>,
+<i><span style='font-style:italic'>p&gt;a Tag</span></i>, <i><span
+style='font-style:italic'>c&gt;a Tag</span></i> are the text label that
+indicates which elements from the lower level (ìpî and ìcî) are integrated into
+the higher level (ìqî and ìaî). The tags must be specified in the third column
+of the corresponding Relation Table. This allows the user to discard elements
+for integration without needing to eliminate them from the Relation Table.
+Thus, if the label ìmarkedî is used as a Tag, only the lower level elements
+containing the label marked in the third column of the lower_level2higher_level
+Relation Table will be integrated. Logical operators can also be used in the
+Tag field to make complex decisions.</p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
-the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
-module.</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span lang=EN-GB
+style='font-size:11.0pt;line-height:107%'>By default, iSanXoT eliminates
+outliers from the lower level according to an FDR&lt;1% threshold.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>p&gt;q FDR</span></i><span lang=EN-US>, <i>q&gt;c
-FDR</i> establish an FDR threshold other than 0.01 (1%) for outlier removal in
-the peptide-to-protein and protein-to-category integrations, respectively. If
-FDR = 0 is selected, then the outliers are not discarded.</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>For further details, read the
+Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>p&gt;q Var(x)</span></i><span lang=EN-US>, <i>q&gt;c
-Var(x)</i> set a fixed value for the variance in the peptide-to-protein and
-protein-to-category integrations, respectively. By default, the variance will
-be iteratively calculated based on the Levenberg-Marquardt algorithm in the
-first lower level-to-higher level integration (</span><span
-lang=EN-US><b>Figure 5</b></span><span lang=EN-US>).</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>p&gt;q FDR</span></i>,
+<i><span style='font-style:italic'>q&gt;c FDR</span></i> establish an FDR
+threshold other than 0.01 (1%) for outlier removal in the peptide-to-protein
+and protein-to-category integrations, respectively. If FDR = 0 is selected,
+then the outliers are not discarded.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
-adding more parameters to the internal programs of the module. For more details
-see <a href="#_More_params">More params</a> in the ‚ÄúSpecial Parameters‚Äù
-Section.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>p&gt;q Var(x)</span></i>,
+<i><span style='font-style:italic'>q&gt;c Var(x)</span></i> set a fixed value
+for the variance in the peptide-to-protein and protein-to-category
+integrations, respectively. By default, the variance will be iteratively
+calculated based on the Levenberg-Marquardt algorithm in the first lower level-to-higher
+level integration (<b><span style='font-weight:bold'>Figure 5</span></b>).</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=482 height=78 id="Picture 29"
-src="Modules_files/image021.png"></span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>More params</span></i>
+allows adding more parameters to the internal programs of the module. For more
+details see <a href="#_More_params">More params</a> in the ìSpecial Parametersî
+Section.</p>
 
-<p class=MsoCaption><a name="_Ref103096698"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>21</span></b><b><span lang=EN-US>. Task-table with advanced
-parameters in the WPP-SBT module.</span></b></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=482 height=78 id="Picture 29" src="Modules/img021.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoCaption><a name="_Ref103096698"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>21</span></b><b><span style='font-weight:bold'>.
+Task-table with advanced parameters in the WPP-SBT module.</span></b></p>
 
-<h3><span lang=EN-US style='font-family:"Calibri",sans-serif'>WPPG-SBT</span></h3>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The WPPG-SBT module performs the
-integrations peptide-to-protein, protein-to-gene, gene-to-category, gene-to-geneall,
-and category-to-categoryall. In addition, the SBT algorithm is used to
-calculate the variance associated to the gene-to-category integration, which is
-applied to the gene-to-geneall integration.</span></p>
+<h3><b><font size=5 color="#bf8f00" face=Calibri><span style='font-size:16.0pt;
+line-height:107%;font-family:"Calibri",sans-serif'><span style='line-height:
+107%'>WPPG-SBT</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The WPPG-SBT module performs the integrations peptide-to-protein,
+protein-to-gene, gene-to-category, gene-to-geneall, and category-to-categoryall.
+In addition, the SBT algorithm is used to calculate the variance associated to
+the gene-to-category integration, which is applied to the gene-to-geneall
+integration.</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The standard parameters required by the
-WPPG-SBT module are (</span><span lang=EN-US><b>Figure 18</b></span><span
-lang=EN-US>):</span></p>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The standard parameters required by the WPPG-SBT module are (</span></font><b><span style='font-weight:bold'>Figure 18</span></b>):</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Experiment</span></i><span lang=EN-US> is the
-column header that designates which elements from the Identification file will
-be used in the starting scan-to-peptide integration.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Identifier column header</span></i><span
-lang=EN-US> is the identification file column header that unambiguously
-identifies the scans.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Experiment</span></i>
+is the column header that designates which elements from the Identification
+file will be used in the starting scan-to-peptide integration.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio numerator</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Identifier
+column header</span></i> is the identification file column header that
+unambiguously identifies the scans.</p>
+
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio numerator</span></i>
 specifies which identification file column header designates the quantitative
-values to be used as a numerator for the log<sub>2</sub>-ratio calculation.</span></p>
+values to be used as a numerator for the log<sub>2</sub>-ratio calculation.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Ratio denominator</span></i><span lang=EN-US>
-specifies which identification file column header designates the quantitative
-values to be used as a denominator for the log<sub>2</sub>-ratio calculation.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Ratio
+denominator</span></i> specifies which identification file column header
+designates the quantitative values to be used as a denominator for the log<sub>2</sub>-ratio
+calculation.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Output Sample folder: indicates the name of the
-folder where the resulting data files will be saved.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>Output Sample folder: indicates the name of the
+folder where the resulting data files will be saved.</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The WPPG-SBT module accepts the following
-advanced parameters (</span><span lang=EN-US><b>Figure 22</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The WPPG-SBT module accepts the following advanced parameters
+(</span></font><b><span style='font-weight:bold'>Figure 22</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>p&gt;q Tag</span></i><span lang=EN-US>, <i>q&gt;g
-Tag, p&gt;a Tag, q&gt;a Tag,</i> <i>c&gt;a Tag</i> are the text label that
-indicates which elements from the lower level (‚Äúp‚Äù, ‚Äúq‚Äù and ‚Äúc‚Äù) are integrated
-into the higher level (‚Äúq‚Äù, ‚Äúg‚Äù and ‚Äúa‚Äù). The tags must be specified in the
-third column of the corresponding Relation Table. This allows the user to
-discard elements for integration without needing to eliminate them from the Relation
-Table. Thus, if the label ‚Äúmarked‚Äù is used as a Tag, only the lower level
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>p&gt;q Tag</span></i>,
+<i><span style='font-style:italic'>q&gt;g Tag, p&gt;a Tag, q&gt;a Tag,</span></i>
+<i><span style='font-style:italic'>c&gt;a Tag</span></i> are the text label
+that indicates which elements from the lower level (ìpî, ìqî and ìcî) are
+integrated into the higher level (ìqî, ìgî and ìaî). The tags must be specified
+in the third column of the corresponding Relation Table. This allows the user
+to discard elements for integration without needing to eliminate them from the Relation
+Table. Thus, if the label ìmarkedî is used as a Tag, only the lower level
 elements containing the label marked in the third column of the lower_level2higher_level
 Relation table will be integrated. Logical operators can also be used in the
-Tag field to make complex decisions.</span></p>
+Tag field to make complex decisions.</p>
 
-<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
-from the lower level according to an FDR&lt;1% threshold.</p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span lang=EN-GB
+style='font-size:11.0pt;line-height:107%'>By default, iSanXoT eliminates
+outliers from the lower level according to an FDR&lt;1% threshold.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
-the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
-module.</span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>For further details, read the
+Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>p&gt;q FDR, q&gt;g FDR</span></i><span
-lang=EN-US>, <i>g&gt;c FDR</i> establish an FDR threshold other than 0.01 (1%)
-for outlier removal in the integrations peptide-to-protein, protein-to-gene,
-and gene-to-category, respectively. If FDR = 0 is selected, then the outliers
-are not discarded.</span></p>
-
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>p&gt;q Var(x)</span></i><span lang=EN-US>, <i>q&gt;g
-Var(x), g&gt;c Var(x)</i> set a fixed value for the variance in the
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>p&gt;q FDR,
+q&gt;g FDR</span></i>, <i><span style='font-style:italic'>g&gt;c FDR</span></i>
+establish an FDR threshold other than 0.01 (1%) for outlier removal in the
 integrations peptide-to-protein, protein-to-gene, and gene-to-category,
-respectively. By default, the variance will be iteratively calculated based on
-the Levenberg-Marquardt algorithm in the first lower level-to-higher level
-integration (</span><span lang=EN-US><b>Figure 5</b></span><span lang=EN-US>).</span></p>
+respectively. If FDR = 0 is selected, then the outliers are not discarded.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>More params</span></i><span lang=EN-US> allows
-adding more parameters to the internal programs of the module. For more details
-see <a href="#_More_params">More params</a> in the ‚ÄúSpecial Parameters‚Äù
-Section.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>p&gt;q Var(x)</span></i>,
+<i><span style='font-style:italic'>q&gt;g Var(x), g&gt;c Var(x)</span></i> set
+a fixed value for the variance in the integrations peptide-to-protein, protein-to-gene,
+and gene-to-category, respectively. By default, the variance will be
+iteratively calculated based on the Levenberg-Marquardt algorithm in the first
+lower level-to-higher level integration (<b><span style='font-weight:bold'>Figure
+5</span></b>).</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=567 height=63 id="Picture 47"
-src="Modules_files/image022.png"></span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>More params</span></i>
+allows adding more parameters to the internal programs of the module. For more
+details see <a href="#_More_params">More params</a> in the ìSpecial Parametersî
+Section.</p>
 
-<p class=MsoCaption><a name="_Ref103097509"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>22</span></b><b><span lang=EN-US>. Task-table with advanced
-parameters in the WPPG-SBT module.</span></b></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=567 height=63 id="Picture 47" src="Modules/img022.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoCaption><a name="_Ref103097509"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>22</span></b><b><span style='font-weight:bold'>.
+Task-table with advanced parameters in the WPPG-SBT module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
 <h2 align=center style='text-align:center'><a name="_Report_modules"></a><a
-name="_Reports_modules"></a><span lang=EN-US>Reports modules</span></h2>
+name="_Reports_modules"></a><b><font size=5 color="#bf8f00" face="Calibri Light"><span
+style='font-size:20.0pt;line-height:107%'><span style='line-height:107%'>Reports
+modules</span></span></font></b></h2>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_REPORT"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>REPORT</span></h3>
+<h3><a name="_REPORT"></a><b><font size=5 color="#bf8f00" face=Calibri><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>REPORT</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The REPORT module allows the collection of
-the statistical variables (n, tags, Xinf, Vinf, Xsup, Vsup, Z, and FDR) from
-the different integrations performed into result tables. </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The REPORT module allows the collection of the statistical variables
+(n, tags, Xinf, Vinf, Xsup, Vsup, Z, and FDR) from the different integrations
+performed into result tables. </span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The standard parameters showing in the
-REPORT task table are (</span><span lang=EN-US><b>Figure 23</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The standard parameters showing in the REPORT task table are
+(</span></font><b><span style='font-weight:bold'>Figure 23</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Sample folder(s)</span></i><span lang=EN-US>
-indicates the name(s) of the folder(s) where the values of the statistical
-variables to be retrieved are located.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Sample folder(s)</span></i>
+indicates the name(s) of the folder(s) where the values of the statistical variables
+to be retrieved are located.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Lower level</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Lower level</span></i>
 indicates the starting level (i.e. peptide, protein, or category) for the
-integration whose statistical variables are to be reported.</span></p>
+integration whose statistical variables are to be reported.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Higher level</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Higher level</span></i>
 indicates the ending level for the integration whose statistical variables are
-to be reported.</span></p>
+to be reported.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Reported vars</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Reported vars</span></i>
 specifies which statistical variables will be reported. The available variables
-are n, tags, Xinf, Vinf, Xsup, Vsup, Z, FDR, X‚Äôinf and Winf.</span></p>
+are n, tags, Xinf, Vinf, Xsup, Vsup, Z, FDR, Xíinf and Winf.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Output report</span></i><span lang=EN-US> is
-the report filename (without extension).</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Output report</span></i>
+is the report filename (without extension).</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=535 height=318 id="Picture 3"
-src="Modules_files/image023.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=533 height=316 id="Picture 3" src="Modules/img023.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103115700"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>23</span></b><b><span lang=EN-US>. A sample task table in the REPORT
-module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103115700"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>23</span></b><b><span style='font-weight:bold'>. A
+sample task table in the REPORT module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>For instance, the first row of the task
-table shown in </span><span lang=EN-US><b>Figure 23</b></span><span lang=EN-US>
-prompts the REPORT module to read the variable ‚Äún‚Äù from the <i>scan2peptide_outStats.tsv</i>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>For instance, the first row of the task table shown in </span></font><b><span style='font-weight:bold'>Figure 23</span></b> prompts the REPORT module to
+read the variable ìnî from the <i><span style='font-style:italic'>scan2peptide_outStats.tsv</span></i>
 file that contains the statistical outcome from the scan-to-peptide integration
-(the asterisk wildcard character in <i>Sample folder(s)</i> causes REPORT to
-retrieve the ‚Äún‚Äù variable from every sample). These ‚Äún‚Äù values are written to a
-report file named ‚ÄúNscan_pep‚Äù that is stored in the project ‚Äúreports‚Äù folder.</span></p>
+(the asterisk wildcard character in <i><span style='font-style:italic'>Sample
+folder(s)</span></i> causes REPORT to retrieve the ìnî variable from every
+sample). These ìnî values are written to a report file named ìNscan_pepî that
+is stored in the project ìreportsî folder.</p>
 
-<p class=MsoNormal><span lang=EN-US>The second row instructs the module to read
-the variables ‚ÄúXinf‚Äù, ‚ÄúZ‚Äù and ‚ÄúFDR‚Äù from the statistical outcome of the peptide-to-protein
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The second row instructs the module to read the variables ìXinfî,
+ìZî and ìFDRî from the statistical outcome of the peptide-to-protein
 integration (once again for every sample). These values are written to a report
-file named ‚ÄúNscan_Normpep_prot_XZ‚Äù.</span></p>
+file named ìNscan_Normpep_prot_XZî.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The REPORT module accepts the following
-advanced parameters (</span><span lang=EN-US><b>Figure 24</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The REPORT module accepts the following advanced parameters (</span></font><b><span style='font-weight:bold'>Figure 24</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Level names to show</span></i><span
-lang=EN-US> allows the user to restrict the elements to be written to the <i>Output
-report</i> to those from the <i>Lower level</i> or the <i>Higher level</i>.
-Both levels are used by default.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Level names to
+show</span></i> allows the user to restrict the elements to be written to the <i><span
+style='font-style:italic'>Output report</span></i> to those from the <i><span
+style='font-style:italic'>Lower level</span></i> or the <i><span
+style='font-style:italic'>Higher level</span></i>. Both levels are used by default.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Merge with report</span></i><span lang=EN-US>
-designates the file whose <i>Reported vars</i> will be incorporated into the <i>Output
-report</i> after intersection with the latter file.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Merge with
+report</span></i> designates the file whose <i><span style='font-style:italic'>Reported
+vars</span></i> will be incorporated into the <i><span style='font-style:italic'>Output
+report</span></i> after intersection with the latter file.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Add columns from relation table</span></i><span
-lang=EN-US> appends <i>Lower level</i> elements, extracted from the relation table
-designated, to the <i>Output report</i>. It is possible to indicate multiple
-relation tables separated by a comma.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Add columns from
+relation table</span></i> appends <i><span style='font-style:italic'>Lower
+level</span></i> elements, extracted from the relation table designated, to the
+<i><span style='font-style:italic'>Output report</span></i>. It is possible to indicate
+multiple relation tables separated by a comma.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Filter</span></i><span lang=EN-US> allows to
-filter the data to be transferred to the <i>Output report</i> based on the <i>Reported
-vars</i> (n, Z, FDR, etc.). For more details, see <a href="#_Filter_(for_REPORT">Filter</a>
-in the ‚ÄúSpecial Parameters‚Äù Section.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Filter</span></i>
+allows to filter the data to be transferred to the <i><span style='font-style:
+italic'>Output report</span></i> based on the <i><span style='font-style:italic'>Reported
+vars</span></i> (n, Z, FDR, etc.). For more details, see <a
+href="#_Filter_(for_REPORT">Filter</a> in the ìSpecial Parametersî Section.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=579 height=261 id="Picture 4"
-src="Modules_files/image024.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=577 height=259 id="Picture 4" src="Modules/img024.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103116151"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>24</span></b><b><span lang=EN-US>. A sample task-table with advanced
-parameters in the REPORT module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103116151"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>24</span></b><b><span style='font-weight:bold'>. A
+sample task-table with advanced parameters in the REPORT module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The reports indicated under <i>Output
-report</i> and <i>Merge with report</i> are merged according to the column
-header that they share. Thus, the REPORT task table shown in </span><span lang=EN-US><b>Figure 25</b></span><span lang=EN-US> will cause the module to
-incorporate the number of scans per peptide, displayed in the report
-‚ÄúNscan_pep‚Äù, to the report ‚ÄúNscan_Normpep_prot_XZ‚Äù, as these two reports share
-the lower level elements showing under the ‚Äúpeptide‚Äù header.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The reports indicated under <i><span style='font-style:italic'>Output
+report</span></i> and <i><span style='font-style:italic'>Merge with report</span></i>
+are merged according to the column header that they share. Thus, the REPORT
+task table shown in </span></font><b><span style='font-weight:bold'>Figure 25</span></b>
+will cause the module to incorporate the number of scans per peptide, displayed
+in the report ìNscan_pepî, to the report ìNscan_Normpep_prot_XZî, as these two
+reports share the lower level elements showing under the ìpeptideî header.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=588 height=144 id="Picture 26"
-src="Modules_files/image025.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=588 height=144 id="Picture 26" src="Modules/img025.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103116369"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>25</span></b><b><span lang=EN-US>. Report merging in the REPORT
-module.</span></b><span lang=EN-US> The first task table row creates a report
-file (‚ÄúNscan_pep‚Äù) with the (n)umber of scans per peptide. The second row
-creates a report file called ‚ÄúNscan_Normpep_prot_XZ‚Äù that contains, apart from
-the variables ‚ÄúXinf‚Äù, ‚ÄúZ‚Äù, and ‚ÄúFDR‚Äù coming from the peptide-to-protein
-integration, the (n)umber of scans per peptide previously stored in the
-‚ÄúNscan_pep‚Äù report, as these two reports share the lower level elements showing
-under the ‚Äúpeptide‚Äù header.</span></p>
+<p class=MsoCaption><a name="_Ref103116369"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>25</span></b><b><span style='font-weight:bold'>. Report
+merging in the REPORT module.</span></b> The first task table row creates a
+report file (ìNscan_pepî) with the (n)umber of scans per peptide. The second
+row creates a report file called ìNscan_Normpep_prot_XZî that contains, apart
+from the variables ìXinfî, ìZî, and ìFDRî coming from the peptide-to-protein
+integration, the (n)umber of scans per peptide previously stored in the ìNscan_pepî
+report, as these two reports share the lower level elements showing under the
+ìpeptideî header.</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>In addition, it is possible to incorporate
-additional data from one or more relation tables into the reports (</span><span lang=EN-US><b>Figure 26</b></span><span lang=EN-US>). When a given Relation Table
-is indicated under <i>Add columns from relation table</i>, the REPORT module
-will first attempt to incorporate to the <i>Output report</i>
-(‚ÄúNpep_Quanprot_cat‚Äù in the example) the elements related to the <i>Lower level</i>
-(‚Äúprotein‚Äù in this case) elements in the relation table. If the <i>Lower level</i>
-elements are missing in the relation table, then REPORT will try to incorporate
-the elements related to the Higher level (‚Äúcategory‚Äù in this case) instead. If
-neither the <i>Lower level</i> nor the <i>Higher level</i> can be found in the
-relation table, then no action is performed. </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>In addition, it is possible to incorporate additional data
+from one or more relation tables into the reports (</span></font><b><span style='font-weight:bold'>Figure 26</span></b>). When a given Relation Table
+is indicated under <i><span style='font-style:italic'>Add columns from relation
+table</span></i>, the REPORT module will first attempt to incorporate to the <i><span
+style='font-style:italic'>Output report</span></i> (ìNpep_Quanprot_catî in the
+example) the elements related to the <i><span style='font-style:italic'>Lower
+level</span></i> (ìproteinî in this case) elements in the relation table. If
+the <i><span style='font-style:italic'>Lower level</span></i> elements are
+missing in the relation table, then REPORT will try to incorporate the elements
+related to the Higher level (ìcategoryî in this case) instead. If neither the <i><span
+style='font-style:italic'>Lower level</span></i> nor the <i><span
+style='font-style:italic'>Higher level</span></i> can be found in the relation
+table, then no action is performed. </p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=597 height=94 id="Picture 27"
-src="Modules_files/image026.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=597 height=94 id="Picture 27" src="Modules/img026.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103116417"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>26</span></b><b><span lang=EN-US>. Adding data from relation tables
-into the report files. </span></b><span lang=EN-US>The relation table
-‚Äúprotein2gene‚Äù contains a column with protein identifiers under the ‚Äúprotein‚Äù
-header and another column with the corresponding gene name under the ‚Äúgene‚Äù
-header, whereas the relation table ‚Äúprotein2description‚Äù contains, apart from
-the ‚Äúprotein‚Äù elements, a column with the corresponding protein description.
-The first task table row will prompt REPORT to incorporate the gene names and
-protein descriptions contained in the relation tables to the report file
-‚ÄúNpep_Quanprot_cat‚Äù report file, as ‚Äúprotein‚Äù is the </span><span lang=EN-US
-style='font-style:normal'>Lower level</span><span lang=EN-US> they all three
-shares.</span></p>
+<p class=MsoCaption><a name="_Ref103116417"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>26</span></b><b><span style='font-weight:bold'>. Adding
+data from relation tables into the report files. </span></b>The relation table ìprotein2geneî
+contains a column with protein identifiers under the ìproteinî header and
+another column with the corresponding gene name under the ìgeneî header,
+whereas the relation table ìprotein2descriptionî contains, apart from the
+ìproteinî elements, a column with the corresponding protein description. The
+first task table row will prompt REPORT to incorporate the gene names and
+protein descriptions contained in the relation tables to the report file ìNpep_Quanprot_catî
+report file, as ìproteinî is the <span style='font-style:normal'>Lower level</span>
+they all three shares.</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>Finally, the report data can be filtered
-performing logical operations with the <i>Reported vars</i> in the <i>Filter</i>
-field. For instance, in the report task table displayed in </span><span lang=EN-US><b>Figure 27</b></span><span lang=EN-US>:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>Finally, the report data can be filtered performing logical
+operations with the <i><span style='font-style:italic'>Reported vars</span></i>
+in the <i><span style='font-style:italic'>Filter</span></i> field. For
+instance, in the report task table displayed in </span></font><b><span style='font-weight:bold'>Figure 27</span></b>:</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>n_protein2category &lt;= 100, filters out from
-the report the variables Z and FDR for the category-to-categoryall integration
-when the (n)umber of proteins per category is greater than 100.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>n_protein2category &lt;= 100, filters out from the
+report the variables Z and FDR for the category-to-categoryall integration when
+the (n)umber of proteins per category is greater than 100.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>n_protein2category &gt;= 5 &amp;
-n_protein2category &lt;= 100 retrieves the variables Z and FDR for the category-to-categoryall
-integration when the (n)umber of proteins per category is in the [5, 100]
-range.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>n_protein2category &gt;= 5 &amp; n_protein2category
+&lt;= 100 retrieves the variables Z and FDR for the category-to-categoryall
+integration when the (n)umber of proteins per category is in the [5, 100] range.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>KO_vs_WT@FDR_category2categoryall &lt; 0.05,
-retrieves the variables Z and FDR for the category-to-categoryall integration
-provided that the FDR corresponding to the ‚ÄúKO_vs_WT‚Äù samples is less than
-0.05.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font>KO_vs_WT@FDR_category2categoryall &lt; 0.05,
+retrieves the variables Z and FDR for the category-to-categoryall integration provided
+that the FDR corresponding to the ìKO_vs_WTî samples is less than 0.05.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=590 height=89 id="Picture 32"
-src="Modules_files/image027.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=590 height=89 id="Picture 32" src="Modules/img027.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103116468"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>27</span></b><b><span lang=EN-US>. Filtering the report data.</span></b></p>
+<p class=MsoCaption><a name="_Ref103116468"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>27</span></b><b><span style='font-weight:bold'>.
+Filtering the report data.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The compound variables shown in the <i>Filter</i>
-field on </span><span lang=EN-US><b>Figure 27</b></span><span lang=EN-US> follow
-the structure <i>Reported var</i>_<i>integration</i>, like
-‚Äún_protein2category‚Äù. Such filter applies to all samples. </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The compound variables shown in the <i><span
+style='font-style:italic'>Filter</span></i> field on </span></font><b><span style='font-weight:bold'>Figure 27</span></b> follow the structure <i><span
+style='font-style:italic'>Reported var</span></i>_<i><span style='font-style:
+italic'>integration</span></i>, like ìn_protein2categoryî. Such filter applies
+to all samples. </p>
 
-<p class=MsoNormal><span lang=EN-US>However, the filter
-‚ÄúKO_vs_WT@FDR_category2categoryall‚Äù is applied based on the variable ‚ÄúFDR‚Äù from
-the category-to-categoryall integration, but only to the ‚ÄúKO_vs_WT‚Äù sample.
-Moreover, the filter ‚ÄúWT1,WT2@FDR_category2categoryall‚Äù is applied to the ‚ÄúWT1‚Äù
-and ‚ÄúWT2‚Äù samples.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>However, the filter ìKO_vs_WT@FDR_category2categoryallî is
+applied based on the variable ìFDRî from the category-to-categoryall
+integration, but only to the ìKO_vs_WTî sample. Moreover, the filter ìWT1,WT2@FDR_category2categoryallî
+is applied to the ìWT1î and ìWT2î samples.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_SANSON"></a><span lang=EN-US style='font-family:"Calibri",sans-serif'>SANSON</span></h3>
+<h3><a name="_SANSON"></a><b><font size=5 color="#bf8f00" face=Calibri><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><span
+style='line-height:107%'>SANSON</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The SANSON module generates a similarity
-graph showing the relationship between functional categories based on their
-protein components. </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The SANSON module generates a similarity graph showing the
+relationship between functional categories based on their protein components. </span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Standard parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Standard
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The standard parameters to be provided for
-this module are (</span><span lang=EN-US><b>Figure 28</b></span><span
-lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The standard parameters to be provided for this module are (</span></font><b><span style='font-weight:bold'>Figure 28</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Forced execution</span></i><span lang=EN-US>:
-This checkbox field indicates whether to force the execution or not.</span></p>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Forced execution</span></i>:
+This checkbox field indicates whether to force the execution or not.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Sample folder(s)</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Sample folder(s)</span></i>
 indicates the names of the folder(s) where the lower level data file is
-located.</span></p>
+located.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Lower level</span></i><span lang=EN-US>
-indicates the name of the lower level elements (‚Äúprotein‚Äù in this case) to be
-used.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Lower level</span></i>
+indicates the name of the lower level elements (ìproteinî in this case) to be
+used.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Higher level</span></i><span lang=EN-US>
-indicates the name of the higher level (‚Äúcategory‚Äù in this case) to which the
-lower level elements will be integrated.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Higher level</span></i>
+indicates the name of the higher level (ìcategoryî in this case) to which the
+lower level elements will be integrated.</p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Output Sample folder </span></i><span
-lang=EN-US>designates a folder other than <i>Sample folder(s)</i> where the
-results will be saved.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Output Sample
+folder </span></i>designates a folder other than <i><span style='font-style:
+italic'>Sample folder(s)</span></i> where the results will be saved.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=383 height=65 src="Modules_files/image028.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=381 height=63 src="Modules/img028.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103116548"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>28</span></b><b><span lang=EN-US>. A sample task table in the SANSON
-module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103116548"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>28</span></b><b><span style='font-weight:bold'>. A
+sample task table in the SANSON module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h4><span lang=EN-US>Advanced parameters</span></h4>
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>Advanced
+parameters</span></span></font></i></h4>
 
-<p class=MsoNormal><span lang=EN-US>The SANSON module accepts the following additional
-parameters (</span><span lang=EN-US><b>Figure 29</b></span><span lang=EN-US>):</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The SANSON module accepts the following additional parameters
+(</span></font><b><span style='font-weight:bold'>Figure 29</span></b>):</p>
 
-<p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Lower norm</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpFirst style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Lower norm</span></i>
 specifies the normalization scheme to be used with the lower level elements.
-The default value is included the normalization of lower level to all.</span></p>
+The default value is included the normalization of lower level to all.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Higher norm</span></i><span lang=EN-US>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Higher norm</span></i>
 specifies the normalization scheme to be used with the higher level elements.
-The default value is included the normalization of higher level to all.</span></p>
+The default value is included the normalization of higher level to all.</p>
 
-<p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
-lang=EN-US style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Tag</span></i><span lang=EN-US> is a text
-label that indicates which elements from the lower level are integrated into
-the higher level. The tags must be specified in the third column of the
-corresponding Relation Table. This allows the user to discard elements for
-integration without needing to eliminate them from the Relation Table. Thus, if
-the label ‚Äúmarked‚Äù is used as a Tag, only the lower level elements containing
-the label marked in the third column of the lower_level2higher_level Relation table
-will be integrated. Logical operators can also be used in the Tag field to make
-complex decisions.</span></p>
+<p class=MsoListParagraphCxSpMiddle style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Tag</span></i>
+is a text label that indicates which elements from the lower level are
+integrated into the higher level. The tags must be specified in the third
+column of the corresponding Relation Table. This allows the user to discard
+elements for integration without needing to eliminate them from the Relation Table.
+Thus, if the label ìmarkedî is used as a Tag, only the lower level elements
+containing the label marked in the third column of the lower_level2higher_level
+Relation table will be integrated. Logical operators can also be used in the
+Tag field to make complex decisions.</p>
 
-<p class=MsoListParagraphCxSpMiddle>By default, iSanXoT eliminates outliers
-from the lower level according to an FDR&lt;1% threshold.</p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span lang=EN-GB
+style='font-size:11.0pt;line-height:107%'>By default, iSanXoT eliminates
+outliers from the lower level according to an FDR&lt;1% threshold.</span></font></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>For further details, read
-the Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
-module.<i> </i></span></p>
+<p class=MsoListParagraphCxSpMiddle><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>For further details, read the
+Advanced Parameters for the <a href="#_Advanced_parameters">INTEGRATE</a>
+module.<i><span style='font-style:italic'> </span></i></span></font></p>
 
-<p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
-style='font-family:Symbol'>¬∑<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><i><span lang=EN-US>Filter</span></i><span lang=EN-US> allows to
-filter the data based on the FDR and number of proteins. For more details, see <a
-href="#_Filter_param_(in">Filter</a> in the ‚ÄúSpecial Parameters‚Äù Section.</span></p>
+<p class=MsoListParagraphCxSpLast style='text-indent:-.25in'><font size=2
+face=Symbol><span style='font-size:11.0pt;line-height:107%;font-family:Symbol'>∑<font
+size=1 face="Times New Roman"><span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+</span></font></span></font><i><span style='font-style:italic'>Filter</span></i>
+allows to filter the data based on the FDR and number of proteins. For more
+details, see <a href="#_Filter_param_(in">Filter</a> in the ìSpecial
+Parametersî Section.</p>
 
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=579 height=57 id="Picture 2"
-src="Modules_files/image029.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'><img
+border=0 width=577 height=55 id="Picture 2" src="Modules/img029.gif"></span></font></p>
 
-<p class=MsoCaption><a name="_Ref103116564"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>29</span></b><b><span lang=EN-US>. A sample task-table with advanced
-parameters in the SANSON module.</span></b></p>
+<p class=MsoCaption><a name="_Ref103116564"><b><i><font size=2 color="#bf8f00"
+face=Calibri><span style='font-size:11.0pt;font-weight:bold'>Figure </span></font></i></b></a><b><span style='font-weight:bold'>29</span></b><b><span style='font-weight:bold'>. A
+sample task-table with advanced parameters in the SANSON module.</span></b></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
 <p class=MsoNormal><a name="_Complete_Modules"></a><a name="_WSPP-SBT"></a><a
-name="_WSPPG-SBT"></a><a name="_WPP-SBT"></a><a name="_WPPG-SBT"></a><span
-lang=EN-US>&nbsp;</span></p>
+name="_WSPPG-SBT"></a><a name="_WPP-SBT"></a><a name="_WPPG-SBT"></a><font
+size=2 face=Calibri><span style='font-size:11.0pt;line-height:107%'>&nbsp;</span></font></p>
 
-<h2><a name="_Special_parameters"></a><span lang=EN-US>Special parameters</span></h2>
+<h2><a name="_Special_parameters"></a><b><font size=5 color="#bf8f00"
+face="Calibri Light"><span style='font-size:20.0pt;line-height:107%'><span
+style='line-height:107%'>Special parameters</span></span></font></b></h2>
 
-<p class=MsoNormal><a name="_Keywords_for_the"></a><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><a name="_Keywords_for_the"></a><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_Multiple_samples"></a><span lang=EN-US>Multiple samples</span></h3>
+<h3><a name="_Multiple_samples"></a><b><font size=5 color="#bf8f00"
+face="Calibri Light"><span style='font-size:16.0pt;line-height:107%'><span
+style='line-height:107%'>Multiple samples</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The ‚ÄúSample folder(s)‚Äù field of the
-different module task tables admit multiple samples. For instance, let's
-consider the samples created with the following LEVEL CREATOR task table:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The ìSample folder(s)î field of the different module task
+tables admit multiple samples. For instance, let's consider the samples created
+with the following LEVEL CREATOR task table:</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=567 height=162 id="Picture 64" src="Modules_files/image030.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=567 height=162 id="Picture 64" src="Modules/img030.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>We can include multiple samples separated
-by a comma, for example, in the INTEGRATE module task table: </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>We can include multiple samples separated by a comma, for
+example, in the INTEGRATE module task table: </span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=567 height=215 id="Picture 7" src="Modules_files/image031.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=567 height=215 id="Picture 7" src="Modules/img031.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_Asterisk_is_our"></a><span lang=EN-US>Asterisk is our jack of all
-trades</span></h3>
+<h3><a name="_Asterisk_is_our"></a><b><font size=5 color="#bf8f00"
+face="Calibri Light"><span style='font-size:16.0pt;line-height:107%'><span
+style='line-height:107%'>Asterisk is our jack of all trades</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>The module task tables admit the usage of
-the asterisk symbol as a wildcard character. Let‚Äôs once more consider the
-samples created with the following LEVEL CREATOR task table:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The module task tables admit the usage of the asterisk symbol
+as a wildcard character. Letís once more consider the samples created with the
+following LEVEL CREATOR task table:</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=567 height=162 id="Picture 59" src="Modules_files/image030.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=567 height=162 id="Picture 59" src="Modules/img032.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>Each row calculates a ratio that is saved
-to the corresponding <i>Output Sample folder</i>. Thus, the ratio of 113 to the
-mean of 113, 114, 115, and 116 is saved to the ‚ÄúJurkat_WT/WT_1‚Äù folder; the 114
-to the mean of 113, 114, 115 ratios is saved to ‚ÄúJurkat_WT/WT_2‚Äù, and so on.
-One way to create the task table of the INTEGRATE module could be the
-following, where each row represents an integration for a given sample:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>Each row calculates a ratio that is saved to the corresponding
+<i><span style='font-style:italic'>Output Sample folder</span></i>. Thus, the ratio
+of 113 to the mean of 113, 114, 115, and 116 is saved to the ìJurkat_WT/WT_1î
+folder; the 114 to the mean of 113, 114, 115 ratios is saved to ìJurkat_WT/WT_2î,
+and so on. One way to create the task table of the INTEGRATE module could be the
+following, where each row represents an integration for a given sample:</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=213 height=296 id="Picture 62" src="Modules_files/image032.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=213 height=296 id="Picture 62" src="Modules/img033.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>However, this task table can be simplified
-applying the asterisk wildcard. For instance, the task-table below allows to
-indicate multiple sample folders, namely every folder starting with
-‚ÄúJurkat_WT/‚Äù or ‚ÄúJurkat_KO/‚Äù.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>However, this task table can be simplified applying the
+asterisk wildcard. For instance, the task-table below allows to indicate multiple
+sample folders, namely every folder starting with ìJurkat_WT/î or ìJurkat_KO/î.</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=263 height=262 id="Picture 60" src="Modules_files/image033.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=263 height=262 id="Picture 60" src="Modules/img034.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>We can reduce this expression even more
-using just an asterisk: the first row of the following task table performs the
-integrations peptide-to-protein, protein-to-category, peptide-to-peptideall,
-protein-to-proteinall, and category-to-categoryall in every sample folder
-defined with LEVEL CREATOR.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>We can reduce this expression even more using just an asterisk:
+the first row of the following task table performs the integrations peptide-to-protein,
+protein-to-category, peptide-to-peptideall, protein-to-proteinall, and category-to-categoryall
+in every sample folder defined with LEVEL CREATOR.</span></font></p>
 
-<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=272 height=147 id="Picture 63" src="Modules_files/image034.png"></span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=272 height=147 id="Picture 63" src="Modules/img035.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<h3><a name="_More_params"></a><span lang=EN-US>More params</span></h3>
+<h3><b><font size=5 color="#bf8f00" face="Calibri Light"><span
+style='font-size:16.0pt;line-height:107%'><span style='line-height:107%'>Multiple
+samples in the inputs and outputs</span></span></font></b></h3>
 
-<p class=MsoNormal><span lang=EN-US>Some modules accept a column parameter in
-the Task-Table called ‚ÄúMore params‚Äù. This column allows you to provide advanced
-parameters for the SanXoT programs [1]. The program descriptions are in the
-following wiki link:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>In the cases we have multiple input samples separated by
+comma but we want to save the results in another output sample folder, we
+indicate them in the same way giving the output folders separated by comma. It
+is required to provide the same number of folders:</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US><a
-href="https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package">https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package</a></span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=567 height=224 id="Picture 13" src="Modules/img036.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>In the same way happens with the asterisk character (jack of
+all trades). In the ìOutput Sample folder(s)î we can add a suffix in the input
+samples. The following task-table illustrate that the output sample folders
+would be contain the ì_Newî suffix:</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The iSanXoT module are composed by several
-programs of SanXoT. For this reason, the ‚ÄúMore params‚Äù of a module accepts the
-advanced parameters of composed programs indicated by a name.</span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=475 height=146 id="Picture 30" src="Modules/img037.gif"></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>For example, </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>In addition, we can rename the subfolder adding the new name
+in the ìOutput Sample folder(s)î or add a new subfolder:</span></font></p>
 
-<p class=MsoNormal style='margin-left:35.4pt'><span lang=EN-US>INTEGRATE:</span></p>
+<p class=MsoNormal align=center style='text-align:center'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'><img border=0
+width=387 height=169 id="Picture 33" src="Modules/img038.gif"></span></font></p>
 
-<p class=MsoNormal style='margin-left:35.4pt;text-indent:35.4pt'><span
-lang=EN-US>&quot;sanxot1&quot;: &quot; -m 300 -g &quot;, &quot;sanxot2&quot;:
-&quot;-s --sweepdecimals=2.5&quot;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>In above example the first ‚Äúsanxot‚Äù program
-that compose the INTEGRATE module, receives the ‚Äú-m 300 -g‚Äù as parameter, and
-the second ‚Äúsanxot‚Äù receives also the parameter &quot;-s
---sweepdecimals=2.5&quot;.</span></p>
+<h3><a name="_More_params"></a><b><font size=5 color="#bf8f00"
+face="Calibri Light"><span style='font-size:16.0pt;line-height:107%'><span
+style='line-height:107%'>More params</span></span></font></b></h3>
 
-<p class=MsoNormal style='margin-left:35.4pt'><span lang=EN-US>WSPP-SBT:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>Some modules accept a column parameter in the Task-Table
+called ìMore paramsî. This column allows you to provide advanced parameters for
+the SanXoT programs [1]. The program descriptions are in the following wiki
+link:</span></font></p>
 
-<p class=MsoNormal style='margin-left:35.4pt;text-indent:35.4pt'><span
-lang=EN-US>&quot;p2q_sanxot2&quot;: &quot; -m 100 -s &quot;,
-&quot;q2a_sanxot1&quot;: &quot;-m 100&quot;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'><a
+href="https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package">https://www.cnic.es/wiki/proteomica/index.php/SanXoT_software_package</a></span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>In this example, the WSPP-SBT module has
-multiple integrations: scan-to-peptide, peptide-to-protein, etc. For more
-information, see the WSPP-SBT section. Thus, the second ‚Äúsanxot‚Äù program of peptide-to-protein
-(q) integration will receive the parameter ‚Äú-m 100 -s‚Äù, and then, the first
-‚Äúsanxot‚Äù of protein (q)-to-proteinall (a) integration will receive the ‚Äú-m
-100‚Äù.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The iSanXoT module are composed by several programs of
+SanXoT. For this reason, the ìMore paramsî of a module accepts the advanced
+parameters of composed programs indicated by a name.</span></font></p>
 
-<h4><span lang=EN-US>The program names for each Module </span></h4>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>For example, </span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-left:35.4pt'><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>INTEGRATE:</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>INTEGRATE: sanxot1, sanxotsieve, sanxot2</span></p>
+<p class=MsoNormal style='margin-left:35.4pt;text-indent:35.4pt'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>&quot;sanxot1&quot;:
+&quot; -m 300 -g &quot;, &quot;sanxot2&quot;: &quot;-s --sweepdecimals=2.5&quot;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>NORCOMBINE: create_exp_tags, cardenio,
-sanxot1, sanxotsieve, sanxot2 </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>In above example the first ìsanxotî program that compose the
+INTEGRATE module, receives the ì-m 300 -gî as parameter, and the second
+ìsanxotî receives also the parameter &quot;-s --sweepdecimals=2.5&quot;.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>SBT: l2i_sanxot1, l2i_sanxotsieve,
-l2i_sanxot2, i2h_sanxot1, i2h_sanxotsieve, i2h_sanxot2, l2h_sanxot1,
-l2h_sanxotsieve, l2h_sanxot2</span></p>
+<p class=MsoNormal style='margin-left:35.4pt'><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>WSPP-SBT:</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>WSPP_SBT: level_creator, klibrate,
-s2p_sanxot1, s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve,
-p2q_sanxot2, q2c_sanxot1, q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1,
+<p class=MsoNormal style='margin-left:35.4pt;text-indent:35.4pt'><font size=2
+face=Calibri><span style='font-size:11.0pt;line-height:107%'>&quot;p2q_sanxot2&quot;:
+&quot; -m 100 -s &quot;, &quot;q2a_sanxot1&quot;: &quot;-m 100&quot;</span></font></p>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>In this example, the WSPP-SBT module has multiple
+integrations: scan-to-peptide, peptide-to-protein, etc. For more information,
+see the WSPP-SBT section. Thus, the second ìsanxotî program of peptide-to-protein
+(q) integration will receive the parameter ì-m 100 -sî, and then, the first
+ìsanxotî of protein (q)-to-proteinall (a) integration will receive the ì-m
+100î.</span></font></p>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
+
+<h4><i><font size=4 color="#bf8f00" face="Calibri Light"><span
+style='font-size:14.0pt;line-height:107%'><span style='line-height:107%'>The
+program names for each Module </span></span></font></i></h4>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>INTEGRATE: sanxot1, sanxotsieve, sanxot2</span></font></p>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>NORCOMBINE: create_exp_tags, cardenio, sanxot1, sanxotsieve,
+sanxot2 </span></font></p>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>SBT: l2i_sanxot1, l2i_sanxotsieve, l2i_sanxot2, i2h_sanxot1,
+i2h_sanxotsieve, i2h_sanxot2, l2h_sanxot1, l2h_sanxotsieve, l2h_sanxot2</span></font></p>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>WSPP_SBT: level_creator, klibrate, s2p_sanxot1,
+s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve, p2q_sanxot2,
+q2c_sanxot1, q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1, p2a_sanxotsieve,
+p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve, q2a_sanxot2, c2a_sanxot1,
+c2a_sanxotsieve, c2a_sanxot2</span></font></p>
+
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>WSPPG_SBT: level_creator, klibrate, s2p_sanxot1,
+s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve, p2q_sanxot2,
+p2g_sanxot1, p2g_sanxotsieve, p2g_sanxot2, q2g_sanxot1, q2g_sanxotsieve,
+q2g_sanxot2, g2c_sanxot1, g2c_sanxotsieve, g2c_sanxot2, p2a_sanxot1,
 p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve, q2a_sanxot2,
-c2a_sanxot1, c2a_sanxotsieve, c2a_sanxot2</span></p>
+g2a_sanxot1, g2a_sanxotsieve, g2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve,
+c2a_sanxot2</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>WSPPG_SBT: level_creator, klibrate,
-s2p_sanxot1, s2p_sanxotsieve, s2p_sanxot2, p2q_sanxot1, p2q_sanxotsieve,
-p2q_sanxot2, p2g_sanxot1, p2g_sanxotsieve, p2g_sanxot2, q2g_sanxot1,
-q2g_sanxotsieve, q2g_sanxot2, g2c_sanxot1, g2c_sanxotsieve, g2c_sanxot2,
-p2a_sanxot1, p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve,
-q2a_sanxot2, g2a_sanxot1, g2a_sanxotsieve, g2a_sanxot2, c2a_sanxot1,
-c2a_sanxotsieve, c2a_sanxot2</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>WPP_SBT: level_creator, klibrate, p2q_sanxot1, p2q_sanxotsieve,
+p2q_sanxot2, q2c_sanxot1, q2c_sanxotsieve, q2c_sanxot2, p2a_sanxot1, p2a_sanxotsieve,
+p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve, q2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve,
+c2a_sanxot2</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>WPP_SBT: level_creator, klibrate,
-p2q_sanxot1, p2q_sanxotsieve, p2q_sanxot2, q2c_sanxot1, q2c_sanxotsieve, q2c_sanxot2,
-p2a_sanxot1, p2a_sanxotsieve, p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve,
-q2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve, c2a_sanxot2</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>WPPG_SBT: level_creator, klibrate, p2q_sanxot1, p2q_sanxotsieve,
+p2q_sanxot2, p2g_sanxot1, p2g_sanxotsieve, p2g_sanxot2, q2g_sanxot1, q2g_sanxotsieve,
+q2g_sanxot2, g2c_sanxot1, g2c_sanxotsieve, g2c_sanxot2, p2a_sanxot1, p2a_sanxotsieve,
+p2a_sanxot2, q2a_sanxot1, q2a_sanxotsieve, q2a_sanxot2, g2a_sanxot1, g2a_sanxotsieve,
+g2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve, c2a_sanxot2</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>WPPG_SBT: level_creator, klibrate,
-p2q_sanxot1, p2q_sanxotsieve, p2q_sanxot2, p2g_sanxot1, p2g_sanxotsieve,
-p2g_sanxot2, q2g_sanxot1, q2g_sanxotsieve, q2g_sanxot2, g2c_sanxot1,
-g2c_sanxotsieve, g2c_sanxot2, p2a_sanxot1, p2a_sanxotsieve, p2a_sanxot2,
-q2a_sanxot1, q2a_sanxotsieve, q2a_sanxot2, g2a_sanxot1, g2a_sanxotsieve,
-g2a_sanxot2, c2a_sanxot1, c2a_sanxotsieve, c2a_sanxot2</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<h3><a name="_Filter_param_(in"></a><a name="_Filter_(for_REPORT"></a><b><font
+size=5 color="#bf8f00" face="Calibri Light"><span style='font-size:16.0pt;
+line-height:107%'><span style='line-height:107%'>Filter (for REPORT and SANSON)</span></span></font></b></h3>
 
-<h3><a name="_Filter_param_(in"></a><a name="_Filter_(for_REPORT"></a><span
-lang=EN-US>Filter (for REPORT and SANSON)</span></h3>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>The REPORT module and SANSON module accept a Filter
+parameter. This parameter filters the data based on some variables depending on
+the module.</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>The REPORT module and SANSON module accept
-a Filter parameter. This parameter filters the data based on some variables
-depending on the module.</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>In the case of REPORT module, the filtered variables are the
+Reported vars: n, Z, FDR, etc. For instance:</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>In the case of REPORT module, the filtered
-variables are the Reported vars: n, Z, FDR, etc. For instance:</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>FDR_category2category &lt; 0.05) &amp; (n_protein2category
+&gt;=5) &amp; (n_protein2category &lt;= 100)</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>FDR_category2category &lt; 0.05) &amp;
-(n_protein2category &gt;=5) &amp; (n_protein2category &lt;= 100)</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>For the SANSON module, the filtered variables are FDR and the
+related number (n_rel). For example:</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>For the SANSON module, the filtered
-variables are FDR and the related number (n_rel). For example:</span></p>
+<p class=MsoNormal style='text-indent:35.4pt'><font size=2 face=Calibri><span
+style='font-size:11.0pt;line-height:107%'>([FDR] &lt; 0.05) &amp; ([n_rel]
+&gt;= 10) &amp; ([n_rel] &lt;= 100)</span></font></p>
 
-<p class=MsoNormal style='text-indent:35.4pt'><span lang=EN-US>([FDR] &lt;
-0.05) &amp; ([n_rel] &gt;= 10) &amp; ([n_rel] &lt;= 100)</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>Different variables can be combined using the comparisons:
+&gt;=, &lt;=, !=, &lt;&gt;, ==, &gt;, &lt;; and using logical operators ìandî
+(&amp;), ìorî (||), and ìnotî (!). </span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>Different variables can be combined using
-the comparisons: &gt;=, &lt;=, !=, &lt;&gt;, ==, &gt;, &lt;; and using logical
-operators ‚Äúand‚Äù (&amp;), ‚Äúor‚Äù (||), and ‚Äúnot‚Äù (!). </span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal><font size=2 face=Calibri><span style='font-size:11.0pt;
+line-height:107%'>&nbsp;</span></font></p>
 
 </div>
 
