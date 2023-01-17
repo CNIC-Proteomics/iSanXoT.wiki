@@ -1,4 +1,4 @@
-<img src="images/isanxot.png" width="100">
+<img align="right" src="images/isanxot.png" width="100">
 
 + [Home](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Home)
 + [Releases](https://github.com/CNIC-Proteomics/iSanXoT/releases)
