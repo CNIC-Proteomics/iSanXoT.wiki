@@ -16,9 +16,6 @@
 
 </div>
 
-<p class=MsoNormal align=right style='text-align:right'><span lang=EN-GB><img
-width=61 height=61 id="Picture 37" src="Introduction_files/image001.png"></span></p>
-
 <p class=MsoNormal><b><span lang=EN-GB>iSanXoT</span></b><span lang=EN-GB> is a
 standalone application for statistical analysis of mass spectrometry-based
 quantitative proteomics data.  iSanXoT builds upon SanXoT </span><span
