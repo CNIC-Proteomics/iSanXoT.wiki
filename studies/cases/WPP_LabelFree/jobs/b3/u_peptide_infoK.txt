@@ -1,6 +1,6 @@
 INFO FILE
 Klibrate v1.19
-Start: 2022-11-10 16:17:39
+Start: 2022-12-01 23:01:48
 Variance seed = 0.001
 K seed = 1.0
 Input data file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b3/u_peptide.tsv
@@ -17,5 +17,5 @@ loading input raw data file
 loading relations file
 calculating K and variance
 
-K = 5178199.061640515
-Variance = 0.011301288760260967
+K = 1096918.1025782523
+Variance = 0.020455472627612773

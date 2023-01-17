@@ -1,7 +1,7 @@
 INFO FILE
 SanXoT v2.20
-Start: 2022-11-10 16:23:40
-Variance seed = 0.20328127448327513
+Start: 2022-12-01 23:05:59
+Variance seed = 0.019495240633567633
 Input data file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a2/peptide.tsv
 Input relations file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a2/peptide2protein_tagged.tsv
 Output higher file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/a2/protein.tsv
@@ -20,6 +20,6 @@ Random seed using timer: False
 Random seed used (abs(hash(randomseed))): 0
 
 Variance forced, no Levenberg-Marquardt optimisation performed.
-Total elements excluded using tags: 852 (of 21205)
+Total elements excluded using tags: 455 (of 19242)
 
-Variance = 0.20328127448327513
+Variance = 0.019495240633567633

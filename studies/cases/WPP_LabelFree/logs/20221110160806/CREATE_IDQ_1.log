@@ -1,4 +1,0 @@
-CREATEIDQ - 39436 - 11/10/2022 04:17:30 PM - INFO - start script: C:\Users\jmrodriguezc\AppData\Local\Programs\iSanXoT\resources\src/cmds/createIDq.py -w 14 -vv -ii S:\U_Proteomica\UNIDAD\DatosCrudos\jmrodriguezc\projects\iSanXoT.wiki\studies\cases\WPP_LabelFree\ID-q.tsv -o S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/exps/ID-q.tsv
-CREATEIDQ - 39436 - 11/10/2022 04:17:30 PM - INFO - executing PROVIDE_IDQ module ---
-CREATEIDQ - 39436 - 11/10/2022 04:17:30 PM - INFO - coping the identification/quantification file
-CREATEIDQ - 39436 - 11/10/2022 04:17:30 PM - INFO - end script

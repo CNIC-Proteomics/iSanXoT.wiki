@@ -1,7 +1,7 @@
 INFO FILE
 SanXoTSieve v0.19
-Start: 2022-11-10 16:21:42
-Variance seed = 0.19945885570460742
+Start: 2022-12-01 23:04:33
+Variance seed = 0.031666260659699394
 Input data file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1/peptide.tsv
 Input relations file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/rels/peptide2protein.tsv
 Relations file tagging outliers: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/b1/peptide2protein_tagged.tsv

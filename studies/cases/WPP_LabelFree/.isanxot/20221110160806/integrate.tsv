@@ -1,5 +1,0 @@
-"force"	"input"	"low_level"	"hig_level"	"output"	"tag"	"fdr"	"var(x)"	"more_params"
-	a1 ,  a2 , a3 , a4 , b1 , b2 , b3 , b4	peptide	protein					
-	a1 ,  a2 , a3 , a4 , b1 , b2 , b3 , b4	protein	proteinall		Homo sapiens			
-	B , A , B_vs_A	protein	proteinall		Homo sapiens			
-								

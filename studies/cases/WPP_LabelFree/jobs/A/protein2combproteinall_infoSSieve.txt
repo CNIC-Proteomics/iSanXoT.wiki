@@ -1,9 +1,0 @@
-INFO FILE
-SanXoTSieve v0.19
-Start: 2022-11-10 16:24:59
-Variance seed = 0.0
-Input data file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/A/protein2combproteinall_Data.tsv
-Input relations file: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/A/protein2combproteinall_Rels.tsv
-Relations file tagging outliers: S:/U_Proteomica/UNIDAD/DatosCrudos/jmrodriguezc/projects/iSanXoT.wiki/studies/cases/WPP_LabelFree/jobs/A/protein2combproteinall_tagged.tsv
-Tags to filter relations: !out
-Tag used for outliers: out
