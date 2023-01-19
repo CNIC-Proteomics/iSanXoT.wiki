@@ -36,11 +36,11 @@ cp -r ${ENV_HOME}/docs/user_guides/sections_${ISANXOT_VERSION}/*_files  ${ENV_HO
 
 
 echo "** adding the 'images' folder in the src files..."
-find ${ENV_HOME} -type f -name '*.htm' | xargs sed -i 's/src="/src="images\//g'
+find ${ENV_HOME}  -maxdepth 1 -type f -name '*.htm' | xargs sed -i 's/src="/src="images\//g'
 
 
 echo "** removing the section '<style>.*</style>' in the *.htm files..."
-find ${ENV_HOME} -type f -name '*.htm' | xargs sed -i 's/<style>//g; s/<\/style>//g'
+find ${ENV_HOME}  -maxdepth 1 -type f -name '*.htm' | xargs sed -i 's/<style>//g; s/<\/style>//g'
 
 
 echo "** rename the extensions (*.htm -> *.md)..."

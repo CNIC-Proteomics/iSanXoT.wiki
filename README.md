@@ -25,8 +25,9 @@
 This command does:
     - copy the HTML files into the root path;
     - copy the "*_files" folder that contains the images into the "images" folder;
-    - changes the '*.htm' extension to '*.md';
-    - add the "images/" folder into the "src" paths for the correct view in the GitHub repository.
+    - add the "images/" folder into the "src" paths for the correct view in the GitHub repository;
+    - remove 'style' tags;
+    - changes the '*.htm' extension to '*.md'.
 
 ```
 ./com.prepare_docs.sh   1.2.7

@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=utf-8">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -404,7 +404,7 @@ div.WordSection1
 ul
 	{margin-bottom:0cm;}
 -->
-</style>
+
 
 </head>
 
@@ -515,7 +515,7 @@ path name for the TSV file to be used to build the relation tables. If the cell
 is empty, the Input file (ID-q.tsv) is applied for iSanXoT workflow.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img width=578 height=162 src="Modules_files/image001.png"></span></p>
+lang=EN-US><img width=578 height=162 src="images/Modules_files/image001.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114314"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>1</span></b><b><span lang=EN-US>. A sample Task-Table in the example
 of RELS CREATOR module.</span></b></p>
@@ -584,7 +584,7 @@ lang=EN-US> indicates the name of the folder where the level data file will be
 saved.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=578 height=173 src="Modules_files/image002.png"></span></p>
+lang=EN-US><img border=0 width=578 height=173 src="images/Modules_files/image002.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114332"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>2</span></b><b><span lang=EN-US>. A sample task-table in the LEVEL
 CREATOR module.</span></b></p>
@@ -653,7 +653,7 @@ column).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=578 height=192 id="Picture 5"
-src="Modules_files/image003.png"></span></p>
+src="images/Modules_files/image003.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114351"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>3</span></b><b><span lang=EN-US>. A sample task table in the LEVEL
 CALIBRATOR module.</span></b></p>
@@ -689,7 +689,7 @@ see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal style='page-break-after:avoid'><span lang=EN-US><img
-border=0 width=578 height=145 id="Picture 11" src="Modules_files/image004.png"></span></p>
+border=0 width=578 height=145 id="Picture 11" src="images/Modules_files/image004.png"></span></p>
 
 <p class=MsoCaption style='text-align:justify'><a name="_Ref103114398"><b><span
 lang=EN-US>Figure </span></b></a><b><span lang=EN-US>4</span></b><b><span
@@ -711,7 +711,7 @@ level and from the protein level to the gene level).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=423 height=414 id="Picture 58"
-src="Modules_files/image005.png"></span></p>
+src="images/Modules_files/image005.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103096863"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>5</span></b><b><span lang=EN-US>. Schematic representation of the
 INTEGRATE module.</span></b><span lang=EN-US> The integration is carried out
@@ -739,7 +739,7 @@ on the left and lower level identifiers on the right.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=582 height=524 id="Picture 41"
-src="Modules_files/image006.png"></span></p>
+src="images/Modules_files/image006.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114442"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>6</span></b><b><span lang=EN-US>. The INTEGRATE module flowchart.</span></b><span
 lang=EN-US> A first integration is done with “SanXoT” that calculates the
@@ -801,7 +801,7 @@ be integrated.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=281 height=158 id="Picture 6"
-src="Modules_files/image007.png"></span></p>
+src="images/Modules_files/image007.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114454"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>7</span></b><b><span lang=EN-US>. A sample task-table in the
 INTEGRATE module.</span></b></p>
@@ -913,7 +913,7 @@ see <a href="#_More_params">More params</a> in the “Special Parameters”
 Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=578 height=135 src="Modules_files/image008.png"></span></p>
+lang=EN-US><img border=0 width=578 height=135 src="images/Modules_files/image008.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114466"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>8</span></b><b><span lang=EN-US>. A sample task-table displaying
 advanced parameters for the INTEGRATE module.</span></b></p>
@@ -930,7 +930,7 @@ control level protein dataset, respectively.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=451 height=388 id="Picture 114"
-src="Modules_files/image009.png"></span></p>
+src="images/Modules_files/image009.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114484"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>9</span></b><b><span lang=EN-US>. Schematic representation of the
 NORCOMBINE module used to combine technical or biological replicates.</span></b></p>
@@ -961,7 +961,7 @@ lang=EN-US>).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=452 height=522 id="Picture 115"
-src="Modules_files/image010.png"></span></p>
+src="images/Modules_files/image010.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114585"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>10</span></b><b><span lang=EN-US>. The NORCOMBINE module flowchart.</span></b></p>
 
@@ -1006,7 +1006,7 @@ lang=EN-US> is the name of the folder where the grouped level data and
 statistics are saved.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=466 height=88 src="Modules_files/image011.png"></span></p>
+lang=EN-US><img border=0 width=466 height=88 src="images/Modules_files/image011.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114601"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>11</span></b><b><span lang=EN-US>. A sample task-table in the
 NORCOMBINE module.</span></b><span lang=EN-US> In this case, the asterisk
@@ -1059,7 +1059,7 @@ see <a href="#_More_params">More params</a> in the “Special Parameters” Sect
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=578 height=71 id="Picture 9"
-src="Modules_files/image012.png"></span></p>
+src="images/Modules_files/image012.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114615"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>12</span></b><b><span lang=EN-US>. A sample task table with advanced
 parameters in the NORCOMBINE module.</span></b></p>
@@ -1093,7 +1093,7 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 average value between the numerator and denominator statistical weight value.</span></p>
 
 <p class=MsoNormal style='page-break-after:avoid'><span lang=EN-US><img
-border=0 width=581 height=199 id="Picture 17" src="Modules_files/image013.png"></span></p>
+border=0 width=581 height=199 id="Picture 17" src="images/Modules_files/image013.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114679"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>13</span></b><b><span lang=EN-US>. The RATIOS module flowchart.</span></b></p>
 
@@ -1134,7 +1134,7 @@ lang=EN-US> indicates the name of the folder where the resulting log<sub>2</sub>
 and statistical weight values will be saved (e.g. KO_vs_WT).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=573 height=64 src="Modules_files/image014.png"></span></p>
+lang=EN-US><img border=0 width=573 height=64 src="images/Modules_files/image014.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114687"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>14</span></b><b><span lang=EN-US>. A sample task-table in the RATIOS
 module.</span></b></p>
@@ -1155,7 +1155,7 @@ associated with the protein-to-category integration.   </span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=436 height=435 id="Picture 131"
-src="Modules_files/image015.png"></span></p>
+src="images/Modules_files/image015.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103093737"></a><a name="_Ref103093681"><b><span
 lang=EN-US>Figure </span></b></a><b><span lang=EN-US>15</span></b><b><span
@@ -1194,7 +1194,7 @@ lang=EN-US> indicates the name of the intermediate level (e.g. category).</span>
 mean of the lower level elements.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=290 height=66 src="Modules_files/image016.png"></span></p>
+lang=EN-US><img border=0 width=290 height=66 src="images/Modules_files/image016.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103094105"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>16</span></b><b><span lang=EN-US>. A sample task table in the SBT
 module.</span></b></p>
@@ -1266,7 +1266,7 @@ Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=554 height=168 id="Picture 10"
-src="Modules_files/image017.png"></span></p>
+src="images/Modules_files/image017.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103094086"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>17</span></b><b><span lang=EN-US>. A sample task table with advanced
 parameters in the SBT module.</span></b></p>
@@ -1337,7 +1337,7 @@ style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&n
 folder where the resulting data files will be saved.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=562 height=226 src="Modules_files/image018.png"></span></p>
+lang=EN-US><img border=0 width=562 height=226 src="images/Modules_files/image018.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103096252"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>18</span></b><b><span lang=EN-US>. A sample task table in the
 WSPP-SBT, WSPPG-SBT, WPP-SBT, and WPPG-SBT modules.</span></b></p>
@@ -1396,7 +1396,7 @@ Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=578 height=110 id="Picture 23"
-src="Modules_files/image019.png"></span></p>
+src="images/Modules_files/image019.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103096290"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>19</span></b><b><span lang=EN-US>. Task-Table with advanced
 parameters in the WSPP-SBT module.</span></b></p>
@@ -1508,7 +1508,7 @@ Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=578 height=65 id="Picture 24"
-src="Modules_files/image020.png"></span></p>
+src="images/Modules_files/image020.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103096474"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>20</span></b><b><span lang=EN-US>. Task-table with advanced
 parameters in the WSPPG-SBT module.</span></b></p>
@@ -1617,7 +1617,7 @@ Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=492 height=90 id="Picture 29"
-src="Modules_files/image021.png"></span></p>
+src="images/Modules_files/image021.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103096698"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>21</span></b><b><span lang=EN-US>. Task-table with advanced
 parameters in the WPP-SBT module.</span></b></p>
@@ -1728,7 +1728,7 @@ Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=578 height=74 id="Picture 47"
-src="Modules_files/image022.png"></span></p>
+src="images/Modules_files/image022.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103097509"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>22</span></b><b><span lang=EN-US>. Task-table with advanced
 parameters in the WPPG-SBT module.</span></b></p>
@@ -1792,7 +1792,7 @@ the report filename (without extension).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=534 height=318 id="Picture 3"
-src="Modules_files/image023.png"></span></p>
+src="images/Modules_files/image023.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103115700"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>23</span></b><b><span lang=EN-US>. A sample task table in the REPORT
 module.</span></b></p>
@@ -1849,7 +1849,7 @@ in the “Special Parameters” Section.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=578 height=260 id="Picture 4"
-src="Modules_files/image024.png"></span></p>
+src="images/Modules_files/image024.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103116151"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>24</span></b><b><span lang=EN-US>. A sample task-table with advanced
 parameters in the REPORT module.</span></b></p>
@@ -1865,7 +1865,7 @@ the lower level elements showing under the “peptide” header.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=598 height=155 id="Picture 26"
-src="Modules_files/image025.png"></span></p>
+src="images/Modules_files/image025.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103116369"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>25</span></b><b><span lang=EN-US>. Report merging in the REPORT
 module.</span></b><span lang=EN-US> The first task table row creates a report
@@ -1891,7 +1891,7 @@ relation table, then no action is performed. </span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=571 height=100 id="Picture 27"
-src="Modules_files/image026.png"></span></p>
+src="images/Modules_files/image026.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103116417"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>26</span></b><b><span lang=EN-US>. Adding data from relation tables
 into the report files. </span></b><span lang=EN-US>The relation table
@@ -1933,7 +1933,7 @@ provided that the FDR corresponding to the “KO_vs_WT” samples is less than
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=581 height=98 id="Picture 32"
-src="Modules_files/image027.png"></span></p>
+src="images/Modules_files/image027.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103116468"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>27</span></b><b><span lang=EN-US>. Filtering the report data.</span></b></p>
 
@@ -1995,7 +1995,7 @@ lang=EN-US>designates a folder other than <i>Sample folder(s)</i> where the
 results will be saved.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-lang=EN-US><img border=0 width=382 height=64 src="Modules_files/image028.png"></span></p>
+lang=EN-US><img border=0 width=382 height=64 src="images/Modules_files/image028.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103116548"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>28</span></b><b><span lang=EN-US>. A sample task table in the SANSON
 module.</span></b></p>
@@ -2047,7 +2047,7 @@ href="#_Filter_param_(in">Filter</a> in the “Special Parameters” Section.</s
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=578 height=56 id="Picture 2"
-src="Modules_files/image029.png"></span></p>
+src="images/Modules_files/image029.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103116564"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>29</span></b><b><span lang=EN-US>. A sample task-table with advanced
 parameters in the SANSON module.</span></b></p>
@@ -2071,13 +2071,13 @@ different module task tables admit multiple samples. For instance, let's
 consider the samples created with the following LEVEL CREATOR task table:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=578 height=173 id="Picture 64" src="Modules_files/image030.png"></span></p>
+border=0 width=578 height=173 id="Picture 64" src="images/Modules_files/image030.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>We can include multiple samples separated
 by a comma, for example, in the INTEGRATE module task table: </span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=578 height=226 id="Picture 7" src="Modules_files/image031.png"></span></p>
+border=0 width=578 height=226 id="Picture 7" src="images/Modules_files/image031.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -2089,7 +2089,7 @@ the asterisk symbol as a wildcard character. Let’s once more consider the
 samples created with the following LEVEL CREATOR task table:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=578 height=173 id="Picture 59" src="Modules_files/image032.png"></span></p>
+border=0 width=578 height=173 id="Picture 59" src="images/Modules_files/image032.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Each row calculates a ratio that is saved
 to the corresponding <i>Output Sample folder</i>. Thus, the ratio of 113 to the
@@ -2099,7 +2099,7 @@ One way to create the task table of the INTEGRATE module could be the
 following, where each row represents an integration for a given sample:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=223 height=307 id="Picture 62" src="Modules_files/image033.png"></span></p>
+border=0 width=223 height=307 id="Picture 62" src="images/Modules_files/image033.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>However, this task table can be simplified
 applying the asterisk wildcard. For instance, the task-table below allows to
@@ -2107,7 +2107,7 @@ indicate multiple sample folders, namely every folder starting with
 “Jurkat_WT/” or “Jurkat_KO/”.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=274 height=273 id="Picture 60" src="Modules_files/image034.png"></span></p>
+border=0 width=274 height=273 id="Picture 60" src="images/Modules_files/image034.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>We can reduce this expression even more
 using just an asterisk: the first row of the following task table performs the
@@ -2116,7 +2116,7 @@ protein-to-proteinall, and category-to-categoryall in every sample folder
 defined with LEVEL CREATOR.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=282 height=158 id="Picture 63" src="Modules_files/image035.png"></span></p>
+border=0 width=282 height=158 id="Picture 63" src="images/Modules_files/image035.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -2128,7 +2128,7 @@ folder, we indicate them in the same way giving the output folders separated by
 comma. It is required to provide the same number of folders:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=578 height=235 id="Picture 13" src="Modules_files/image036.png"></span></p>
+border=0 width=578 height=235 id="Picture 13" src="images/Modules_files/image036.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>In the same way happens with the asterisk
 character (jack of all trades). In the “Output Sample folder(s)” we can add a
@@ -2136,13 +2136,13 @@ suffix in the input samples. The following task-table illustrate that the
 output sample folders would be contain the “_New” suffix:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=486 height=158 id="Picture 30" src="Modules_files/image037.png"></span></p>
+border=0 width=486 height=158 id="Picture 30" src="images/Modules_files/image037.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>In addition, we can rename the subfolder
 adding the new name in the “Output Sample folder(s)” or add a new subfolder:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
-border=0 width=398 height=180 id="Picture 33" src="Modules_files/image038.png"></span></p>
+border=0 width=398 height=180 id="Picture 33" src="images/Modules_files/image038.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 

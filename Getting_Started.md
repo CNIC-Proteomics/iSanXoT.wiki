@@ -197,8 +197,8 @@ font-style:normal'>Getting Started</span></em></h1>
 font-style:normal'>&nbsp;</span></em></p>
 
 <p class=MsoNormal><em><span lang=EN-US style='font-family:"Calibri",sans-serif;
-font-style:normal'>This chapter describes iSanXoT’s graphical user interface and
-how to set up an analysis with iSanXoT.</span></em></p>
+font-style:normal'>This chapter describes iSanXoT’s graphical user interface
+and how to set up an analysis with iSanXoT.</span></em></p>
 
 <p class=MsoNormal><em><span lang=EN-US style='font-family:"Calibri",sans-serif;
 font-style:normal'>&nbsp;</span></em></p>
@@ -222,14 +222,15 @@ lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman
 </span></span><span lang=EN-US>In Linux: from the <i>AppImage</i> file.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle><span lang=EN-US>The contents are extracted
-to the &quot;squashfs-root&quot; directory in the current working directory using:</span></p>
+to the &quot;squashfs-root&quot; directory in the current working directory
+using:</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:34.8pt'><em><span
 lang=EN-US style='font-family:"Calibri",sans-serif'>./iSanXoT_Launcher_1.x.linux-x86_64.AppImage
 --appimage-extract</span></em></p>
 
-<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>Now you can launch the iSanXoT
-application:</span></p>
+<p class=MsoListParagraphCxSpMiddle><span lang=EN-US>Now you can launch the
+iSanXoT application:</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:34.8pt'><em><span
 lang=EN-US style='font-family:"Calibri",sans-serif'>squashfs-root/AppRun [...]</span></em></p>
@@ -249,7 +250,7 @@ application.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img width=482 height=317 id="Picture 2"
-src="images/images/Getting_Started_files/image001.png"></span></p>
+src="images/Getting_Started_files/image001.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>1</span></b><b><span lang=EN-US>. <a name="_Ref103093720">Installation
@@ -275,8 +276,8 @@ corner of the main iSanXoT window.</span></p>
 iSanXoT window.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>A dialog window will show up asking you to
-confirm the application closing. Click “Yes” if you really want to quit iSanXoT.
-</span></p>
+confirm the application closing. Click “Yes” if you really want to quit
+iSanXoT. </span></p>
 
 <p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
 
@@ -285,14 +286,14 @@ confirm the application closing. Click “Yes” if you really want to quit iSan
 <p class=MsoNormal><span lang=EN-US>An iSanXoT project is primarily a container
 used to structure the data coming from your input file(s) and your workflow.
 The input file contains the identification and quantification data (for further
-details see the <a href="#_Input_Adaptor">Input Adaptor</a> Section). These fully-customisable
-workflows can perform quantitative proteomics analysis, systems biology
-analysis, and comparison and merging of experimental data from technical or
-biological replicates.</span></p>
+details see the <a href="#_Input_Adaptor">Input Adaptor</a> Section). These
+fully-customisable workflows can perform quantitative proteomics analysis,
+systems biology analysis, and comparison and merging of experimental data from
+technical or biological replicates.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=251 height=240 id="Picture 3"
-src="images/images/Getting_Started_files/image002.png"></span></p>
+src="images/Getting_Started_files/image002.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114194"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>2</span></b><b><span lang=EN-US>. Project menu.</span></b></p>
 
@@ -305,7 +306,7 @@ select a project folder where iSanXoT output files will be stored.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=536 height=199 id="Picture 4"
-src="images/images/Getting_Started_files/image003.png"></span></p>
+src="images/Getting_Started_files/image003.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>3</span></b><b><span lang=EN-US>. Window that creates a new project.</span></b></p>
@@ -336,9 +337,9 @@ and workflows.</span></p>
 
 <p class=MsoListParagraphCxSpMiddle style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>Processes: Links to real-time display of the processes
-currently in execution by iSanXoT (see <a href="#_Running_Processes">Running Processes</a>
-Section).</span></p>
+</span></span><span lang=EN-US>Processes: Links to real-time display of the
+processes currently in execution by iSanXoT (see <a href="#_Running_Processes">Running
+Processes</a> Section).</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -351,8 +352,8 @@ help.</span></p>
 style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </span></span><span
 lang=EN-US>Five tabs are displayed in iSanXoT’s project page. The Input tab
 displays the Project folder, where iSanXoT output files are stored, as well as
-the Identification file used in the project (see <a href="#_Adaptors">Input Adaptor</a>
-Section). The remaining four tabs give access to iSanXoT modules: <a
+the Identification file used in the project (see <a href="#_Adaptors">Input
+Adaptor</a> Section). The remaining four tabs give access to iSanXoT modules: <a
 href="#_Relation_tables_module">Relation Tables</a>, <a href="#_Basic_modules_1">Basic
 Modules</a>, <a href="#_Compound_modules">Compound Modules</a>, and <a
 href="#_Reports_modules">Report Modules</a>.</span></p>
@@ -361,7 +362,7 @@ href="#_Reports_modules">Report Modules</a>.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=570 height=337 id="Picture 132"
-src="images/images/Getting_Started_files/image004.png"></span></p>
+src="images/Getting_Started_files/image004.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114143"></a><a name="_Ref103114150"><b><span
 lang=EN-US>Figure </span></b></a><b><span lang=EN-US>4</span></b><b><span
@@ -424,14 +425,14 @@ appropriate menu item as explained in the next Section.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>The <i>Project &gt; Save Project</i> option
 saves your project, which contains the input data and the workflow elements, to
-the “Project folder”. The project files are saved in the “.isanxot” folder. WARNING:
-Do not manipulate or delete the information stored in the “.isanxot” folder;
-you risk losing your project.</span></p>
+the “Project folder”. The project files are saved in the “.isanxot” folder.
+WARNING: Do not manipulate or delete the information stored in the “.isanxot”
+folder; you risk losing your project.</span></p>
 
-<p class=MsoNormal><span lang=EN-US>Whenever iSanXoT is prompted to save a project,
-the corresponding workflow is first validated for consistency and won’t be
-saved when failed. Neither will the workflow execute if it has not been validated
-previously.</span></p>
+<p class=MsoNormal><span lang=EN-US>Whenever iSanXoT is prompted to save a
+project, the corresponding workflow is first validated for consistency and
+won’t be saved when failed. Neither will the workflow execute if it has not
+been validated previously.</span></p>
 
 <p class=MsoNormal><span lang=EN-US>As well as the “.isanxot” folder, the
 following folders are necessary to shape your project:</span></p>
@@ -468,15 +469,15 @@ style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&
 
 <h2><a name="_Running_Processes"></a><span lang=EN-US>Running Processes</span></h2>
 
-<p class=MsoNormal><span lang=EN-US>When workflow execution successfully starts,
-a new window shows up displaying information about the processes currently
-running:</span></p>
+<p class=MsoNormal><span lang=EN-US>When workflow execution successfully
+starts, a new window shows up displaying information about the processes
+currently running:</span></p>
 
 <p class=MsoListParagraphCxSpFirst style='text-indent:-18.0pt'><span
 lang=EN-US style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span lang=EN-US>The Project logs table shows project execution status.
-Several project executions can be monitored here, and the user must click a row
-to have the corresponding workflow logs displayed (see below).</span></p>
+</span></span><span lang=EN-US>The Project logs table shows project execution
+status. Several project executions can be monitored here, and the user must
+click a row to have the corresponding workflow logs displayed (see below).</span></p>
 
 <p class=MsoListParagraphCxSpLast style='text-indent:-18.0pt'><span lang=EN-US
 style='font-family:Symbol'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
@@ -488,14 +489,14 @@ the job status is “cached”).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=378 height=262 id="Picture 98"
-src="images/images/Getting_Started_files/image005.png"></span></p>
+src="images/Getting_Started_files/image005.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>5</span></b><b><span lang=EN-US>. View of running processes.</span></b></p>
 
 <p class=MsoNormal align=left style='text-align:left'><span lang=EN-US>The
-running processes window can be also reached from the menu by selecting the “Processes
-&gt; Main page” option.</span></p>
+running processes window can be also reached from the menu by selecting the
+“Processes &gt; Main page” option.</span></p>
 
 <p class=MsoNormal align=left style='text-align:left'><span lang=EN-US>&nbsp;</span></p>
 
