@@ -23,6 +23,10 @@ then
 fi
 
 
+echo "** removing old htm/images files..."
+rm -rf ${ENV_HOME}/*.htm
+rm -rf ${ENV_HOME}/images/*_files
+
 echo "** copying the section help documents into root folder..."
 cp -r ${ENV_HOME}/docs/user_guides/sections_${ISANXOT_VERSION}/*.htm  ${ENV_HOME}
 
@@ -31,11 +35,17 @@ echo "** copying the image files into images folder..."
 cp -r ${ENV_HOME}/docs/user_guides/sections_${ISANXOT_VERSION}/*_files  ${ENV_HOME}/images
 
 
+echo "** adding the 'images' folder in the src files..."
+find ${ENV_HOME} -type f -name '*.htm' | xargs sed -i 's/src="/src="images\//g'
+
+
+echo "** removing the section '<style>.*</style>' in the *.htm files..."
+find ${ENV_HOME} -type f -name '*.htm' | xargs sed -i 's/<style>//g; s/<\/style>//g'
+
+
 echo "** rename the extensions (*.htm -> *.md)..."
 for file in ${ENV_HOME}/*.htm; do 
     mv -- "$file" "${file%.htm}.md"
 done
 
 
-echo "** changing the source the extensions (*.htm -> *.md)..."
-find ${ENV_HOME} -type f -name '*.md' | xargs sed -i 's/src="/src="images\//g'

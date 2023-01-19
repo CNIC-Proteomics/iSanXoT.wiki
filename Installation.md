@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=utf-8">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -131,7 +131,7 @@ div.WordSection1
 ul
 	{margin-bottom:0cm;}
 -->
-</style>
+
 
 </head>
 
@@ -191,7 +191,7 @@ window will show up:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=399 height=310 id="Picture 28" src="images/Installation_files/image001.jpg"></span></p>
+width=399 height=310 id="Picture 28" src="images/images/Installation_files/image001.jpg"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>WARNING: Windows Defender SmartScreen might
 show a prompt suggesting that you cancel the installation; in such case click
@@ -199,20 +199,20 @@ show a prompt suggesting that you cancel the installation; in such case click
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=332 height=140 id="Picture 43"
-src="images/Installation_files/image002.png"></span></p>
+src="images/images/Installation_files/image002.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Then, you can choose the iSanXoT
 installation folder:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=399 height=310 id="Picture 25" src="images/Installation_files/image003.jpg"></span></p>
+width=399 height=310 id="Picture 25" src="images/images/Installation_files/image003.jpg"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Wait while iSanXoT is being installed.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=406 height=316 id="Picture 22" src="images/Installation_files/image004.png"
+width=406 height=316 id="Picture 22" src="images/images/Installation_files/image004.png"
 alt="Installing window"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Once the installation has been completed,
@@ -220,7 +220,7 @@ you are ready to run.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=406 height=316 id="Picture 21" src="images/Installation_files/image005.png"
+width=406 height=316 id="Picture 21" src="images/images/Installation_files/image005.png"
 alt="Completing setup"></span></p>
 
 <p class=MsoNormal><span lang=EN-US style='font-family:"Segoe UI",sans-serif;
@@ -240,14 +240,14 @@ and a shortcut to the Applications folder, together with some sort of linking ar
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=416 height=309 id="Picture 19"
-src="images/Installation_files/image006.png" alt="Installer window"></span></p>
+src="images/images/Installation_files/image006.png" alt="Installer window"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Simply drag the iSanXoT icon to your
 Applications folder...</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=439 height=315 id="Picture 18" src="images/Installation_files/image007.png"
+width=439 height=315 id="Picture 18" src="images/images/Installation_files/image007.png"
 alt="Installing window"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>and you're done: the iSanXoT application is
@@ -266,7 +266,7 @@ in an <i>AppImage</i>.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=567 height=241 id="Picture 11"
-src="images/Installation_files/image008.png"></span></p>
+src="images/images/Installation_files/image008.png"></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-left:0cm'><span lang=EN-US>The
 AppImage file is just the application's compressed image. When executed, the application

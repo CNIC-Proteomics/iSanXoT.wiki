@@ -119,7 +119,7 @@ with iSanXoT). The FDR for peptide identification was calculated using the
 refined method [7].</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=536 height=234 id="Picture 88" src="images/WKF_3_files/image001.jpg"></p>
+width=536 height=234 id="Picture 88" src="WKF_3_files/image001.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772176"></a><a name="_Ref122700968"><i><span
@@ -143,7 +143,7 @@ ratios indicated in the corresponding task table (<i><span style='line-height:
 107%;color:#BF8F00'>Figure 2</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=557 height=118 id="Picture 243" src="images/WKF_3_files/image002.png"></p>
+width=557 height=118 id="Picture 243" src="WKF_3_files/image002.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772189"></a><a name="_Ref122700980"><i><span
@@ -161,7 +161,7 @@ weight is the inverse of the variance associated with the log2-ratio, and
 therefore a higher weight corresponds to a more accurate quantification.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=527 height=108 id="Picture 247" src="images/WKF_3_files/image003.png"></p>
+width=527 height=108 id="Picture 247" src="WKF_3_files/image003.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772226"></a><a name="_Ref122700992"><i><span
@@ -187,7 +187,7 @@ peptides for the calculation of variance in the <i>peptide-to-protein</i>
 integration [4].</p>
 
 <p class=MsoNormal align=center style='text-align:center'><img width=545
-height=153 id="Picture 89" src="images/WKF_3_files/image004.png"></p>
+height=153 id="Picture 89" src="WKF_3_files/image004.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772240"></a><a name="_Ref122701063"><i><span
@@ -209,7 +209,7 @@ color:#BF8F00'>Figure 1</span></i>B and <i><span style='line-height:107%;
 color:#BF8F00'>Figure 5</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=579 height=98 id="Picture 65" src="images/WKF_3_files/image005.png"></p>
+width=579 height=98 id="Picture 65" src="WKF_3_files/image005.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772294"></a><a name="_Ref122701108"><i><span
@@ -228,7 +228,7 @@ Cys-containing peptides will not be considered for the calculation of variance
 in the <i>peptide-to-protein</i> integration.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=535 height=193 id="Picture 255" src="images/WKF_3_files/image006.png"></p>
+width=535 height=193 id="Picture 255" src="WKF_3_files/image006.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772399"></a><a name="_Ref122701294"><i><span
@@ -285,7 +285,7 @@ color:#BF8F00'>Figure 7</span></i>B shows the relative abundance of
 Cys-containing peptides provided by the <i>peptide-to-protein</i> integration. </p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=470 height=383 id="Picture 12" src="images/WKF_3_files/image007.jpg"></p>
+width=470 height=383 id="Picture 12" src="WKF_3_files/image007.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772417"></a><a name="_Ref122701319"><i><span

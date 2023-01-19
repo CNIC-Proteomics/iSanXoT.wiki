@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=utf-8">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -102,7 +102,7 @@ span.Heading4Char
 div.WordSection1
 	{page:WordSection1;}
 -->
-</style>
+
 
 </head>
 

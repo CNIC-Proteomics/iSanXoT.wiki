@@ -97,7 +97,7 @@ the basic module REPORT (<i><span style='line-height:107%;color:#BF8F00'>Figure
 based on the WSPP statistical model [2] and the SBT algorithm [3].</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=655 height=304 id="Picture 20" src="images/WKF_1_files/image001.jpg"></p>
+width=655 height=304 id="Picture 20" src="WKF_1_files/image001.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771130"></a><a name="_Ref122446667"><i><span
@@ -118,7 +118,7 @@ integrations are carried out.</p>
 
 <p class=MsoNormal align=center style='text-align:center;text-indent:.5in;
 page-break-after:avoid'><img width=553 height=177 id="Picture 38"
-src="images/WKF_1_files/image002.png"></p>
+src="WKF_1_files/image002.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771182"></a><a name="_Ref122448847"><i><span
@@ -146,7 +146,7 @@ color:#BF8F00'>Figure 1</span></i>B and <i><span style='line-height:107%;
 color:#BF8F00'>Figure 3</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=579 height=149 id="Picture 40" src="images/WKF_1_files/image003.png"></p>
+width=579 height=149 id="Picture 40" src="WKF_1_files/image003.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771279"></a><a name="_Ref122622320"><i><span
@@ -166,7 +166,7 @@ protein function databases (<i><span style='line-height:107%;color:#BF8F00'>Figu
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 style='font-size:14.0pt;line-height:107%'><img width=619 height=166
-id="Picture 35" src="images/WKF_1_files/image004.png"></span></p>
+id="Picture 35" src="WKF_1_files/image004.png"></span></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771300"></a><a name="_Ref122622483"><i><span
@@ -214,7 +214,7 @@ The simple options used in this workflow are the following:</p>
 margin-left:.5in;margin-bottom:.0001pt;line-height:normal'>&nbsp;</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><i><img
-border=0 width=623 height=93 id="Picture 39" src="images/WKF_1_files/image005.png"></i></p>
+border=0 width=623 height=93 id="Picture 39" src="WKF_1_files/image005.png"></i></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771377"></a><a name="_Ref122622693"><i><span
@@ -253,7 +253,7 @@ the REPORT module have been used in this workflow (<i><span style='line-height:
 </ul>
 
 <p class=MsoNormal align=center style='text-align:center'><img border=0
-width=248 height=323 id="Picture 74" src="images/WKF_1_files/image006.png"></p>
+width=248 height=323 id="Picture 74" src="WKF_1_files/image006.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771474"></a><a name="_Ref122623033"><i><span

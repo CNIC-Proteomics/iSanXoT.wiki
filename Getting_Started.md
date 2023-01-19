@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=utf-8">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -178,7 +178,7 @@ div.WordSection1
 ul
 	{margin-bottom:0cm;}
 -->
-</style>
+
 
 </head>
 
@@ -249,7 +249,7 @@ application.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img width=482 height=317 id="Picture 2"
-src="images/Getting_Started_files/image001.png"></span></p>
+src="images/images/Getting_Started_files/image001.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>1</span></b><b><span lang=EN-US>. <a name="_Ref103093720">Installation
@@ -292,7 +292,7 @@ biological replicates.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=251 height=240 id="Picture 3"
-src="images/Getting_Started_files/image002.png"></span></p>
+src="images/images/Getting_Started_files/image002.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114194"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>2</span></b><b><span lang=EN-US>. Project menu.</span></b></p>
 
@@ -305,7 +305,7 @@ select a project folder where iSanXoT output files will be stored.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=536 height=199 id="Picture 4"
-src="images/Getting_Started_files/image003.png"></span></p>
+src="images/images/Getting_Started_files/image003.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>3</span></b><b><span lang=EN-US>. Window that creates a new project.</span></b></p>
@@ -361,7 +361,7 @@ href="#_Reports_modules">Report Modules</a>.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=570 height=337 id="Picture 132"
-src="images/Getting_Started_files/image004.png"></span></p>
+src="images/images/Getting_Started_files/image004.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114143"></a><a name="_Ref103114150"><b><span
 lang=EN-US>Figure </span></b></a><b><span lang=EN-US>4</span></b><b><span
@@ -488,7 +488,7 @@ the job status is “cached”).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=378 height=262 id="Picture 98"
-src="images/Getting_Started_files/image005.png"></span></p>
+src="images/images/Getting_Started_files/image005.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>5</span></b><b><span lang=EN-US>. View of running processes.</span></b></p>

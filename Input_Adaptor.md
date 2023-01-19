@@ -3,7 +3,7 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<style>
+
 <!--
  /* Font Definitions */
  @font-face
@@ -65,7 +65,7 @@ div.WordSection1
 ul
 	{margin-bottom:0in;}
 -->
-</style>
+
 
 </head>
 
@@ -93,7 +93,7 @@ described in this Section.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><b><span
 style='font-size:16.0pt;line-height:107%'><img width=374 height=322
-id="Picture 100" src="images/Input_Adaptor_files/image001.jpg"></span></b></p>
+id="Picture 100" src="images/images/Input_Adaptor_files/image001.jpg"></span></b></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123773334"></a><a name="_Ref122706385"><i><span
@@ -115,7 +115,7 @@ ID-q file in the Input Adaptor main window.</span></i></p>
 
 <p class=MsoNormalCxSpMiddle align=center style='margin-left:.5in;text-align:
 center;text-indent:22.0pt;page-break-after:avoid'><img width=502 height=151
-id="Picture 101" src="images/Input_Adaptor_files/image002.png"></p>
+id="Picture 101" src="images/images/Input_Adaptor_files/image002.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123773359"></a><a name="_Ref122706414"><i><span
@@ -138,7 +138,7 @@ iSanXoT Input Adaptor prepare the ID-q file.</span></i></p>
 
 <p class=MsoNormalCxSpMiddle align=center style='margin-left:.5in;text-align:
 center;page-break-after:avoid'><img width=385 height=448 id="Picture 86"
-src="images/Input_Adaptor_files/image003.png"></p>
+src="images/images/Input_Adaptor_files/image003.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123773412"></a><a name="_Ref123773368"></a><a
