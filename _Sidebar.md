@@ -47,7 +47,7 @@
     - [Asterisk is our jack of alltrades](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#asterisk-is-our-jack-of-alltrades)
     - [More params](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#more-params)
     - [Filter for report and sanson modules](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Modules#filter-for-report-and-sanson)
-+ [Executing a workflow template](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Executing_workflow_template)
++ [Importing a workflow template](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Importing_workflow_template)
 + [Input Adaptor](https://github.com/CNIC-Proteomics/iSanXoT/wiki/Input_Adaptor)
 + [Sample Workflows]
   * [WSPP-SBT](https://github.com/CNIC-Proteomics/iSanXoT/wiki/WKF_1)
