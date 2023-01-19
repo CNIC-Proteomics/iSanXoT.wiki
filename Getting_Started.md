@@ -3,7 +3,182 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=utf-8">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<base href="images/">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:12.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:107%;
+	page-break-after:avoid;
+	border:none;
+	padding:0cm;
+	font-size:26.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;}
+h2
+	{mso-style-link:"Heading 2 Char";
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	page-break-after:avoid;
+	font-size:20.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;}
+h3
+	{mso-style-link:"Heading 3 Char";
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	page-break-after:avoid;
+	font-size:16.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;}
+h4
+	{mso-style-link:"Heading 4 Char";
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	page-break-after:avoid;
+	font-size:14.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:normal;
+	font-style:italic;}
+p.MsoCaption, li.MsoCaption, div.MsoCaption
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:10.0pt;
+	margin-left:0cm;
+	text-align:center;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	color:#BF8F00;
+	font-style:italic;}
+a:link, span.MsoHyperlink
+	{font-family:"Calibri",sans-serif;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:#954F72;
+	text-decoration:underline;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+span.Heading2Char
+	{mso-style-name:"Heading 2 Char";
+	mso-style-link:"Heading 2";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+span.Heading3Char
+	{mso-style-name:"Heading 3 Char";
+	mso-style-link:"Heading 3";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+span.Heading4Char
+	{mso-style-name:"Heading 4 Char";
+	mso-style-link:"Heading 4";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-style:italic;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:70.85pt 3.0cm 70.85pt 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
 
 </head>
 
@@ -74,7 +249,7 @@ application.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img width=482 height=317 id="Picture 2"
-src="Getting_Started_files/image001.png"></span></p>
+src="images/Getting_Started_files/image001.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>1</span></b><b><span lang=EN-US>. <a name="_Ref103093720">Installation
@@ -117,7 +292,7 @@ biological replicates.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=251 height=240 id="Picture 3"
-src="Getting_Started_files/image002.png"></span></p>
+src="images/Getting_Started_files/image002.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114194"><b><span lang=EN-US>Figure </span></b></a><b><span lang=EN-US>2</span></b><b><span lang=EN-US>. Project menu.</span></b></p>
 
@@ -130,7 +305,7 @@ select a project folder where iSanXoT output files will be stored.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=536 height=199 id="Picture 4"
-src="Getting_Started_files/image003.png"></span></p>
+src="images/Getting_Started_files/image003.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>3</span></b><b><span lang=EN-US>. Window that creates a new project.</span></b></p>
@@ -186,7 +361,7 @@ href="#_Reports_modules">Report Modules</a>.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=570 height=337 id="Picture 132"
-src="Getting_Started_files/image004.png"></span></p>
+src="images/Getting_Started_files/image004.png"></span></p>
 
 <p class=MsoCaption><a name="_Ref103114143"></a><a name="_Ref103114150"><b><span
 lang=EN-US>Figure </span></b></a><b><span lang=EN-US>4</span></b><b><span
@@ -313,7 +488,7 @@ the job status is “cached”).</span></p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 lang=EN-US><img border=0 width=378 height=262 id="Picture 98"
-src="Getting_Started_files/image005.png"></span></p>
+src="images/Getting_Started_files/image005.png"></span></p>
 
 <p class=MsoCaption><b><span lang=EN-US>Figure </span></b><b><span
 lang=EN-US>5</span></b><b><span lang=EN-US>. View of running processes.</span></b></p>

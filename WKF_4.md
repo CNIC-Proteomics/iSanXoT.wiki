@@ -3,7 +3,48 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<base href="images/">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
 
 </head>
 
@@ -33,7 +74,7 @@ among other software packages (see Section below to learn how these data are
 adapted to be used with iSanXoT).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=480 height=371 id="Picture 90" src="WKF_4_files/image001.jpg"></p>
+width=480 height=371 id="Picture 90" src="images/WKF_4_files/image001.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772496"></a><a name="_Ref122703200"><i><span
@@ -62,7 +103,7 @@ indicated by the square brackets), then the average of the two average values
 is calculated (as indicated by the comma).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=595 height=237 id="Picture 44" src="WKF_4_files/image002.png"></p>
+width=595 height=237 id="Picture 44" src="images/WKF_4_files/image002.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772513"></a><a name="_Ref122703216"><i><span
@@ -80,7 +121,7 @@ and statistical weight values (<i><span style='line-height:107%;color:#BF8F00'>F
 3</span></i>). </p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=606 height=132 id="Picture 72" src="WKF_4_files/image003.png"></p>
+width=606 height=132 id="Picture 72" src="images/WKF_4_files/image003.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772529"></a><a name="_Ref122703265"><i><span
@@ -104,7 +145,7 @@ according to the module task table (<i><span style='line-height:107%;
 color:#BF8F00'>Figure 4</span></i>, Bottom).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=536 height=154 id="Picture 91" src="WKF_4_files/image004.png"></p>
+width=536 height=154 id="Picture 91" src="images/WKF_4_files/image004.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772550"></a><a name="_Ref122703295"><i><span
@@ -123,7 +164,7 @@ table mentioned describes the relationships between the peptide level (<i>i.e.</
 the lower level) and the protein level (<i>i.e.</i> the higher level).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=581 height=76 id="Picture 36" src="WKF_4_files/image005.png"></p>
+width=581 height=76 id="Picture 36" src="images/WKF_4_files/image005.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772598"></a><a name="_Ref122703345"><i><span
@@ -146,7 +187,7 @@ where proteins have been tagged with their corresponding species (<i><span style
 table was built based on the file <i>HumanSaccEcoliPME12_...&#8204;&#8204;&#8204;_species.tsv</i>.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=264 height=185 id="Picture 73" src="WKF_4_files/image006.png"></p>
+width=264 height=185 id="Picture 73" src="images/WKF_4_files/image006.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772697"></a><a name="_Ref122703568"><i><span
@@ -186,7 +227,7 @@ color:#BF8F00'>Figure 4</span></i>, Bottom).</p>
 
 <p class=MsoNormal align=center style='text-align:center;text-indent:.5in;
 page-break-after:avoid'><img width=560 height=136 id="Picture 9"
-src="WKF_4_files/image007.png"></p>
+src="images/WKF_4_files/image007.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772755"></a><a name="_Ref122703609"><i><span
@@ -227,7 +268,7 @@ following variables were considered:</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 style='font-size:14.0pt;line-height:107%'><img width=608 height=70
-id="Picture 92" src="WKF_4_files/image008.png"></span></p>
+id="Picture 92" src="images/WKF_4_files/image008.png"></span></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123768547"></a><a name="_Ref122703805"><i><span
@@ -273,7 +314,7 @@ color:#BF8F00'>Figure 9</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;text-indent:.5in;
 page-break-after:avoid'><img width=453 height=384 id="Picture 94"
-src="WKF_4_files/image009.png"></p>
+src="images/WKF_4_files/image009.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123773060"></a><a name="_Ref122704192"><i><span
@@ -293,8 +334,8 @@ font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span><
 execute this workflow can be downloaded from </p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WPP_LabelFree.zip"><span
-style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WPP_LabelFree.zip</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_LabelFree.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_LabelFree.zip</span></a>.</p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>

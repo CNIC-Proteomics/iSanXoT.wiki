@@ -3,7 +3,58 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<base href="images/">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoCaption, li.MsoCaption, div.MsoCaption
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	text-align:center;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	color:#BF8F00;
+	font-style:italic;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
 
 </head>
 
@@ -42,7 +93,7 @@ sequences using Proteome Discoverer 2.1 (Thermo Fisher Scientific; see Section
 for peptide identification was calculated using the refined method [7].</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=466 height=458 id="Picture 78" src="WKF_2_files/image001.jpg"></p>
+width=466 height=458 id="Picture 78" src="images/WKF_2_files/image001.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771564"></a><a name="_Ref122690540"><i><span
@@ -67,7 +118,7 @@ log2 ratios indicated in the corresponding task table (<i><span
 style='line-height:107%;color:#BF8F00'>Figure 2</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=620 height=324 id="Picture 50" src="WKF_2_files/image002.png"></p>
+width=620 height=324 id="Picture 50" src="images/WKF_2_files/image002.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771575"></a><a name="_Ref122690553"><i><span
@@ -85,7 +136,7 @@ weight is the inverse of the variance associated with the log2-ratio, and
 therefore a higher weight corresponds to a more accurate quantification.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=566 height=148 id="Picture 51" src="WKF_2_files/image003.png"></p>
+width=566 height=148 id="Picture 51" src="images/WKF_2_files/image003.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771591"></a><a name="_Ref122691254"><i><span
@@ -108,7 +159,7 @@ not discarded in this integration as prompted by the 0 value indicated for the
 FDR parameter.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=379 height=144 id="Picture 87" src="WKF_2_files/image004.jpg"></p>
+width=379 height=144 id="Picture 87" src="images/WKF_2_files/image004.jpg"></p>
 
 <p class=MsoCaption><a name="_Ref124348788">Figure </a>4 . The LEVEL CALIBRATOR
 (Top) and INTEGRATE (Bottom) task tables for workflow 2.</p>
@@ -128,7 +179,7 @@ text file containing functional annotations from the Gene Ontology
 knowledgebase [5].</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=575 height=115 id="Picture 93" src="WKF_2_files/image005.png"></p>
+width=575 height=115 id="Picture 93" src="images/WKF_2_files/image005.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771687"></a><a name="_Ref122691348"><i><span
@@ -154,7 +205,7 @@ merged data files and relation tables that are later integrated to the
 above-described four grouped levels.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=550 height=107 id="Picture 54" src="WKF_2_files/image006.png"></p>
+width=550 height=107 id="Picture 54" src="images/WKF_2_files/image006.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771757"></a><a name="_Ref122699608"><i><span
@@ -181,7 +232,7 @@ weight of the samples indicated under<i> Ratio numerator</i> and <i>Ratio
 denominator</i>, respectively).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=400 height=76 id="Picture 55" src="WKF_2_files/image007.png"></p>
+width=400 height=76 id="Picture 55" src="images/WKF_2_files/image007.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771774"></a><a name="_Ref122699630"><i><span
@@ -209,7 +260,7 @@ retrieved from a text file containing functional annotations from the Gene Ontol
 knowledgebase [3].</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=299 height=83 id="Picture 99" src="WKF_2_files/image008.png"></p>
+width=299 height=83 id="Picture 99" src="images/WKF_2_files/image008.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771804"></a><a name="_Ref122699654"><i><span
@@ -259,7 +310,7 @@ asterisk:</p>
 normal'>&nbsp;</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=568 height=106 id="Picture 104" src="WKF_2_files/image009.png"></p>
+width=568 height=106 id="Picture 104" src="images/WKF_2_files/image009.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771910"></a><a name="_Ref122699736"><i><span
@@ -301,7 +352,7 @@ style='line-height:107%;color:#BF8F00'>Figure 10</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;text-indent:.5in;
 page-break-after:avoid'><img width=528 height=239 id="Picture 15"
-src="WKF_2_files/image010.jpg"></p>
+src="images/WKF_2_files/image010.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772030"></a><a name="_Ref122699849"><i><span
@@ -322,8 +373,8 @@ font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span><
 execute this workflow can be downloaded from </p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_NORCOM_RATIOS_SBT.zip"><span
-style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_NORCOM_RATIOS_SBT.zip</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_NORCOM_RATIOS_SBT.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_NORCOM_RATIOS_SBT.zip</span></a></p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>

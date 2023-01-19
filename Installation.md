@@ -3,7 +3,135 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=utf-8">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<base href="images/">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Segoe UI";
+	panose-1:2 11 5 2 4 2 4 2 2 3;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:0cm;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:12.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:107%;
+	page-break-after:avoid;
+	border:none;
+	padding:0cm;
+	font-size:26.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;}
+h3
+	{mso-style-link:"Heading 3 Char";
+	margin-top:2.0pt;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:0cm;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	page-break-after:avoid;
+	font-size:16.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;}
+a:link, span.MsoHyperlink
+	{font-family:"Calibri",sans-serif;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:#954F72;
+	text-decoration:underline;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:0cm;
+	margin-left:36.0pt;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{margin-top:0cm;
+	margin-right:0cm;
+	margin-bottom:8.0pt;
+	margin-left:36.0pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+span.Heading3Char
+	{mso-style-name:"Heading 3 Char";
+	mso-style-link:"Heading 3";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:595.3pt 841.9pt;
+	margin:70.85pt 3.0cm 70.85pt 3.0cm;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0cm;}
+ul
+	{margin-bottom:0cm;}
+-->
+</style>
 
 </head>
 
@@ -63,7 +191,7 @@ window will show up:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=399 height=310 id="Picture 28" src="Installation_files/image001.jpg"></span></p>
+width=399 height=310 id="Picture 28" src="images/Installation_files/image001.jpg"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>WARNING: Windows Defender SmartScreen might
 show a prompt suggesting that you cancel the installation; in such case click
@@ -71,20 +199,20 @@ show a prompt suggesting that you cancel the installation; in such case click
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=332 height=140 id="Picture 43"
-src="Installation_files/image002.png"></span></p>
+src="images/Installation_files/image002.png"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Then, you can choose the iSanXoT
 installation folder:</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=399 height=310 id="Picture 25" src="Installation_files/image003.jpg"></span></p>
+width=399 height=310 id="Picture 25" src="images/Installation_files/image003.jpg"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Wait while iSanXoT is being installed.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=406 height=316 id="Picture 22" src="Installation_files/image004.png"
+width=406 height=316 id="Picture 22" src="images/Installation_files/image004.png"
 alt="Installing window"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Once the installation has been completed,
@@ -92,7 +220,7 @@ you are ready to run.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=406 height=316 id="Picture 21" src="Installation_files/image005.png"
+width=406 height=316 id="Picture 21" src="images/Installation_files/image005.png"
 alt="Completing setup"></span></p>
 
 <p class=MsoNormal><span lang=EN-US style='font-family:"Segoe UI",sans-serif;
@@ -112,14 +240,14 @@ and a shortcut to the Applications folder, together with some sort of linking ar
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=416 height=309 id="Picture 19"
-src="Installation_files/image006.png" alt="Installer window"></span></p>
+src="images/Installation_files/image006.png" alt="Installer window"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>Simply drag the iSanXoT icon to your
 Applications folder...</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US
 style='font-family:"Segoe UI",sans-serif;color:#24292E'><img border=0
-width=439 height=315 id="Picture 18" src="Installation_files/image007.png"
+width=439 height=315 id="Picture 18" src="images/Installation_files/image007.png"
 alt="Installing window"></span></p>
 
 <p class=MsoNormal><span lang=EN-US>and you're done: the iSanXoT application is
@@ -138,7 +266,7 @@ in an <i>AppImage</i>.</span></p>
 
 <p class=MsoNormal align=center style='text-align:center'><span lang=EN-US><img
 border=0 width=567 height=241 id="Picture 11"
-src="Installation_files/image008.png"></span></p>
+src="images/Installation_files/image008.png"></span></p>
 
 <p class=MsoListParagraphCxSpFirst style='margin-left:0cm'><span lang=EN-US>The
 AppImage file is just the application's compressed image. When executed, the application

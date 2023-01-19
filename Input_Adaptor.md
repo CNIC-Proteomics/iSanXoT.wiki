@@ -3,7 +3,69 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<base href="images/">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+h1
+	{mso-style-link:"Heading 1 Char";
+	margin-top:12.0pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
+	margin-bottom:.0001pt;
+	text-align:center;
+	line-height:107%;
+	page-break-after:avoid;
+	border:none;
+	padding:0in;
+	font-size:26.0pt;
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;}
+span.Heading1Char
+	{mso-style-name:"Heading 1 Char";
+	mso-style-link:"Heading 1";
+	font-family:"Calibri Light",sans-serif;
+	color:#BF8F00;
+	font-weight:bold;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
 
 </head>
 
@@ -31,7 +93,7 @@ described in this Section.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><b><span
 style='font-size:16.0pt;line-height:107%'><img width=374 height=322
-id="Picture 100" src="Input_Adaptor_files/image001.jpg"></span></b></p>
+id="Picture 100" src="images/Input_Adaptor_files/image001.jpg"></span></b></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123773334"></a><a name="_Ref122706385"><i><span
@@ -53,7 +115,7 @@ ID-q file in the Input Adaptor main window.</span></i></p>
 
 <p class=MsoNormalCxSpMiddle align=center style='margin-left:.5in;text-align:
 center;text-indent:22.0pt;page-break-after:avoid'><img width=502 height=151
-id="Picture 101" src="Input_Adaptor_files/image002.png"></p>
+id="Picture 101" src="images/Input_Adaptor_files/image002.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123773359"></a><a name="_Ref122706414"><i><span
@@ -76,7 +138,7 @@ iSanXoT Input Adaptor prepare the ID-q file.</span></i></p>
 
 <p class=MsoNormalCxSpMiddle align=center style='margin-left:.5in;text-align:
 center;page-break-after:avoid'><img width=385 height=448 id="Picture 86"
-src="Input_Adaptor_files/image003.png"></p>
+src="images/Input_Adaptor_files/image003.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123773412"></a><a name="_Ref123773368"></a><a

@@ -3,7 +3,86 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<base href="images/">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraph, li.MsoListParagraph, div.MsoListParagraph
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:.5in;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpFirst, li.MsoListParagraphCxSpFirst, div.MsoListParagraphCxSpFirst
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpMiddle, li.MsoListParagraphCxSpMiddle, div.MsoListParagraphCxSpMiddle
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:.5in;
+	margin-bottom:.0001pt;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+p.MsoListParagraphCxSpLast, li.MsoListParagraphCxSpLast, div.MsoListParagraphCxSpLast
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:.5in;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
 
 </head>
 
@@ -40,7 +119,7 @@ with iSanXoT). The FDR for peptide identification was calculated using the
 refined method [7].</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=536 height=234 id="Picture 88" src="WKF_3_files/image001.jpg"></p>
+width=536 height=234 id="Picture 88" src="images/WKF_3_files/image001.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772176"></a><a name="_Ref122700968"><i><span
@@ -64,7 +143,7 @@ ratios indicated in the corresponding task table (<i><span style='line-height:
 107%;color:#BF8F00'>Figure 2</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=557 height=118 id="Picture 243" src="WKF_3_files/image002.png"></p>
+width=557 height=118 id="Picture 243" src="images/WKF_3_files/image002.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772189"></a><a name="_Ref122700980"><i><span
@@ -82,7 +161,7 @@ weight is the inverse of the variance associated with the log2-ratio, and
 therefore a higher weight corresponds to a more accurate quantification.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=527 height=108 id="Picture 247" src="WKF_3_files/image003.png"></p>
+width=527 height=108 id="Picture 247" src="images/WKF_3_files/image003.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772226"></a><a name="_Ref122700992"><i><span
@@ -108,7 +187,7 @@ peptides for the calculation of variance in the <i>peptide-to-protein</i>
 integration [4].</p>
 
 <p class=MsoNormal align=center style='text-align:center'><img width=545
-height=153 id="Picture 89" src="WKF_3_files/image004.png"></p>
+height=153 id="Picture 89" src="images/WKF_3_files/image004.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772240"></a><a name="_Ref122701063"><i><span
@@ -130,7 +209,7 @@ color:#BF8F00'>Figure 1</span></i>B and <i><span style='line-height:107%;
 color:#BF8F00'>Figure 5</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=579 height=98 id="Picture 65" src="WKF_3_files/image005.png"></p>
+width=579 height=98 id="Picture 65" src="images/WKF_3_files/image005.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772294"></a><a name="_Ref122701108"><i><span
@@ -149,7 +228,7 @@ Cys-containing peptides will not be considered for the calculation of variance
 in the <i>peptide-to-protein</i> integration.</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=535 height=193 id="Picture 255" src="WKF_3_files/image006.png"></p>
+width=535 height=193 id="Picture 255" src="images/WKF_3_files/image006.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772399"></a><a name="_Ref122701294"><i><span
@@ -206,7 +285,7 @@ color:#BF8F00'>Figure 7</span></i>B shows the relative abundance of
 Cys-containing peptides provided by the <i>peptide-to-protein</i> integration. </p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=470 height=383 id="Picture 12" src="WKF_3_files/image007.jpg"></p>
+width=470 height=383 id="Picture 12" src="images/WKF_3_files/image007.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123772417"></a><a name="_Ref122701319"><i><span
@@ -229,8 +308,8 @@ font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span><
 execute this workflow can be downloaded from </p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_PTM.zip"><span
-style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP_PTM.zip</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_PTM.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP_PTM.zip</span></a>.</p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>

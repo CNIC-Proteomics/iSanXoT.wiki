@@ -3,7 +3,54 @@
 <head>
 <meta http-equiv=Content-Type content="text/html; charset=windows-1252">
 <meta name=Generator content="Microsoft Word 15 (filtered)">
-<base href="images/">
+<style>
+<!--
+ /* Font Definitions */
+ @font-face
+	{font-family:Wingdings;
+	panose-1:5 0 0 0 0 0 0 0 0 0;}
+@font-face
+	{font-family:"Cambria Math";
+	panose-1:2 4 5 3 5 4 6 3 2 4;}
+@font-face
+	{font-family:Calibri;
+	panose-1:2 15 5 2 2 2 4 3 2 4;}
+@font-face
+	{font-family:"Calibri Light";
+	panose-1:2 15 3 2 2 2 4 3 2 4;}
+ /* Style Definitions */
+ p.MsoNormal, li.MsoNormal, div.MsoNormal
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:8.0pt;
+	margin-left:0in;
+	text-align:justify;
+	line-height:107%;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;}
+a:link, span.MsoHyperlink
+	{font-family:"Calibri",sans-serif;
+	text-decoration:underline;}
+a:visited, span.MsoHyperlinkFollowed
+	{color:#954F72;
+	text-decoration:underline;}
+.MsoChpDefault
+	{font-family:"Calibri",sans-serif;}
+.MsoPapDefault
+	{margin-bottom:8.0pt;
+	line-height:107%;}
+@page WordSection1
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
+div.WordSection1
+	{page:WordSection1;}
+ /* List Definitions */
+ ol
+	{margin-bottom:0in;}
+ul
+	{margin-bottom:0in;}
+-->
+</style>
 
 </head>
 
@@ -50,7 +97,7 @@ the basic module REPORT (<i><span style='line-height:107%;color:#BF8F00'>Figure
 based on the WSPP statistical model [2] and the SBT algorithm [3].</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=655 height=304 id="Picture 20" src="WKF_1_files/image001.jpg"></p>
+width=655 height=304 id="Picture 20" src="images/WKF_1_files/image001.jpg"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771130"></a><a name="_Ref122446667"><i><span
@@ -71,7 +118,7 @@ integrations are carried out.</p>
 
 <p class=MsoNormal align=center style='text-align:center;text-indent:.5in;
 page-break-after:avoid'><img width=553 height=177 id="Picture 38"
-src="WKF_1_files/image002.png"></p>
+src="images/WKF_1_files/image002.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771182"></a><a name="_Ref122448847"><i><span
@@ -99,7 +146,7 @@ color:#BF8F00'>Figure 1</span></i>B and <i><span style='line-height:107%;
 color:#BF8F00'>Figure 3</span></i>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=579 height=149 id="Picture 40" src="WKF_1_files/image003.png"></p>
+width=579 height=149 id="Picture 40" src="images/WKF_1_files/image003.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771279"></a><a name="_Ref122622320"><i><span
@@ -119,7 +166,7 @@ protein function databases (<i><span style='line-height:107%;color:#BF8F00'>Figu
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
 style='font-size:14.0pt;line-height:107%'><img width=619 height=166
-id="Picture 35" src="WKF_1_files/image004.png"></span></p>
+id="Picture 35" src="images/WKF_1_files/image004.png"></span></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771300"></a><a name="_Ref122622483"><i><span
@@ -167,7 +214,7 @@ The simple options used in this workflow are the following:</p>
 margin-left:.5in;margin-bottom:.0001pt;line-height:normal'>&nbsp;</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><i><img
-border=0 width=623 height=93 id="Picture 39" src="WKF_1_files/image005.png"></i></p>
+border=0 width=623 height=93 id="Picture 39" src="images/WKF_1_files/image005.png"></i></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771377"></a><a name="_Ref122622693"><i><span
@@ -206,7 +253,7 @@ the REPORT module have been used in this workflow (<i><span style='line-height:
 </ul>
 
 <p class=MsoNormal align=center style='text-align:center'><img border=0
-width=248 height=323 id="Picture 74" src="WKF_1_files/image006.png"></p>
+width=248 height=323 id="Picture 74" src="images/WKF_1_files/image006.png"></p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
 line-height:normal'><a name="_Ref123771474"></a><a name="_Ref122623033"><i><span
@@ -237,7 +284,7 @@ font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span><
 execute this workflow can be downloaded from</p>
 
 <p class=MsoNormal><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP-SBT.zip">https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP-SBT.zip</a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip">https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip</a></p>
 
 <p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
 for detailed instructions.</p>
