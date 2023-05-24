@@ -34,7 +34,6 @@ h1
 	margin-right:0in;
 	margin-bottom:0in;
 	margin-left:0in;
-	margin-bottom:.0001pt;
 	text-align:center;
 	line-height:107%;
 	page-break-after:avoid;
@@ -43,6 +42,16 @@ h1
 	font-size:26.0pt;
 	font-family:"Calibri Light",sans-serif;
 	color:#BF8F00;}
+p.MsoCaption, li.MsoCaption, div.MsoCaption
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	text-align:center;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	color:#BF8F00;
+	font-style:italic;}
 span.Heading1Char
 	{mso-style-name:"Heading 1 Char";
 	mso-style-link:"Heading 1";
@@ -69,7 +78,7 @@ ul
 
 </head>
 
-<body lang=EN-US>
+<body lang=EN-US style='word-wrap:break-word'>
 
 <div class=WordSection1>
 
@@ -81,101 +90,113 @@ ul
 
 <p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
-<p class=MsoNormal>To illustrate how to execute the workflows created with
-iSanXoT, we shall make use of the sample workflows described in detail in the
-previous Section. Start by downloading, for instance, workflow 1 template and
-input files from the iSanXoT wiki (<a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP-SBT.zip"><span
-style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WSPP-SBT.zip</span></a>).
-Extract the files included in the compressed archive Then proceed as follows:</p>
+<p class=MsoNormal>In this section we will provide instructions to execute the
+workflow examples and to import workflows that were previously created with
+iSanXoT to be reused in other projects. We will use as example the first
+workflow described in the previous section. </p>
+
+<p class=MsoNormal>Start by downloading workflow 1 template and input files
+from the iSanXoT wiki (<a
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip"><span
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/workflows/WSPP-SBT.zip</span></a>).
+Then extract the files included in the compressed archive to create a folder
+named WSPP-SBT. Check that the WSPP-SBT folder has been created in your file
+system. Then proceed as follows:</p>
 
 <ul style='margin-top:0in' type=disc>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Open the iSanXoT application by double-clicking the application
-     icon (<i><span style='color:#BF8F00'>Figure 1</span></i>).</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'>Open the
+     iSanXoT application by double-clicking the application icon (<i><span style='color:#BF8F00'>Figure 73</span></i>).</li>
 </ul>
 
 <p class=MsoNormal>&nbsp;</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-border=0 width=234 height=154 id="Picture 95"
+border=0 width=234 height=154 id="Picture 430598581"
 src="images/Importing_workflow_template_files/image001.png"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123773105"></a><a name="_Ref122704913"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>1</span></i><i><span style='color:#BF8F00'>. The iSanXoT
-startup message.</span></i></p>
+<p class=MsoCaption><a name="_Ref135132480">Figure </a>73. The iSanXoT startup
+message.</p>
 
 <ul style='margin-top:0in' type=disc>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Choose <i>New Project</i> from the <i>Project</i> menu (<i><span style='color:#BF8F00'>Figure 2</span></i>).</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'>Choose <i>New
+     Project</i> from the <i>Project</i> menu (<i><span
+     style='color:#BF8F00'>Figure 74</span></i>).</li>
 </ul>
 
-<p class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-normal'>&nbsp;</p>
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'>&nbsp;</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-border=0 width=429 height=250 id="Picture 96"
+border=0 width=429 height=250 id="Picture 954891610"
 src="images/Importing_workflow_template_files/image002.png"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123773114"></a><a name="_Ref122704926"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>2</span></i><i><span style='color:#BF8F00'>. Create New
-Project.</span></i></p>
+<p class=MsoCaption><a name="_Ref135132530">Figure </a>74. Create New Project.</p>
 
 <ul style='margin-top:0in' type=disc>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Provide a project name and a project folder, then click the <i>Submit</i>
-     button (<i><span style='color:#BF8F00'>Figure 2</span></i>).</li>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>To import a workflow previously generated with iSanXoT, choose <i>Import
-     Workflow</i> from the <i>Project</i> menu (<i><span style='color:#BF8F00'>Figure
-     3</span></i>). Choose, for instance, workflow 1 by selecting the root
-     folder where you stored the workflow files. </li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'>Provide a
+     name of your choice for the project folder and indicate a path to locate
+     this folder, then click the <i>Submit</i> button (<i><span style='color:#BF8F00'>Figure 74</span></i>).</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'>Choose <i>Import
+     Workflow</i> from the <i>Project</i> menu (<i><span
+     style='color:#BF8F00'>Figure 75</span></i><i>)</i> and select the folder WSPP-SBT
+     created before (or any other iSanXoT project folder from which you want to
+     import the workflow). </li>
 </ul>
 
 <p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
-margin-left:.5in;margin-bottom:.0001pt;line-height:normal'>&nbsp;</p>
+margin-left:.5in;line-height:normal'>&nbsp;</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-border=0 width=431 height=196 id="Picture 97"
+border=0 width=431 height=196 id="Picture 1854767591"
 src="images/Importing_workflow_template_files/image003.png"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123773175"></a><a name="_Ref122704953"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>3</span></i><i><span style='color:#BF8F00'>. Importing a
-preexisting iSanXoT workflow to the newly-created project.</span></i></p>
+<p class=MsoCaption><a name="_Ref135132621">Figure </a>75. Importing a preexisting
+iSanXoT workflow to the newly-created project.</p>
 
 <ul style='margin-top:0in' type=disc>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Now click on <i>Choose identification file</i> to provide an
-     identification/quantification (<i>ID-q</i>) file (<i><span
-     style='color:#BF8F00'>Figure 4</span></i>). The below section shows how to
-     prepare this file based on the output from a variety of proteomics
-     pipelines; but you can try the <i>ID-q.tsv</i> file included in the root
-     folder where you stored workflow 1 files.</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'>Inspect the
+     WSPP-SBT task table (in the Compound modules tab), the RELS CREATOR task
+     table (in the Relation tables tab) and the REPORT task table (in the
+     Reports tab) to check that the tables indicated in Fig. S2, S3 and S5 have
+     been correctly loaded. Note that if a different template is imported, only
+     the corresponding task tables will be loaded.</li>
 </ul>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:.5in;line-height:normal'>&nbsp;</p>
+
+<ul style='margin-top:0in' type=disc>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'>Now click on <i>Choose
+     identification file</i> and select “ID-q.tsv” in the WSPP-SBT folder (<i><span style='color:#BF8F00'>Figure 76</span></i><i>)</i>. Or, alternatively, select
+     the desired identification/quantification table with which this workflow
+     is to be executed. Section 3 below shows how to prepare the “ID-q” file
+     based on the output from a variety of proteomics pipelines. Bear in mind
+     that the tasks defined in the LEVEL CREATOR and RELS CREATOR modules have
+     to match the samples and column names from the specific “ID-q” file used. </li>
+</ul>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:.5in;line-height:normal'>&nbsp;</p>
+
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:.5in;line-height:normal'>&nbsp;</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
 border=0 width=421 height=362 id="Picture 3"
-src="images/Importing_workflow_template_files/image004.jpg"></p>
+src="images/Importing_workflow_template_files/image004.jpg"
+alt="A screenshot of a computer&#10;&#10;Description automatically generated with medium confidence"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123773226"></a><a name="_Ref122704989"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>4</span></i><i><span style='color:#BF8F00'>. Choosing the
-identification/quantification (ID-q) file for the newly-created project.</span></i></p>
+<p class=MsoCaption><a name="_Ref135132690">Figure </a>76. Choosing the
+identification/quantification (ID-q) file for the newly-created project.</p>
 
 <ul style='margin-top:0in' type=disc>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Bear in mind that any path included in the RELS CREATOR module
-     task table of the workflow imported will need be updated.</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'>Select <i>Save
+     Project</i> from the <i>Project </i>menu to save the changes or directly
+     press the <i>Save and Run</i> button to save and execute the current workflow.</li>
 </ul>
 
-<p class=MsoNormal>&nbsp;</p>
+<b><span style='font-size:16.0pt;line-height:107%;font-family:"Calibri",sans-serif'><br
+clear=all style='page-break-before:always'>
+</span></b>
 
 <p class=MsoNormal>&nbsp;</p>
 

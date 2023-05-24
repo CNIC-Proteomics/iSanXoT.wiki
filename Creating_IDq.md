@@ -20,10 +20,10 @@
 	panose-1:2 15 3 2 2 2 4 3 2 4;}
  /* Style Definitions */
  p.MsoNormal, li.MsoNormal, div.MsoNormal
-	{margin-top:0cm;
-	margin-right:0cm;
+	{margin-top:0in;
+	margin-right:0in;
 	margin-bottom:8.0pt;
-	margin-left:0cm;
+	margin-left:0in;
 	text-align:justify;
 	line-height:107%;
 	font-size:11.0pt;
@@ -31,25 +31,23 @@
 h1
 	{mso-style-link:"Heading 1 Char";
 	margin-top:12.0pt;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:0cm;
-	margin-bottom:.0001pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
 	text-align:center;
 	line-height:107%;
 	page-break-after:avoid;
 	border:none;
-	padding:0cm;
+	padding:0in;
 	font-size:26.0pt;
 	font-family:"Calibri Light",sans-serif;
 	color:#BF8F00;}
 h2
 	{mso-style-link:"Heading 2 Char";
 	margin-top:2.0pt;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:0cm;
-	margin-bottom:.0001pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
 	text-align:justify;
 	line-height:107%;
 	page-break-after:avoid;
@@ -59,10 +57,9 @@ h2
 h3
 	{mso-style-link:"Heading 3 Char";
 	margin-top:2.0pt;
-	margin-right:0cm;
-	margin-bottom:0cm;
-	margin-left:0cm;
-	margin-bottom:.0001pt;
+	margin-right:0in;
+	margin-bottom:0in;
+	margin-left:0in;
 	text-align:justify;
 	line-height:107%;
 	page-break-after:avoid;
@@ -70,10 +67,10 @@ h3
 	font-family:"Calibri Light",sans-serif;
 	color:#BF8F00;}
 p.MsoCaption, li.MsoCaption, div.MsoCaption
-	{margin-top:0cm;
-	margin-right:0cm;
+	{margin-top:0in;
+	margin-right:0in;
 	margin-bottom:10.0pt;
-	margin-left:0cm;
+	margin-left:0in;
 	text-align:center;
 	font-size:11.0pt;
 	font-family:"Calibri",sans-serif;
@@ -103,983 +100,298 @@ span.Heading3Char
 	{margin-bottom:8.0pt;
 	line-height:107%;}
 @page WordSection1
-	{size:612.0pt 792.0pt;
-	margin:72.0pt 72.0pt 72.0pt 72.0pt;}
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
 div.WordSection1
 	{page:WordSection1;}
  /* List Definitions */
  ol
-	{margin-bottom:0cm;}
+	{margin-bottom:0in;}
 ul
-	{margin-bottom:0cm;}
+	{margin-bottom:0in;}
 -->
 
 
 </head>
 
-<body lang=EN-GB>
+<body lang=EN-US style='word-wrap:break-word'>
 
 <div class=WordSection1>
 
-<div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0cm 0cm 0cm'>
+<div style='border:none;border-top:solid windowtext 1.0pt;padding:1.0pt 0in 0in 0in'>
 
-<h1><a name="_Toc124328458"><span lang=EN-US>Creating the
-identification/quantification file from proteomics pipelines</span></a></h1>
-
-</div>
-
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
-
-<p class=MsoNormal><span lang=EN-US>iSanXoT requires an
-identification/quantification file (<i>ID-q.tsv</i>) containing identified
-features together with their quantitative values and the experiment they
-originate from whether there is more than one experiment. This tab-separated
-values <i>ID-q</i> file must fulfill:</span></p>
-
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><span lang=EN-US>Features (scan, peptide, protein, etc.) are
-     unequivocally referenced using a unique identifier;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><span lang=EN-US>Quantitative values for the features are
-     displayed across columns;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><span lang=EN-US>Experiments are specified in a column field
-     headed by <i>Experiment</i> whether there is more than one experiment.</span></li>
-</ul>
-
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
-
-<p class=MsoNormal style='text-indent:36.0pt'><span lang=EN-US>In this Section
-we shall describe how to prepare the <i>ID-q.tsv</i> file based on data
-obtained with the four most popular proteomics pipelines.</span></p>
-
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
-
-<p class=MsoCaption style='page-break-after:avoid'><span lang=EN-US>Table </span><span lang=EN-US>1</span><span lang=EN-US> . Column headers from the tested proteomic
-pipelines that are needed for the input idnetification/quantification file
-(ID-q.tsv). (*) Redundant proteins. You have to select your main protein. (**)
-Provide the experiment names in the case of multiple experiments.</span></p>
-
-<div align=center>
-
-<table class=MsoNormalTable border=0 cellspacing=0 cellpadding=0 width=662
- style='width:496.5pt;border-collapse:collapse'>
- <tr style='height:24.05pt'>
-  <td width=84 valign=top style='width:62.8pt;background:white;padding:0cm 1.5pt 0cm 1.5pt;
-  height:24.05pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;background:white;padding:0cm 1.5pt 0cm 1.5pt;
-  height:24.05pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;background:white;padding:0cm 1.5pt 0cm 1.5pt;
-  height:24.05pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=411 colspan=5 valign=top style='width:308.1pt;border:solid windowtext 1.0pt;
-  background:silver;padding:0cm 1.5pt 0cm 1.5pt;height:24.05pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>Id_q.txt column headers</span></i></b></p>
-  </td>
- </tr>
- <tr style='height:23.35pt'>
-  <td width=84 valign=top style='width:62.8pt;background:white;padding:0cm 1.5pt 0cm 1.5pt;
-  height:23.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;background:white;padding:0cm 1.5pt 0cm 1.5pt;
-  height:23.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;background:white;padding:0cm 1.5pt 0cm 1.5pt;
-  height:23.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=251 colspan=3 valign=top style='width:188.45pt;border:solid windowtext 1.0pt;
-  border-top:none;background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:23.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>Features</span></b></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:solid windowtext 1.0pt;
-  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
-  background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:23.35pt'>
-  <p class=MsoNormal align=center style='margin-top:12.0pt;margin-right:0cm;
-  margin-bottom:0cm;margin-left:0cm;margin-bottom:.0001pt;text-align:center;
-  line-height:normal;text-autospace:none'><b><span lang=EN-US style='font-size:
-  8.0pt;font-family:"Times New Roman",serif;color:white'>Quantitation</span></b></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:solid windowtext 1.0pt;
-  border-left:none;border-bottom:none;border-right:solid windowtext 1.0pt;
-  background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:23.35pt'>
-  <p class=MsoNormal align=center style='margin-top:12.0pt;margin-right:0cm;
-  margin-bottom:0cm;margin-left:0cm;margin-bottom:.0001pt;text-align:center;
-  line-height:normal;text-autospace:none'><b><span lang=EN-US style='font-size:
-  8.0pt;font-family:"Times New Roman",serif;color:white'>Experiment</span></b></p>
-  </td>
- </tr>
- <tr style='height:24.9pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:24.9pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>Proteomic pipeline</span></b></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-left:none;background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:24.9pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>Experiment type</span></b></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-left:none;background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:24.9pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>File type</span></b></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:24.9pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>Scan</span></b></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border:solid windowtext 1.0pt;
-  border-left:none;background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:24.9pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>Peptide</span></b></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-left:none;background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:24.9pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>Protein</span></b></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:24.9pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>&nbsp;</span></b></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:gray;padding:0cm 1.5pt 0cm 1.5pt;height:24.9pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><b><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:white'>&nbsp;</span></b></p>
-  </td>
- </tr>
- <tr style='height:30.95pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:30.95pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Proteome
-  Discoverer (version 2.5)</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:30.95pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>label
-  free</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:30.95pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>_PSMs.txt</span></i><span lang=EN-US style='font-size:8.0pt;
-  font-family:"Times New Roman",serif;color:black'> </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:30.95pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Spectrum
-  file + First Scan + Charge</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:30.95pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Sequence
-  + Modifications</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:30.95pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Protein
-  Accessions (*)</span></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:30.95pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Intensity</span></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:30.95pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Experiment
-  names (**)</span></p>
-  </td>
- </tr>
- <tr style='height:29.85pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-top:none;background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>isotopically
-  labelled </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>_PSMs.txt</span></i><span lang=EN-US style='font-size:8.0pt;
-  font-family:"Times New Roman",serif;color:black'> </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Spectrum
-  file + First Scan + Charge</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Sequence
-  + Modifications</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Protein
-  Accessions (*)</span></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Abundance:
-  Channel identifier</span></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Experiment
-  names (**)</span></p>
-  </td>
- </tr>
- <tr style='height:22.65pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:22.65pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>MaxQuant
-  (version 1.6.5.0)</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:22.65pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>label
-  free</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:22.65pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>peptides.txt </span></i></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:22.65pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Id</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:22.65pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Sequence</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:22.65pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Leading
-  razor protein</span></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:22.65pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Intensity
-  sample</span></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:22.65pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Experiment
-  names (**)</span></p>
-  </td>
- </tr>
- <tr style='height:29.85pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-top:none;background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>isotopically
-  labelled </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>msmsScans.txt</span></i><span lang=EN-US style='font-size:8.0pt;
-  font-family:"Times New Roman",serif;color:black'> </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Raw
-  file + Scan number + Charge</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Sequence
-  + Modifications</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Proteins
-  (*)</span></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Reporter
-  intensity sample</span></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Experiment
-  names (**)</span></p>
-  </td>
- </tr>
- <tr style='height:29.85pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Trans-Proteomics
-  Pipeline (version 6.0.0)</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>label
-  free</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>pepXML</span></i><span lang=EN-US style='font-size:8.0pt;
-  font-family:"Times New Roman",serif;color:black'> file</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>spectrum</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>peptide</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>proteins
-  (*)</span></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>precursor_intensity</span></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:29.85pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Experiment
-  names (**)</span></p>
-  </td>
- </tr>
- <tr style='height:23.1pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-top:none;background:white;padding:0cm 1.5pt 0cm 1.5pt;height:23.1pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:23.1pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>isotopically
-  labelled </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:23.1pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>pepXML</span></i><span lang=EN-US style='font-size:8.0pt;
-  font-family:"Times New Roman",serif;color:black'> file</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:23.1pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>spectrum</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:23.1pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>peptide</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:23.1pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>proteins
-  (*)</span></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:23.1pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Channel
-  identifier</span></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:23.1pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Experiment
-  names (**)</span></p>
-  </td>
- </tr>
- <tr style='height:25.35pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-top:none;background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:25.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Fragpipe
-  (version 1.8.1)</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:25.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>label
-  free</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:25.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>psm.tsv</span></i><span lang=EN-US style='font-size:8.0pt;
-  font-family:"Times New Roman",serif;color:black'> </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:25.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Spectrum</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:25.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Modified
-  Peptide</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:25.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Protein</span></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:25.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Intensity</span></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:#F2F2F2;padding:0cm 1.5pt 0cm 1.5pt;height:25.35pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Experiment
-  names (**)</span></p>
-  </td>
- </tr>
- <tr style='height:26.25pt'>
-  <td width=84 valign=top style='width:62.8pt;border:solid windowtext 1.0pt;
-  border-top:none;background:white;padding:0cm 1.5pt 0cm 1.5pt;height:26.25pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>&nbsp;</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:26.25pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>isotopically
-  labelled </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:26.25pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><i><span
-  lang=EN-US style='font-size:8.0pt;font-family:"Times New Roman",serif;
-  color:black'>psm.tsv</span></i><span lang=EN-US style='font-size:8.0pt;
-  font-family:"Times New Roman",serif;color:black'> </span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:26.25pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Spectrum</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.85pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:26.25pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Modified
-  Peptide</span></p>
-  </td>
-  <td width=84 valign=top style='width:62.8pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:26.25pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Protein</span></p>
-  </td>
-  <td width=88 valign=top style='width:65.65pt;border-top:none;border-left:
-  none;border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:26.25pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Channel
-  identifier</span></p>
-  </td>
-  <td width=72 valign=top style='width:54.0pt;border-top:none;border-left:none;
-  border-bottom:solid windowtext 1.0pt;border-right:solid windowtext 1.0pt;
-  background:white;padding:0cm 1.5pt 0cm 1.5pt;height:26.25pt'>
-  <p class=MsoNormal align=center style='margin-bottom:0cm;margin-bottom:.0001pt;
-  text-align:center;line-height:normal;text-autospace:none'><span lang=EN-US
-  style='font-size:8.0pt;font-family:"Times New Roman",serif;color:black'>Experiment
-  names (**)</span></p>
-  </td>
- </tr>
-</table>
+<h1><a name="_Toc124328458">Creating the identification/quantification file
+from proteomics pipelines</a></h1>
 
 </div>
 
-<p class=MsoNormal align=center style='text-align:center'><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:42.55pt;line-height:
+normal'>iSanXoT requires an identification/quantification file in tsv format (<i>ID-q.tsv</i>)
+containing at least the quantified features together with their quantitative
+values. Any tsv table may be used as an <i>ID-q</i> file, provided that quantitative
+values are arranged in a table with column headers, so that features (e.g. PSMs
+or peptides) are arranged in rows and their quantitative values in columns,
+where every column pertains to a different sample. The column headers of the <i>ID-q</i>
+are used by iSanXoT to extract the necessary information. </p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:42.55pt;line-height:
+normal'>In addition, when the <i>ID-q</i> file contains features quantitated in
+more than one experiment (e.g. different samples labelled with the same TMT-18plex
+tags), an additional column with the header <i>Experiment</i> must be included
+indicating the experiment ascription of the features.  </p>
 
-<h2><a name="_Toc124328464"></a><a name="_Preparing_the_ID-q"></a><span
-lang=EN-US>Preparing the <i>ID-q</i> file from Proteome Discoverer output</span></h2>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:42.55pt;line-height:
+normal'>Finally, iSanXoT also needs information to create the relation files
+required to integrate the quantified features into higher levels. This
+information is usually also present in the <i>ID-q</i> file. For instance,
+iSanXoT can use the columns containing the scan and the peptide identifiers to
+construct the <i>scan2peptide</i> relation table.</p>
 
-<p class=MsoNormal><span lang=EN-US>In the case of Proteome Discoverer version
-2.5 </span><span
-lang=EN-US>[9]</span><span lang=EN-US>, the quantitative data required to
-prepare the <i>ID-q</i> file are extracted by the <i>Processing</i> workflow
-nodes <i>Reporter Ions Quantifier</i> (for labelled experiments) and <i>Minora
-Feature Detector</i> (for label-free experiments). These data are written by
-the <i>Consensus</i> workflow to a text file suffixed with <i>_PSMs.txt</i> displaying:</span></p>
+<p class=MsoNormal style='text-indent:.5in'>The majority of proteomics software
+tools generate tables that can be easily used for this purpose. In this Section
+we shall describe how to prepare the <i>ID-q</i> file based on the output from
+the three most popular proteomics pipelines (<i><span
+style='color:#BF8F00'>Table S1</span></i>). </p>
 
-<h3><span lang=EN-US>Label-free experiments</span></h3>
+<p class=MsoCaption><a name="_Ref135146243">Table S</a>1. Output data from
+proteomics pipelines to be included in the <span style='font-style:normal'>ID-q.tsv</span>
+file.</p>
 
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>PSMs Peptide ID</span></i><span lang=EN-US>:
-     Unique identifier for each <i>Peptide</i> sequence identified;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Sequence</span></i><span lang=EN-US>: Amino
-     acid sequence of the identified peptide;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Modifications</span></i><span lang=EN-US>:
-     Post-translational modifications contained within the sequence;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Protein Accessions</span></i><span lang=EN-US>:
-     Accession code(s) for the protein(s) to which the peptide sequence is
-     ascribed;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Intensity: </span></i><span lang=EN-US>Precursor
-     ion intensity (to be used in label-free experiments).</span></li>
+<p class=MsoNormal align=center style='margin-bottom:0in;text-align:center;
+line-height:normal'><img width=670 height=317 id="Picture 188195546"
+src="images/Creating_IDq_files/image001.png"
+alt="A picture containing text, screenshot, font, number&#10;&#10;Description automatically generated"></p>
+
+<p class=MsoNormal style='text-indent:.5in'>&nbsp;</p>
+
+<p class=MsoNormal style='text-indent:.5in'>&nbsp;</p>
+
+<h2><a name="_Toc124328464"></a><a name="_Preparing_the_ID-q"></a>Preparing the
+<i>ID-q</i> file from Proteome Discoverer output</h2>
+
+<p class=MsoNormal>In the case of Proteome Discoverer version 2.5 [9], the way that quantitative data are adapted for use with iSanXoT depends on whether
+they originate from label-free or labelled experiments:</p>
+
+<h3>Label-free experiments</h3>
+
+<p class=MsoNormal>In this case, quantitative data at the peptide level can be
+adapted for use with iSanXot from the <a name="OLE_LINK1"></a><a
+name="OLE_LINK2"><i>_PeptideGroups.txt</i> </a>files obtained when the <i>Processing</i>
+workflow node <i>Minora Feature Detector</i> of Proteome Discoverer is used.
+The following column headers of the <i>_PeptideGroups.txt </i>files<i> </i>must
+be considered for preparing the <i>ID-q</i> file: </p>
+
+<ul style='margin-top:0in' type=disc>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Sequence</i>:
+     Amino acid sequence of the identified peptide;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Modifications</i>:
+     Chemical or posttranslational modifications to the <i>Sequence </i>above;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Master Protein
+     Accessions</i>: Accession code(s) for the protein(s) to which the peptide <i>Sequence</i>
+     is ascribed;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Abundance:
+     FX: Sample Type: </i>Peptide intensity in the RAW file identified with <i>FX</i>
+     and tagged as <i>Sample Type</i> in the Proteome Discoverer <i>Input Files</i>
+     tab.</li>
 </ul>
 
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal'><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'>&nbsp;</p>
 
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal'><span lang=EN-US>The unequivocally identifier for a peptide has to be
-composed by the union of <i>Sequence</i> and <i>Modifications</i> fields.</span></p>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:.25in;line-height:normal'><a
+name="_Hlk135138073">The <i>peptide</i> level required for the <i>peptide to protein</i>
+integration with iSanXoT can be obtained by merging the <i>Sequence</i> and <i>Modifications
+fields </i>(see Section <i>Adapting the results from proteomics pipelines for
+iSanXoT</i> below). </a></p>
 
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal'><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'>&nbsp;</p>
 
-<h3><span lang=EN-US>Labelled experiments</span></h3>
+<h3>Labelled experiments</h3>
 
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Spectrum File</span></i><span lang=EN-US>: Name
-     of the RAW file the spectral MS/MS data was extracted from;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>First Scan</span></i><span lang=EN-US>: RAW
-     file derived scan number for the MS/MS spectrum;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Charge</span></i><span lang=EN-US>: Charge
-     state of the precursor ion;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>PSMs Peptide ID</span></i><span lang=EN-US>:
-     Unique identifier for each <i>Peptide</i> sequence identified;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Sequence</span></i><span lang=EN-US>: Amino
-     acid sequence of the identified peptide;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Modifications</span></i><span lang=EN-US>: Post-translational
-     modifications contained within the sequence;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Protein Accessions</span></i><span lang=EN-US>:
-     Accession code(s) for the protein(s) to which the peptide sequence is
-     ascribed;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Abundance: Channel identifier</span></i><span
-     lang=EN-US>:  Reporter ion intensity (to be used in labelled experiments).</span></li>
+<p class=MsoNormal>For labelled experiments (e.g. TMT- or iTRAQ-based),
+quantitative data at the scan level can be adapted for use with iSanXot from <a
+name="OLE_LINK3">the <i>_PSMs.txt</i> </a>files generated when the <i>Processing</i>
+workflow node <i>Reporter Ions Quantifier</i> of Proteome Discoverer is used.
+The following column headers of the <i>_PSMs.txt</i> files must be considered
+for preparing the <i>ID-q</i> file:  </p>
+
+<ul style='margin-top:0in' type=disc>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Spectrum
+     File</i>: Name of the RAW file where the PSM was identified;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>First Scan</i>:
+     Spectrum (scan) number of the PSM in the RAW file;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Sequence</i>:
+     Amino acid sequence of the identified peptide;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Modifications</i>:
+     Chemical or posttranslational modifications to the <i>Sequence</i> above;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Master Protein
+     Accessions</i>: Accession code(s) for the protein(s) to which the peptide <i>Sequence</i>
+     is ascribed;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Abundance:
+     Quan Channel</i>:  Intensity of the reporter ion tagged as <i>Quan Channel</i>
+     in the Proteome Discoverer <i>Samples</i> tab.</li>
 </ul>
 
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal'><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'>&nbsp;</p>
 
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;text-indent:
-18.0pt;line-height:normal'><span lang=EN-US>In the case of multiple
-experiments, we recommend the creation of a unique identifier for a Scan is
-composed by the union of the fields: <i>Spectrum File</i>, <i>First </i>Scan
-and <i>Charge</i>; otherwise, the <i>PSMs Peptide ID</i> field is enough for
-the Scan identification. The unequivocally identifier for a peptide has to be
-composed by the union of <i>Sequence</i> and <i>Modifications</i> fields.</span></p>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:.25in;line-height:normal'>For
+the <i>scan to peptide</i> integration with iSanXoT, the <i>scan</i> level can
+be obtained by merging the<i> Spectrum File</i> and <i>First</i> <i>Scan </i>fields,
+and the <i>peptide</i> level  by merging the <i>Sequence</i> and <i>Modifications</i>
+fields  (see Section <i>Adapting the results from proteomics pipelines for
+iSanXoT</i> below; make sure <i>Max. Number of Peptides Reported</i> = 1 was
+selected in the <i>Input Data</i> section of the Proteome Discoverer <i>Processing</i>
+node used).</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:.25in;line-height:normal'>&nbsp;</p>
 
-<h2><a name="_Toc124328459"></a><a name="_Preparing_the_ID-q_1"></a><span
-lang=EN-US>Preparing the <i>ID-q</i> file from MaxQuant output</span></h2>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:.25in;line-height:normal'>&nbsp;</p>
 
-<p class=MsoNormal><span lang=EN-US>The way MaxQuant version 1.6.5.0 </span><span
-lang=EN-US>[8]</span><span lang=EN-US> data are adapted for use with iSanXoT
-depends on whether they originate from label-free or labelled proteomics
-experiments:</span></p>
+<h2><a name="_Toc124328459"></a><a name="_Preparing_the_ID-q_1"></a>Preparing
+the <i>ID-q</i> file from MaxQuant output</h2>
 
-<h3><a name="_Toc124328460"><span lang=EN-US>Label-free experiments</span></a></h3>
+<p class=MsoNormal>The way MaxQuant version 1.6.5.0 [8]
+data are adapted for use with iSanXoT depends on whether they originate from
+label-free or labelled proteomics experiments:</p>
 
-<p class=MsoNormal><span lang=EN-US>In this case, the necessary data can be
-found in the <i>peptides.txt</i> file, which is stored in the <i>“…combined/txt</i>”
-folder:</span></p>
+<h3>Label-free experiments</h3>
 
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><a name="_Hlk120012892"><i><span lang=EN-US>Id</span></i></a><span
-     lang=EN-US>: Unique, consecutive identifier for each peptide <i>Sequence</i>
-     identified;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Sequence</span></i><span lang=EN-US>: Amino
-     acid sequence of the identified peptide;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Leading razor protein</span></i><span
-     lang=EN-US>: Identifier of the top scoring protein to which the peptide <i>Sequence</i>
-     is ascribed;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Intensity + Experiment</span></i><span
-     lang=EN-US>: Summed up extracted ion current of all isotopic clusters
-     associated with the peptide <i>Sequence</i> identified in the raw files
-     making up <i>Experiment</i></span><span lang=EN-US>.</span></li>
-</ul>
+<p class=MsoNormal>In this case, the quantifications at the peptide level
+required to prepare the <i>ID-q</i> file can be found in the <a name="OLE_LINK5"><i>modificationSpecificPeptides.txt</i>
+</a>file, which is stored in the <i>“…combined/txt</i>” folder. The following
+column headers of the <i>modificationSpecificPeptides.txt</i> file must be
+considered for preparing the <i>ID-q</i> file:</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
-
-<h3><a name="_Toc124328461"><span lang=EN-US>Labelled experiments</span></a></h3>
-
-<p class=MsoNormal><span lang=EN-US>When dealing with labelled experiments
-(e.g. iTRAQ- or TMT-based), the necessary data can be found in the <i>msmsScans.txt</i>
-file, which is stored in the <i>“…combined/txt</i>” folder:</span></p>
-
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Raw file</span></i><span lang=EN-US>: Name of
-     the RAW file from which the MS/MS data were extracted;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Scan number</span></i><span lang=EN-US>: MS/MS
-     spectrum number within a given RAW file;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Charge</span></i><span lang=EN-US>: Charge
-     state of the precursor ion;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Sequence</span></i><span lang=EN-US>: Amino
-     acid sequence of the identified peptide. This parameter is nonblank only
-     when identification was successful.</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Proteins</span></i><span lang=EN-US>:
+<ul style='margin-top:0in' type=disc>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Sequence</i>:
+     Amino acid sequence of the identified peptide;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Modifications</i>:
+     Chemical or posttranslational modifications to the <i>Sequence</i> above;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Proteins</i>:
      Identifier(s) of the protein(s) to which the peptide <i>Sequence</i> is
-     ascribed;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Reporter intensity + n</span></i><span
-     lang=EN-US>: Intensity of the reporter ion corresponding to sample <i>n</i>.</span></li>
+     ascribed;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Intensity
+     Experiment</i>: Summed up extracted ion current of all isotopic clusters
+     associated with the peptide Sequence identified across the raw files
+     included in the <i>Experiment</i> as specified by the user in the MaxQuant
+     <i>Raw data</i> tab.</li>
 </ul>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-top:0in;margin-right:0in;margin-bottom:0in;
+margin-left:.25in;line-height:normal'>&nbsp;</p>
 
-<p class=MsoNormal style='text-indent:36.0pt'><span lang=EN-US>The <i>msmsScans.txt</i>
-file lacks the unique identifier that is required in the <i>ID-q</i> file. The
-user is advised to create this unique identifier by concatenating <i>RAW file,
-Scan number, </i>and<i> Charge</i>.</span></p>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:.25in;line-height:normal'>The
+<i>peptide</i> level required for the <i>peptide</i> to protein integration
+with iSanXoT can be obtained by merging <i>Sequence</i> and <i>Modifications</i>
+fields (see Section <i>Adapting the results from proteomics pipelines for
+iSanXoT</i> below).</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal>&nbsp;</p>
 
-<h2><a name="_Toc124328462"></a><a name="_Preparing_the_ID-q_2"></a><span
-lang=EN-US>Preparing the <i>ID-q</i> file from Trans-Proteomic Pipeline output</span></h2>
+<h3>Labelled experiments</h3>
 
-<p class=MsoNormal><span lang=EN-US>Trans-Proteomics Pipeline version 6.0.0 </span><span
-lang=EN-US>[10]</span><span lang=EN-US> comprises a number of tools (<i>e.g</i>.
-<i>ASAPRatio</i>, <i>XPRESS</i> and <i>Libra</i>) that allow both label-free
-and isotopically labelled quantitative data to be saved to a <i>pepXML</i>
-file. Using the <i>PepXML Viewer</i> application, this file can be exported as
-a spreadsheet displaying:</span></p>
+<p class=MsoNormal>When dealing with labelled experiments (e.g. iTRAQ- or TMT-based),
+the necessary quantitative data at the scan level can be found in the <i>msmsScans.txt</i>
+file, which is stored in the <i>“…combined/txt</i>” folder. The following
+column headers of the <i>modificationSpecificPeptides.txt</i> file must be
+considered for preparing the <i>ID-q</i> file:</p>
 
-<h3><span lang=EN-US>Label-free experiments</span></h3>
-
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Spectrum</span></i><span lang=EN-US>: Unique
-     identifier for each <i>Peptide</i> sequence identified;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Peptide: </span></i><span lang=EN-US>Amino
-     acid sequence of the identified peptide;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Protein: </span></i><span lang=EN-US>Identifier
-     of the protein to which the <i>Peptide</i> sequence is ascribed;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Precursor_intensity: </span></i><span
-     lang=EN-US>Precursor ion intensity (to be used for label-free
-     quantification).</span></li>
+<ul style='margin-top:0in' type=disc>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Raw file</i>:
+     Name of the RAW file where the PSM was identified;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Scan
+     number</i>: Spectrum (scan) number of the PSM in the RAW file;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Modified Sequence</i>:
+     Amino acid sequence of the identified peptide including chemical or posttranslational
+     modifications. This parameter is nonblank only when identification was
+     successful.</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Proteins</i>:
+     Identifier(s) of the protein(s) to which the peptide <i>Sequence</i> is
+     ascribed;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Reporter
+     intensity n</i>: Intensity of the reporter ion <i>n </i>as specified by
+     the user in the MaxQuant <i>Group-specific parameters</i> tab.</li>
 </ul>
 
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal'><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal>&nbsp;</p>
 
-<h3><span lang=EN-US>Labelled experiments</span></h3>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:.25in;line-height:normal'>For
+the <i>scan to peptide</i> integration with iSanXoT, the <i>scan</i> level can
+be obtained by merging the<i> Raw File</i> and <i>Scan number </i>fields (see Section
+<i>Adapting the results from proteomics pipelines for iSanXoT</i> below).</p>
 
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Spectrum</span></i><span lang=EN-US>: Unique
-     identifier for each <i>Peptide</i> sequence identified;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Peptide: </span></i><span lang=EN-US>Amino
-     acid sequence of the identified peptide;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Protein: </span></i><span lang=EN-US>Identifier
-     of the protein to which the <i>Peptide</i> sequence is ascribed;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Channel identifier</span></i><span lang=EN-US>: 
-     Reporter ion intensity (to be used for isotopic labelling
-     quantification).   </span></li>
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
+
+<h2><a name="_Toc124328462"></a><a name="_Preparing_the_ID-q_2"></a>Preparing
+the <i>ID-q</i> file from FragPipe output</h2>
+
+<p class=MsoNormal>The way that quantitative data from Fragpipe version 1.8.1 [10]
+are adapted for use with iSanXoT depends on whether they originate from
+label-free or labelled experiments:</p>
+
+<h3>Label-free experiments</h3>
+
+<p class=MsoNormal>FragPipe <i>Quant (MS1)</i> module stores the quantifications
+at the peptide level necessary to prepare the <i>ID-q</i> file in a <i>combined_modified_peptide.tsv
+</i>file. The following column headers of the <i>modificationSpecificPeptides.txt</i>
+file must be considered for preparing the <i>ID-q</i> file:</p>
+
+<ul style='margin-top:0in' type=disc>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Modified Sequence</i>:
+     Amino acid sequence of the identified peptide;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Protein ID</i>:
+     Identifier of the protein to which the <i>Modified</i> <i>Sequence</i> peptide
+     is ascribed;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Experiment
+     Intensity</i>: Summed up intensity of the <i>Modified Sequence</i> peptide
+     in the RAW files included in the <i>Experiment</i> as specified by the
+     user in the FragPipe <i>Workflow</i> tab.</li>
 </ul>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'>&nbsp;</p>
 
-<h2><a name="_Toc124328463"></a><a name="_Preparing_the_ID-q_3"></a><span
-lang=EN-US>Preparing the <i>ID-q</i> file from FragPipe output</span></h2>
+<h3>Labelled experiments</h3>
 
-<p class=MsoNormal><span lang=EN-US>Fragpipe version 1.8.1 </span><span
-lang=EN-US>[11]</span><span lang=EN-US> relies on the <i>Quant (MS1)</i> and <i>Quant
-(Isobaric)</i> modules to generate a <i>psm.tsv</i> output file that contains
-the quantitative data obtained from label-free and labelled experiments,
-respectively:</span></p>
+<p class=MsoNormal>Fragpipe <i>Quant (Isobaric)</i> module generates a <i>psm.tsv</i>
+output file that contains the quantitative data at the scan level obtained from
+labelled experiments. The following column headers of the <i>psm.txt</i> file
+must be considered for preparing the <i>ID-q</i> file:</p>
 
-<h3><span lang=EN-US>Label-free experiments</span></h3>
-
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Spectrum</span></i><span lang=EN-US>: Unique
-     identifier for each <i>Peptide</i> sequence identified;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><span lang=EN-US>Modified Peptide: Peptide sequence including
-     modifications, modified residues;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Protein: </span></i><span lang=EN-US>Identifier
-     of the protein to which the <i>Peptide</i> sequence is ascribed;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Intensity: </span></i><span lang=EN-US>Precursor
-     ion intensity (to be used in label-free experiments);</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Channel identifier</span></i><span lang=EN-US>: 
-     Reporter ion intensity (to be used in labelled experiments).</span></li>
+<ul style='margin-top:0in' type=disc>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Spectrum</i>:
+     Spectrum (scan) identifier of the PSM in the XML file;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Spectrum
+     File</i>: Name of the XML file where the PSM was identified;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Modified
+     Peptide</i>: Amino acid sequence of the identified peptide including
+     chemical or posttranslational modifications;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Protein ID:
+     </i>Identifier of the protein to which the <i>Modified Peptide</i> is
+     ascribed;</li>
+ <li class=MsoNormal style='margin-bottom:0in;line-height:normal'><i>Channel</i>: 
+     Intensity of the reporter ion <i>Channel</i> as specified by the user in
+     the FragPipe TMT-Integrator table of the <i>Quant (Isobaric)</i> module.</li>
 </ul>
 
-<p class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-normal'><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal style='margin-bottom:0in;line-height:normal'>&nbsp;</p>
 
-<h3><span lang=EN-US>Labelled experiments</span></h3>
+<p class=MsoNormal style='margin-bottom:0in;text-indent:.25in;line-height:normal'>The
+<i>scan</i> level required for the later <i>scan to peptide</i> integration
+with iSanXoT can be obtained by merging the<i> Spectrum</i> and <i>Spectrum File
+</i>fields (see Section <i>Adapting the results from proteomics pipelines for
+iSanXoT</i> below; make sure <i>Report top N = 1</i> was selected in the <i>Advanced
+Output Options</i> of the FragPipe <i>MSFragger</i> module).</p>
 
-<ul style='margin-top:0cm' type=disc>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Spectrum</span></i><span lang=EN-US>: Unique
-     identifier for each <i>Peptide</i> sequence identified;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><span lang=EN-US>Modified Peptide: Peptide sequence including
-     modifications, modified residues;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Protein: </span></i><span lang=EN-US>Identifier
-     of the protein to which the <i>Peptide</i> sequence is ascribed;</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Intensity: </span></i><span lang=EN-US>Precursor
-     ion intensity (to be used in label-free experiments);</span></li>
- <li class=MsoNormal style='margin-bottom:0cm;margin-bottom:.0001pt;line-height:
-     normal'><i><span lang=EN-US>Channel identifier</span></i><span lang=EN-US>: 
-     Reporter ion intensity (to be used in labelled experiments).</span></li>
-</ul>
+<span style='font-size:11.0pt;line-height:107%;font-family:"Calibri",sans-serif'><br
+clear=all style='page-break-before:always'>
+</span>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal><span lang=EN-US>&nbsp;</span></p>
+<p class=MsoNormal>&nbsp;</p>
 
 </div>
 

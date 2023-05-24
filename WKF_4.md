@@ -7,9 +7,6 @@
 <!--
  /* Font Definitions */
  @font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;}
-@font-face
 	{font-family:"Cambria Math";
 	panose-1:2 4 5 3 5 4 6 3 2 4;}
 @font-face
@@ -28,6 +25,20 @@
 	line-height:107%;
 	font-size:11.0pt;
 	font-family:"Calibri",sans-serif;}
+p.MsoCaption, li.MsoCaption, div.MsoCaption
+	{margin-top:0in;
+	margin-right:0in;
+	margin-bottom:10.0pt;
+	margin-left:0in;
+	text-align:center;
+	font-size:11.0pt;
+	font-family:"Calibri",sans-serif;
+	color:#BF8F00;
+	font-style:italic;}
+span.MsoIntenseEmphasis
+	{font-family:"Calibri",sans-serif;
+	color:#BF8F00;
+	font-style:italic;}
 .MsoChpDefault
 	{font-family:"Calibri",sans-serif;}
 .MsoPapDefault
@@ -38,310 +49,260 @@
 	margin:1.0in 1.0in 1.0in 1.0in;}
 div.WordSection1
 	{page:WordSection1;}
- /* List Definitions */
- ol
-	{margin-bottom:0in;}
-ul
-	{margin-bottom:0in;}
 -->
 
 
 </head>
 
-<body lang=EN-US>
+<body lang=EN-US style='word-wrap:break-word'>
 
 <div class=WordSection1>
 
 <p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328453"><b><span style='font-size:20.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow 4: Label-free
-quantification</span></b></a></p>
+margin-left:0in;page-break-after:avoid'><a name="_Toc124328453"><b><span
+style='font-size:20.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
+color:#BF8F00'>Workflow 4: Label-free quantification</span></b></a></p>
 
 <p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
 <p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328454"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Experimental</span></b></a></p>
+margin-left:0in;page-break-after:avoid'><a name="_Toc124328454"><b><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
+color:#BF8F00'>Experimental</span></b></a></p>
 
-<p class=MsoNormal>This workflow has been applied to quantitative data obtained
-in a multicenter study aimed at evaluating different bioinformatics tools [6]. The authors generated two hybrid proteome samples consisting of tryptic digests of
-human, yeast and <i>Escherichia coli</i> proteins mixed in two different
-defined proportions (13:3:4 for <i>a </i>samples and 13:6:1 for b samples).
-Quadruplicate peptide samples were analyzed by LC-MS/MS, after which peptide
-identification and quantification were carried out with MaxQuant [8],
-among other software packages (see Section below to learn how these data are
+<p class=MsoNormal>This workflow was used to analyze quantitative data obtained
+in a multicenter study aimed at evaluating different bioinformatics tools [6]. The authors generated two hybrid proteome test samples consisting of tryptic
+digests of human, yeast and <i>Escherichia coli</i> proteins mixed in two
+different defined proportions (13:3:4 for <i>A </i>samples and 13:6:1 for <i>B</i>
+samples). Quadruplicate peptide samples were analyzed by LC-MS/MS, after which
+peptide identification and quantification were carried out with several
+software packages. In this example we show how to process the data obtained by MaxQuant
+[8]
+(see Section below to learn how data from MaxQuant and other softwares can be
 adapted to be used with iSanXoT).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=480 height=371 id="Picture 90" src="images/WKF_4_files/image001.jpg"></p>
+width=461 height=385 id="Picture 1715712138" src="images/WKF_4_files/image001.jpg"
+alt="A picture containing text, diagram, number, font&#10;&#10;Description automatically generated"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123772496"></a><a name="_Ref122703200"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>1</span></i><i><span style='color:#BF8F00'>. Scheme of
-workflow 4 (label-free quantification) showing module components: LEVEL
-CREATOR, LEVEL CALIBRATOR, INTEGRATE, NORCOMBINE, and REPORT (A) and RELS
-CREATOR (B).</span></i></p>
+<p class=MsoCaption><a name="_Ref133509694">Figure </a>63. Scheme of workflow 4
+(label-free quantification) showing module components: RELS CREATOR (A) and LEVEL
+CREATOR, LEVEL CALIBRATOR, INTEGRATE, NORCOMBINE, and REPORT (B).</p>
 
 <p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
 
 <p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328455"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow operation</span></b></a></p>
+margin-left:0in;page-break-after:avoid'><a name="_Toc124328455"><b><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
+color:#BF8F00'>Workflow operation</span></b></a></p>
 
 <p class=MsoNormal>Workflow 4 includes the basic iSanXoT modules LEVEL CREATOR,
 LEVEL CALIBRATOR, INTEGRATE, NORCOMBINE, and RATIOS along with the REPORT and
-RELS CREATOR modules (<i><span style='line-height:107%;color:#BF8F00'>Figure 1</span></i>).
-The starting module, LEVEL CREATOR, generates the level files, sample folders
-and log2 ratios indicated in the corresponding task table (<i><span style='line-height:107%;color:#BF8F00'>Figure 2</span></i>) based on the quantitative data
-at the peptide level obtained with MaxQuant for replicate <i>a</i> and <i>b</i>
-samples. To calculate the log2-ratio denominator, first the averages of the
-four <i>a</i> and the four <i>b</i> samples are calculated separately (as
-indicated by the square brackets), then the average of the two average values
-is calculated (as indicated by the comma).</p>
+RELS CREATOR modules (<i><span
+style='color:#BF8F00'>Figure 63</span></i><i>)</i>. The starting module, LEVEL
+CREATOR, generates the level files, sample folders and log2 ratios indicated in
+the corresponding task (<i><span
+style='color:#BF8F00'>Figure 64</span></i>) based on the quantitative data at
+the peptide level obtained with MaxQuant for replicate <i>A-</i> and <i>B</i>-type
+samples. In this example we used as denominator of the log2ratio the average of
+peptide intensities across all the samples. In this case, however, the averages
+of the four <i>A</i>-type and the four <i>B</i>-type samples are first calculated
+separately (as indicated by the square brackets), then the average of the two
+averaged values is calculated (as indicated by the comma). This ensures that no
+log2-ratio is calculated when the four values are missing in either the <i>A</i>
+or the <i>B</i> sample group. This module generates uncalibrated files at the
+peptide level (<i>u_peptide</i>) (<span
+class=MsoIntenseEmphasis>Figure 65</span>).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=595 height=237 id="Picture 44" src="images/WKF_4_files/image002.png"></p>
+width=596 height=237 id="Picture 44" src="images/WKF_4_files/image002.png"
+alt="A screenshot of a computer&#10;&#10;Description automatically generated with medium confidence"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123772513"></a><a name="_Ref122703216"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>2</span></i><i><span style='color:#BF8F00'>. The LEVEL
-CREATOR task table for workflow 4.</span></i></p>
+<p class=MsoCaption><a name="_Ref133509816">Figure </a>64. The LEVEL CREATOR
+task table for workflow 4.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='text-indent:.5in'>This ensures that no log2-ratio is
-calculated when all four values are missing in either the <i>a</i> or the <i>b</i>
-sample group. The eight <i>u_peptide</i> (uncalibrated peptide) output level
-files display element identifiers together with their corresponding log2-ratio
-and statistical weight values (<i><span style='line-height:107%;color:#BF8F00'>Figure
-3</span></i>). </p>
-
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=606 height=132 id="Picture 72" src="images/WKF_4_files/image003.png"></p>
+width=611 height=136 id="Picture 72" src="images/WKF_4_files/image003.png"
+alt="A screenshot of a graph&#10;&#10;Description automatically generated with low confidence"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123772529"></a><a name="_Ref122703265"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>3</span></i><i><span style='color:#BF8F00'>. Excerpt from
-one of the u_peptide files generated by workflow 4 LEVEL CREATOR module showing
-element identifiers (left column), log2 ratios (center column) and statistical
-weights (right column).</span></i></p>
+<p class=MsoCaption><a name="_Ref133510232">Figure </a>65. Excerpt from one of
+the u_peptide files generated by workflow 4 LEVEL CREATOR module showing
+element identifiers (left column), log2 ratios (center column) and uncalibrated
+statistical weights (right column).</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='text-indent:.5in'>This uncalibrated weight is the
-inverse of the variance associated with the log2-ratio, and therefore a higher
-weight corresponds to a more accurate quantification. Prior to their
-integration into a higher level, <i>u_peptide</i> levels are calibrated with
-the LEVEL CALIBRATOR module, which results in <i>peptide</i> calibrated levels
-with recalculated statistical weights (<i><span style='line-height:107%;
-color:#BF8F00'>Figure 4</span></i>, Top). Then the INTEGRATE module performs
-the <i>peptide-to-protein</i> and <i>protein-to-proteinall</i> integrations
-according to the module task table (<i><span style='line-height:107%;
-color:#BF8F00'>Figure 4</span></i>, Bottom).</p>
+<p class=MsoNormal style='text-indent:.5in'>The <i>u_peptide</i> level files
+are then calibrated with the LEVEL CALIBRATOR module by performing an
+integration to the protein level (<span
+class=MsoIntenseEmphasis>Figure 66</span><i>, Top</i>), generating calibrated <i>peptide</i>
+level files. The <i>peptide-to-protein</i> and <i>protein-to-proteinall</i>
+integrations are then performed by the INTEGRATE module according to the module
+task table (<span
+class=MsoIntenseEmphasis>Figure 66</span>, Bottom). </p>
+
+<p class=MsoNormal style='text-indent:.5in'>Note that in this example the
+advanced option of INTEGRATE was activated to use the Tag column, so that only
+the proteins containing the <i>Homo sapiens</i> tag are used in the
+protein-to-proteinall integrations (<span
+class=MsoIntenseEmphasis>Figure 66</span><i>, Bottom</i>). Restricting the
+integration to human proteins serves for two purposes: a) the normalization is
+done by the grand mean of the human proteins and is not affected by the
+presence of yeast or <i>E. coli</i> proteins. b) only human proteins are used
+to estimate the variance of the <i>protein-to-protein</i> all integration,
+avoiding the effect of yeast and E. coli proteins, whose ratios have a large
+deviation from the mean. Note that this procedure does not eliminate yeast or <i>E.
+coli</i> proteins from the normalized files that are later used by the
+NORCOMBINE module (see below). </p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=536 height=154 id="Picture 91" src="images/WKF_4_files/image004.png"></p>
+width=536 height=154 id="Picture 627941333" src="images/WKF_4_files/image004.png"
+alt="A screenshot of a computer&#10;&#10;Description automatically generated with medium confidence"></p>
+
+<p class=MsoCaption><a name="_Ref133510477">Figure </a>66. The LEVEL CALIBRATOR
+(Top) and INTEGRATE (Bottom) task tables for workflow 4.</p>
 
 <p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123772550"></a><a name="_Ref122703295"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>4</span></i><i><span style='color:#BF8F00'>. The LEVEL
-CALIBRATOR (Top) and INTEGRATE (Bottom) task tables for workflow 4.</span></i></p>
+line-height:normal'>&nbsp;</p>
+
+<p class=MsoNormal style='text-indent:.5in'>As in workflow 3, the <i>protein-to-proteinall</i>
+relation table must contain a third column tagging the species from which each
+protein comes from (<span
+class=MsoIntenseEmphasis>Figure 67</span>). Note that the tag indicating the
+human proteins matches the tag indicated in INTEGRATE (<span class=MsoIntenseEmphasis>Figure 66</span><i>, Bottom</i>).</p>
+
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
+width=278 height=197 id="Picture 73" src="images/WKF_4_files/image005.png"
+alt="A screenshot of a computer&#10;&#10;Description automatically generated with low confidence"></p>
+
+<p class=MsoCaption><a name="_Ref133510667">Figure </a>67. Excerpt from the protein2proteinall
+workflow 4 relation table that links proteins to a constant value representing
+the protein grand mean. Note the use of a third column to tag proteins with
+their corresponding species for later species-specific protein-to-proteinall
+integration.</p>
+
+<p class=MsoNormal style='text-indent:.5in'>&nbsp;</p>
+
+<p class=MsoNormal style='text-indent:.5in'>The <i>protein-to-proteinall</i>
+relation table is automatically created by the RELS CREATOR module, which takes
+this information from a file (HumanSaccEcoliPME12_divide_by_species.tsv)
+created by the user. The file contains the relationship between protein
+identifiers (<i>Protein_Id</i> column header) and the species (<i>Species</i>
+column header) they come from.</p>
+
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
+width=591 height=81 id="Picture 36" src="images/WKF_4_files/image006.png"></p>
+
+<p class=MsoCaption>Figure 68. The RELS CREATOR task table for workflow 4.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='text-indent:.5in'>Every integration requires a
-specific relation table linking the corresponding lower- and higher-level
-elements that is generated by RELS CREATOR (<i><span style='line-height:107%;
-color:#BF8F00'>Figure 1</span></i>B and <i><span style='line-height:107%;
-color:#BF8F00'>Figure 5</span></i>); for instance, the <i>peptide2protein </i>relation
-table mentioned describes the relationships between the peptide level (<i>i.e.</i>
-the lower level) and the protein level (<i>i.e.</i> the higher level).</p>
-
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=581 height=76 id="Picture 36" src="images/WKF_4_files/image005.png"></p>
-
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123772598"></a><a name="_Ref122703345"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>5</span></i><i><span style='color:#BF8F00'>. The RELS
-CREATOR task table for workflow 4.</span></i></p>
-
-<p class=MsoNormal>&nbsp;</p>
-
-<p class=MsoNormal style='text-indent:.5in'>As mentioned above, replicate <i>a</i>
-and <i>b</i> samples contain different proportions of yeast and <i>Escherichia
-coli</i> peptides (3:4 and 6:1,  respectively) and the same proportion of human
-peptides; for this reason, only human proteins were considered in the
-calculation of the variance for the <i>protein-to-proteinall</i> integrations,
-as indicated by the <i>Tag</i> parameter used in the INTEGRATE task table (<i><span style='line-height:107%;color:#BF8F00'>Figure 4</span></i>, Bottom; note
-that no outliers were removed in this integration as prompted by the <i>0</i>
-value indicated for the <i>FDR </i>parameter). Accordingly, the <i>protein2proteinall</i>
-relation table required by this integration includes a third column headed by <i>Species</i>
-where proteins have been tagged with their corresponding species (<i><span style='line-height:107%;color:#BF8F00'>Figure 6</span></i>). This relation
-table was built based on the file <i>HumanSaccEcoliPME12_...‌‌‌_species.tsv</i>.</p>
-
-<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
-width=264 height=185 id="Picture 73" src="images/WKF_4_files/image006.png"></p>
-
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123772697"></a><a name="_Ref122703568"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>6</span></i><i><span style='color:#BF8F00'>. Excerpt from
-the protein2proteinall workflow 4 relation table that links proteins to a
-constant value representing the protein grand mean. Note the use of a third
-column to tag proteins with their corresponding species for later
-species-specific protein-to-proteinall integration.</span></i></p>
-
-<p class=MsoNormal>&nbsp;</p>
-
-<p class=MsoNormal style='text-indent:.5in'>Next, the four individual replicate
-<i>a</i> (<i>a1, a2, a3,</i> and <i>a4</i>) and <i>b</i> (<i>b1, b2, b3,</i>
-and <i>b4</i>) samples initially generated with LEVEL CREATOR (<i><span style='line-height:107%;color:#BF8F00'>Figure 2</span></i>) are combined
-into samples <i>A</i> and <i>B</i>, respectively, using the NORCOMBINE basic
-module (<i><span style='line-height:107%;color:#BF8F00'>Figure 7</span></i>,
-Top). The module task table indicates that samples were combined at the <i>protein</i>
-level using the <i>proteinall</i> level for normalization. NORCOMBINE also
-requires the user to specify which <i>lowerNorm</i> files contain the necessary
-data for the samples to be combined. These <i>lowerNorm</i> files, previously
-generated by the INTEGRATE module (<i><span style='line-height:107%;color:#BF8F00'>Figure
-4</span></i>, Bottom), contain lower-level identifiers along with the
-corresponding centered log2-ratio values and either the integration statistical
-weight (in the case of <i>lowerNormV</i>, as chosen in this workflow) or the
-variance (for <i>lowerNormW</i>) (<i><span style='line-height:107%;color:#BF8F00'>Figure
-7</span></i>, Top). NORCOMBINE first generates merged data files and relation
-tables that are later integrated to the above-described combined samples <i>A</i>
-and <i>B</i>.</p>
-
-<p class=MsoNormal style='text-indent:.5in'>To compared these two samples,
-first new log-2 ratios and statistical weights are calculated using the RATIOS
-basic module (<i><span style='line-height:107%;color:#BF8F00'>Figure 7</span></i>,
-Bottom), after which a <i>protein-to-proteinall</i> integration is carried out
-for the newly-generated <i>B_vs_A</i> sample (<i><span style='line-height:107%;
-color:#BF8F00'>Figure 4</span></i>, Bottom).</p>
+<p class=MsoNormal style='text-indent:.5in'>Next, the normalized data at the <i>protein</i>
+level from the four replicates from each sample are combined into samples <i>A</i>
+and <i>B</i>, respectively, using the NORCOMBINE basic module (<span class=MsoIntenseEmphasis>Figure 69</span>, Top). To compare these two samples,
+new log2 ratios and statistical weights are calculated using the RATIOS basic
+module (<span class=MsoIntenseEmphasis>Figure 69</span>, Bottom). Finally, a <i>protein-to-proteinall</i>
+integration is carried out for the newly-generated <i>B_vs_A</i> sample by the
+module INTEGRATE (<span
+class=MsoIntenseEmphasis>Figure 66</span>, Bottom), using again the <i>Homo
+sapiens</i> tag.</p>
 
 <p class=MsoNormal align=center style='text-align:center;text-indent:.5in;
 page-break-after:avoid'><img width=560 height=136 id="Picture 9"
-src="images/WKF_4_files/image007.png"></p>
+src="images/WKF_4_files/image007.png"
+alt="A screenshot of a computer&#10;&#10;Description automatically generated with medium confidence"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123772755"></a><a name="_Ref122703609"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>7</span></i><i><span style='color:#BF8F00'>. The
-NORCOMBINE (Top) and RATIOS (Bottom) task tables for workflow 4.</span></i></p>
+<p class=MsoCaption><a name="_Ref133512128">Figure </a>69. The NORCOMBINE (Top)
+and RATIOS (Bottom) task tables for workflow 4.</p>
 
 <p class=MsoNormal style='text-indent:.5in'>&nbsp;</p>
 
-<p class=MsoNormal style='text-indent:.5in'>Finally, the REPORT module (<i><span style='line-height:107%;color:#BF8F00'>Figure 8</span></i>) is used in this
-workflow to collect variables for all the samples involved (as prompted by the
-asterisk), namely the eight individual samples generated with LEVEL CREATOR (<i>a1,
-a2, a3,</i> <i>a4, b1, b2, b3, </i>and <i>b4</i>; <i><span style='line-height:
-107%;color:#BF8F00'>Figure 2</span></i>), the combined samples <i>A</i> and <i>B
-</i>obtained with NORCOMBINE (<i><span style='line-height:107%;color:#BF8F00'>Figure
-7</span></i>, Top), and the <i>B_vs_A</i> sample generated by RATIOS (<i><span style='line-height:107%;color:#BF8F00'>Figure 7</span></i>, Bottom). The
-following variables were considered:</p>
-
-<ul style='margin-top:0in' type=disc>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Number of peptides per protein (<i>n</i>), obtained from the <i>peptide-to-protein
-     </i>integration;</li>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Protein log2 ratios (<i>Xinf</i>), calculated from the <i>protein-to-proteinall</i>
-     integration;</li>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Protein grand mean (<i>Xsup</i>), calculated from the <i>protein-to-proteinall</i>
-     integration;</li>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'><i>FDR</i> values indicating which <i>Z</i> values stand out as
-     outliers in the <i>protein-to-proteinall</i> integration;</li>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'>Species information (<i>tags</i>) showing in the <i>protein-to-proteinall</i>
-     integration output file.</li>
-</ul>
-
-<p class=MsoNormal><span style='font-size:14.0pt;line-height:107%'>&nbsp;</span></p>
+<p class=MsoNormal style='text-indent:.5in'>The REPORT module used in this
+workflow tabulates the data at protein level together with the number of
+peptides per protein, as in previous workflows (<span
+class=MsoIntenseEmphasis>Figure 70</span>). In this example, besides <i>Z</i>
+and <i>FDR</i>, the table includes the log2ratios of proteins from all the
+samples (<i>Xinf</i> from the <i>protein-to-proteinall </i>integration, to
+which we also refer as <i>Xq</i>), the grand mean (<i>Xsup </i>from the <i>protein-to-proteinall
+integration, </i>or <i>Xa</i>), the statistical weights (<i>Vinf</i> or <i>Vq</i>)
+and the species each protein belongs to (<i>tags</i>). The grand mean, which is
+used to normalize log2-ratios, and the statistical weights can be used to
+construct plots such as in <span
+class=MsoIntenseEmphasis>Figure 71</span> (see below).</p>
 
 <p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><span
-style='font-size:14.0pt;line-height:107%'><img width=608 height=70
-id="Picture 92" src="images/WKF_4_files/image008.png"></span></p>
+style='font-size:14.0pt;line-height:107%'><img width=621 height=81
+id="Picture 26471980" src="images/WKF_4_files/image008.png"></span></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123768547"></a><a name="_Ref122703805"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>8</span></i><i><span style='color:#BF8F00'>. The REPORT
-module task table for workflow 4.</span></i></p>
+<p class=MsoCaption><a name="_Ref133518992">Figure </a>70. The REPORT module
+task table for workflow 4.</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='text-indent:.5in'>The following advanced options of
-the REPORT module have been used in this workflow (<i><span style='line-height:
-107%;color:#BF8F00'>Figure 8</span></i>):</p>
+<p class=MsoNormal style='text-indent:.5in'>It is noteworthy that variance
+modelling, normalization, standardization and statistical weighting, according
+to the GIA algorithm, are performed automatically, without data filtering,
+pre-processing or missing value imputation [6], even in a situation where
+numerous proteins have highly imbalanced data. Moreover, the sigmoid plots
+automatically generated in each one of the integrations performed by INTEGRATE
+clearly demonstrate that the GIA algorithm accurately predicts the distribution
+of peptide quantifications around their proteins (<span class=MsoIntenseEmphasis>Figure 71</span><span class=MsoIntenseEmphasis>A</span>)
+and of protein quantifications around the grand mean (<span class=MsoIntenseEmphasis>Figure 71</span><span class=MsoIntenseEmphasis>B</span>).
+These results demonstrate that this statistical model is very suitable for the
+analysis of label-free data.</p>
 
-<ul style='margin-top:0in' type=disc>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'><i>Merge with report</i> designates the report file whose
-     variables will be incorporated into the current report on the basis of
-     their element identifiers. Thus, the <i>Npep2prot_Quanprot</i> report is
-     first populated with the <i>Xinf, Xsup, FDR</i> and <i>tags</i> values of
-     the protein-to-proteinall integration, and then added the number of
-     peptides per protein coming from the <i>Npep2prot report</i> (<i><span style='color:#BF8F00'>Figure 8</span></i>). This is possible because the <i>protein</i>
-     level is present in both reports;</li>
- <li class=MsoNormal style='margin-bottom:0in;margin-bottom:.0001pt;line-height:
-     normal'><i>Column headers to eliminate</i> restricts the elements to be
-     written to the corresponding <i>Output report</i> to those from the <i>protein</i>
-     level (lower level; both lower and higher levels are used unless otherwise
-     stated). This prevents data duplication when <i>Npep2prot_Quanprot</i> and
-     <i>Npep2prot </i>reports are merged, as the latter contains also the
-     peptide level.</li>
-</ul>
+<p class=MsoNormal align=center style='text-align:center;page-break-after:avoid'><img
+width=503 height=378 id="Picture 32061321" src="images/WKF_4_files/image009.jpg"
+alt="A picture containing text, diagram, line, plot&#10;&#10;Description automatically generated"></p>
 
-<p class=MsoNormalCxSpMiddle style='margin-left:.5in'>&nbsp;</p>
+<p class=MsoCaption><a name="_Ref133519177">Figure </a>71. Distribution of the
+standardized variable at the peptide (Zpq) and protein (Zqa) levels for
+label-free data analyzed with iSanXoT. A) Zpq distribution for the eight
+individual A-type and B-type samples. B) Zqa distribution for the B-type vs
+A-type comparison. Red: null hypothesis (standard distribution); blue:
+experimental data.</p>
 
-<p class=MsoNormalCxSpMiddle style='margin-left:.5in'>&nbsp;</p>
+<p class=MsoNormal>&nbsp;</p>
 
-<p class=MsoNormal style='text-indent:.5in'><a name="_Hlk121489265">In
-agreement with the results reported </a>[6], the combined statistics <i>B_vs_A</i>
-analysis shows human, yeast and bacterial proteins normally distributed around
-the expected 0, 1, and -2 mean-corrected log2-ratio (<i>X<sub>qa</sub> – grand mean</i>,
-indeed, they are the X<sub>inf</sub> - X<sub>sup</sub>) values (corresponding
-to 1, 2, and 0.25 fold change values) (<i><span style='line-height:107%;
-color:#BF8F00'>Figure 9</span></i>).</p>
+<p class=MsoNormal style='text-indent:.5in'><a name="_Hlk121489265">The
+combined statistics <i>B_vs_A</i> also shows how human, yeast and bacterial
+proteins distribute around the expected 0, 1, and -2 log2- values
+(corresponding to 1-, 2- and 0.25-fold changes) (</a><span class=MsoIntenseEmphasis>Figure 72</span><span class=MsoIntenseEmphasis>)</span>,
+and how protein quantifications with higher statistical weights are more
+accurate. This plot also confirms how iSanXoT provides highly accurate
+quantitative results in a fully automated fashion.</p>
 
 <p class=MsoNormal align=center style='text-align:center;text-indent:.5in;
-page-break-after:avoid'><img width=453 height=384 id="Picture 94"
-src="images/WKF_4_files/image009.png"></p>
+page-break-after:avoid'><img width=480 height=413 id="Picture 771401894"
+src="images/WKF_4_files/image010.jpg"
+alt="A picture containing text, screenshot, design&#10;&#10;Description automatically generated"></p>
 
-<p class=MsoNormal align=center style='margin-bottom:10.0pt;text-align:center;
-line-height:normal'><a name="_Ref123773060"></a><a name="_Ref122704192"><i><span
-style='color:#BF8F00'>Figure </span></i></a><i><span
-style='color:#BF8F00'>9</span></i><i><span style='color:#BF8F00'>.
-Quantification of human (orange), yeast (grey) and bacterial (blue) proteins
-according to the combined statistics B_vs_A.</span></i></p>
+<p class=MsoCaption><a name="_Ref133523519">Figure </a>72. Quantification of
+human (orange), yeast (grey) and bacterial (blue) proteins according to the
+combined statistics B_vs_A. Shown are log2-ratios normalized by the grand mean
+(Xq – Xa or Xinf - Xsup). This plot was generated from the table
+“Npep2prot_Quanprot”.</p>
 
-<p class=MsoNormal style='text-indent:.5in'>&nbsp;</p>
+<p class=MsoNormal>&nbsp;</p>
+
+<p class=MsoNormal>&nbsp;</p>
 
 <p class=MsoNormal style='margin-top:2.0pt;margin-right:0in;margin-bottom:0in;
-margin-left:0in;margin-bottom:.0001pt;page-break-after:avoid'><a
-name="_Toc124328456"><b><span style='font-size:16.0pt;line-height:107%;
-font-family:"Calibri Light",sans-serif;color:#BF8F00'>Workflow execution</span></b></a></p>
+margin-left:0in;page-break-after:avoid'><a name="_Toc124328456"><b><span
+style='font-size:16.0pt;line-height:107%;font-family:"Calibri Light",sans-serif;
+color:#BF8F00'>Workflow execution</span></b></a></p>
 
 <p class=MsoNormal>The workflow template and input files that are needed to
 execute this workflow can be downloaded from </p>
 
 <p class=MsoNormal><a
 href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WPP_LabelFree.zip"><span
-style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WPP_LabelFree.zip</span></a>.</p>
+style='color:windowtext'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/studies/cases/templates/WPP_LabelFree.zip</span></a></p>
 
-<p class=MsoNormal>See the <i>Executing a workflow template</i> Section below
+<p class=MsoNormal>See the <i>Importing a workflow template</i> Section below
 for detailed instructions.</p>
-
-<p class=MsoNormal>&nbsp;</p>
 
 <p class=MsoNormal>&nbsp;</p>
 

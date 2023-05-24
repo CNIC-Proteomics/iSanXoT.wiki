@@ -1,4 +1,4 @@
-# local variables  ----------------------
+# local variables  ----------------------
 ENV_HOME=$( cd -- "$( dirname -- "${BASH_SOURCE[0]}" )" &> /dev/null && pwd )
 
 
