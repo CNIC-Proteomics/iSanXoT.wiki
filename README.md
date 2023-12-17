@@ -30,7 +30,7 @@ This command does:
     - changes the '*.htm' extension to '*.md'.
 
 ```
-./com.prepare_docs.sh   1.2.7
+./com.prepare_docs.sh   1.2.XXX
 ```
 
 

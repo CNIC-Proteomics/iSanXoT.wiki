@@ -15,3 +15,8 @@ studies/cases/WPP_LabelFree/*
 # reject all experiment files
 studies/cases/experiments
 
+# docs
+docs/user_guides/User_Guide_iSanXoT.Data
+docs/user_guides/User_Guide_iSanXoT.enl
+docs/user_guides/~*
+

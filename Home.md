@@ -299,8 +299,8 @@ which contains the identification and quantification data, or have the Input
 Adaptor prepare this file from the results obtained using any of the mainstream
 proteomics pipelines.</span></p>
 
-<p class=MsoNormal><span lang=EN-GB>For further details, read the “Input Adaptor”
-section in the iSanXoT wiki:</span></p>
+<p class=MsoNormal><span lang=EN-GB>For further details, read the “Input
+Adaptor” section in the iSanXoT wiki:</span></p>
 
 <p class=MsoNormal><a
 href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/Input_adaptor"><span
@@ -346,11 +346,11 @@ iSanXoT wiki. </span></p>
 
 <h2><span lang=EN-GB>More Documents</span></h2>
 
-<p class=MsoNormal><span lang=EN-GB>User Guide (v1.2.8):</span></p>
+<p class=MsoNormal><span lang=EN-GB>User Guide (v1.2.12):</span></p>
 
 <p class=MsoNormal><a name="_License"></a><a
-href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.8.pdf"><span
-lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.8.pdf</span></a></p>
+href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.12.pdf"><span
+lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/docs/user_guides/User_Guide_iSanXoT-1.2.12.pdf</span></a></p>
 
 <p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
 
@@ -376,9 +376,7 @@ follow the license terms.</p>
 href="https://github.com/CNIC-Proteomics/iSanXoT/wiki/License"><span
 lang=EN-GB style='color:#4472C4'>https://github.com/CNIC-Proteomics/iSanXoT/wiki/License</span></a></p>
 
-<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
-
-<p class=MsoNormal><span lang=EN-GB>&nbsp;</span></p>
+<p class=MsoNormal>&nbsp;</p>
 
 </div>
 

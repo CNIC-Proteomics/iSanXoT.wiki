@@ -65,8 +65,8 @@ span.EndNoteBibliographyChar
 	{margin-bottom:8.0pt;
 	line-height:107%;}
 @page WordSection1
-	{size:595.3pt 841.9pt;
-	margin:70.85pt 85.05pt 70.85pt 85.05pt;}
+	{size:8.5in 11.0in;
+	margin:1.0in 1.0in 1.0in 1.0in;}
 div.WordSection1
 	{page:WordSection1;}
 -->
@@ -88,76 +88,54 @@ div.WordSection1
 
 <p class=EndNoteBibliography style='margin-bottom:0in'><span
 lang=ES>[1] Trevisan-Herraz M, Bagwan N, Garcia-Marques F, Rodriguez JM, Jorge
-I, Ezkurdia I, et al. </span>SanXoT: a modular and versatile package for the
-quantitative analysis of high-throughput proteomics experiments. <span lang=ES>Bioinformatics.
+I, et al. </span>SanXoT: a modular and versatile package for the quantitative
+analysis of high-throughput proteomics experiments. <span lang=ES>Bioinformatics.
 2019;35(9):1594-6.</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>&nbsp;</span></p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>[2]
 Navarro P, Trevisan-Herraz M, Bonzon-Kulichenko E, Nunez E, Martinez-Acedo P,
-Perez-Hernandez D, et al. </span>General statistical framework for quantitative
-proteomics by stable isotope labeling. <span lang=ES>J Proteome Res.
-2014;13(3):1234-47.</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>&nbsp;</span></p>
+et al. </span>General statistical framework for quantitative proteomics by
+stable isotope labeling. <span lang=ES>J Proteome Res. 2014;13(3):1234-47.</span></p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>[3]
 Garcia-Marques F, Trevisan-Herraz M, Martinez-Martinez S, Camafeita E, Jorge I,
-Lopez JA, et al. </span>A Novel Systems-Biology Algorithm for the Analysis of
-Coordinated Protein Responses Using Quantitative Proteomics. <span lang=ES>Mol
-Cell Proteomics. 2016;15(5):1740-60.</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>&nbsp;</span></p>
+et al. </span>A Novel Systems-Biology Algorithm for the Analysis of Coordinated
+Protein Responses Using Quantitative Proteomics. <span lang=ES>Mol Cell
+Proteomics. 2016;15(5):1740-60.</span></p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>[4]
-Bonzon-Kulichenko E, Camafeita E, Lopez JA, Gomez-Serrano M, Jorge I, Calvo E,
-et al. </span>Improved integrative analysis of the thiol redox proteome using
-filter-aided sample preparation. <span lang=ES>J Proteomics. 2020;214:103624.</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>&nbsp;</span></p>
+Bonzon-Kulichenko E, Camafeita E, Lopez JA, Gomez-Serrano M, Jorge I, et al. </span>Improved
+integrative analysis of the thiol redox proteome using filter-aided sample
+preparation. <span lang=ES>J Proteomics. 2020;214:103624.</span></p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>[5]
-Gonzalez-Amor M, Garcia-Redondo AB, Jorge I, Zalba G, Becares M, Ruiz-Rodriguez
-MJ, et al. </span>Interferon stimulated gene 15 pathway is a novel mediator of
-endothelial dysfunction and aneurysms development in angiotensin II infused
-mice through increased oxidative stress. Cardiovasc Res. 2021.</p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in'>&nbsp;</p>
+Gonzalez-Amor M, Garcia-Redondo AB, Jorge I, Zalba G, Becares M, et al. </span>Interferon
+stimulated gene 15 pathway is a novel mediator of endothelial dysfunction and
+aneurysms development in angiotensin II infused mice through increased
+oxidative stress. Cardiovasc Res. 2021.</p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in'>[6] Navarro P, Kuharev
-J, Gillet LC, Bernhardt OM, MacLean B, Rost HL, et al. A multicenter study
-benchmarks software tools for label-free proteome quantification. <span
-lang=ES>Nat Biotechnol. 2016;34(11):1130-6.</span></p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>&nbsp;</span></p>
+J, Gillet LC, Bernhardt OM, MacLean B, et al. A multicenter study benchmarks
+software tools for label-free proteome quantification. <span lang=ES>Nat
+Biotechnol. 2016;34(11):1130-6.</span></p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in'><span lang=ES>[7] Bagwan
-N, Bonzon-Kulichenko E, Calvo E, Lechuga-Vieco AV, Michalakopoulos S,
-Trevisan-Herraz M, et al. </span>Comprehensive Quantification of the Modified
-Proteome Reveals Oxidative Heart Damage in Mitochondrial Heteroplasmy. Cell
-Rep. 2018;23(12):3685-97 e4.</p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in'>&nbsp;</p>
+N, Bonzon-Kulichenko E, Calvo E, Lechuga-Vieco AV, Michalakopoulos S, et al. </span>Comprehensive
+Quantification of the Modified Proteome Reveals Oxidative Heart Damage in
+Mitochondrial Heteroplasmy. Cell Rep. 2018;23(12):3685-97 e4.</p>
 
 <p class=EndNoteBibliography style='margin-bottom:0in'>[8] Tyanova S, Temu T,
 Cox J. The MaxQuant computational platform for mass spectrometry-based shotgun
 proteomics. Nat Protoc. 2016;11(12):2301-19.</p>
 
-<p class=EndNoteBibliography style='margin-bottom:0in'>&nbsp;</p>
-
 <p class=EndNoteBibliography style='margin-bottom:0in'>[9] Orsburn BC. Proteome
 Discoverer-A Community Enhanced Data Processing Suite for Protein Informatics.
 Proteomes. 2021;9(1).</p>
-
-<p class=EndNoteBibliography style='margin-bottom:0in'>&nbsp;</p>
 
 <p class=EndNoteBibliography>[10] Kong AT, Leprevost FV, Avtonomov DM,
 Mellacheruvu D, Nesvizhskii AI. MSFragger: ultrafast and comprehensive peptide
 identification in mass spectrometry-based proteomics. Nat Methods.
 2017;14(5):513-20.</p>
-
-<p class=MsoNormal>&nbsp;</p>
 
 <p class=MsoNormal>&nbsp;</p>
 
